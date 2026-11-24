@@ -59,7 +59,8 @@ import torch
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))))
 TOPK = 20
 SEED = 42
 
@@ -413,7 +414,7 @@ def main():
             for l in range(n_layers)],
         "elapsed_sec": round(time.time() - t0, 1),
     }
-    p = args.out or f"results/evidence_attention_{args.tag}.json"
+    p = args.out or f"rag_scenario/results/evidence_attention_{args.tag}.json"
     json.dump(rep, open(os.path.join(ROOT, p), "w"), indent=2)
 
     print(f"\n  span mapping (test): unassigned "

@@ -51,7 +51,8 @@ import numpy as np
 import torch
 import torch.nn as nn
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))))
 SEED = 42
 TOPK = 20
 
@@ -144,7 +145,7 @@ def main():
     cache = resolve_cache(args.cache)
     meta = json.load(open(os.path.join(cache, "meta.json")))
 
-    evp = os.path.join(ROOT, f"results/evidence_attention_{args.tag}.json")
+    evp = os.path.join(ROOT, f"rag_scenario/results/evidence_attention_{args.tag}.json")
     if not os.path.exists(evp):
         raise SystemExit(f"{evp} missing -- run scripts/evidence_attention.py first")
     ev = json.load(open(evp))
@@ -387,7 +388,7 @@ def main():
         "combined_all_layers": comb,
         "elapsed_sec": round(time.time() - t0, 1),
     }
-    p = args.out or f"results/attention_edit_{args.tag}.json"
+    p = args.out or f"rag_scenario/results/attention_edit_{args.tag}.json"
     json.dump(rep, open(os.path.join(ROOT, p), "w"), indent=2)
     print(f"\nwrote {p}  ({rep['elapsed_sec']}s)")
     return 0
