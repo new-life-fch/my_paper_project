@@ -98,6 +98,8 @@ def main() -> None:
     ap.add_argument("--heads", default=None, help="edit 条件的 heads json")
     ap.add_argument("--alpha", type=float, default=0.0)
     ap.add_argument("--edit-mode", default="step", choices=["step", "prefill"])
+    ap.add_argument("--target-norm", type=float, default=0.0,
+                    help=">0 时忽略 --alpha，按 sum(sigma) 反推 alpha，使总注入范数 = 该值")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--max-new-tokens", type=int, default=32)
@@ -123,6 +125,10 @@ def main() -> None:
         for l, h in blob["heads"]:
             key = f"{l},{h}"
             heads.append((l, h, np.array(blob["dirs"][key], dtype=np.float32), float(blob["sigmas"][key])))
+        if args.target_norm > 0:
+            total = sum(h[3] for h in heads)
+            args.alpha = args.target_norm / max(total, 1e-9)
+            print(f"[edit] norm-matched: total_sigma={total:.2f} -> alpha={args.alpha:.3f} (target {args.target_norm})", flush=True)
         print(f"[edit] K={len(heads)} alpha={args.alpha} mode={args.edit_mode}", flush=True)
 
     rows = load_rows(Path(args.data), args.split)

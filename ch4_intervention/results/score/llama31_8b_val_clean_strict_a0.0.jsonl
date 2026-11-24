@@ -44,3 +44,502 @@
 {"query_id": 48006, "pred": "Mid-Atlantic ridge", "gold": "Mid-Atlantic ridge", "em": 1, "f1": 1.0, "correct": 1}
 {"query_id": 46834, "pred": "$59,000", "gold": "$59,000", "em": 1, "f1": 1.0, "correct": 1}
 {"query_id": 48432, "pred": "", "gold": "production of energy", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49313, "pred": "5 to 20 days", "gold": "5 to 20 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 64096, "pred": "soapnut", "gold": "natural cleansers", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 31513, "pred": "Sidney Crosby’s skating coach", "gold": "Sidney Crosby's skating coach", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 84507, "pred": "$3527.00", "gold": "$3527.00", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 94203, "pred": "", "gold": "encrypted or encoded information", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 71111, "pred": "", "gold": "smoking", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61612, "pred": "the inside lining of the hoof", "gold": "Membrane lining the hoof", "em": 0, "f1": 0.5714, "correct": 0}
+{"query_id": 73345, "pred": "a compound naturally formed in the nectar of the manuka flower ready for collection by the honey-bee", "gold": "a compound", "em": 0, "f1": 0.1333, "correct": 1}
+{"query_id": 45203, "pred": "$7 to $10 per foot", "gold": "$7 to $10 per foot", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 54686, "pred": "unknown", "gold": "Rains County", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99173, "pred": "", "gold": "Concentric contractions", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 34533, "pred": "$1,700 to $10,000 per year", "gold": "$1,700 and $10,000 per year", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 38711, "pred": "unknown", "gold": "a major form of depression", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 36761, "pred": "unknown", "gold": "Near ponds and lakes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31719, "pred": "unknown", "gold": "$1.16 per kwh", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68392, "pred": "15 minutes", "gold": "roughly half that", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 56404, "pred": "", "gold": "Hamilton, Brisbane", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 82819, "pred": "The kelvin temperature of a substance is directly proportional to the average kinetic energy of the particles of the substance", "gold": "directly proportional", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 97435, "pred": "", "gold": "fluidity or runniness", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85145, "pred": "10 to 14 days", "gold": "10 to 14 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 34758, "pred": "", "gold": "eukaryotic, multicellular and heterotrophic", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70181, "pred": "1 Go to Windows Live Account in your browser", "gold": "Add New", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 101931, "pred": "John Joseph Hall (born July 23, 1948) is an American musician and liberal environmental activist, and was the U.S", "gold": "John Joseph Hall", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 92736, "pred": "", "gold": "DSBR and SDSA", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99034, "pred": "Asia", "gold": "Asia", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 79596, "pred": "Selenium RC was the flagship testing framework of the whole Selenium project for a long time", "gold": "Selenium RC", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 22237, "pred": "1, 2, 3", "gold": "Variety pack", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 64866, "pred": "50", "gold": "$5,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81145, "pred": "", "gold": "passing an examination", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 56951, "pred": "smog", "gold": "atmospheric phenomenon", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 56537, "pred": "3-6 Mbps with bursts of more than 10 Mbps", "gold": "3-6 Mbps", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 35044, "pred": "11-12", "gold": "10 or 11", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 59085, "pred": "", "gold": "$3,600", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 76827, "pred": "", "gold": "$500 to $10,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 41972, "pred": "to communicate with a person by exchange of letters", "gold": "equivalent or parallel", "em": 0, "f1": 0.1538, "correct": 0}
+{"query_id": 32407, "pred": "schistosomiasis", "gold": "Schistosomiasis", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 50113, "pred": "unknown", "gold": "AT&T Messages Backup & Sync", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20414, "pred": "", "gold": "Estaban Weaver", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66622, "pred": "Baffin Island", "gold": "Baffin Island, Nunavut, Canada", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 84192, "pred": "1-866-888-2402", "gold": "1-866-888-2402", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 35544, "pred": "", "gold": "wash garments inside out", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 40778, "pred": "4693.8 miles", "gold": "4693.8 miles", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 61078, "pred": "unknown", "gold": "Belgium", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70230, "pred": "", "gold": "northern hemisphere", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29110, "pred": "gnrh is a trophic peptide hormone responsible for the release of follicle-stimulating hormone (FSH) and luteinizing hormone (", "gold": "trophic peptide hormone", "em": 0, "f1": 0.3158, "correct": 1}
+{"query_id": 95778, "pred": "tropics", "gold": "tropics", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 93169, "pred": "yes, you staple w-2 to tax return", "gold": "Yes", "em": 0, "f1": 0.5455, "correct": 1}
+{"query_id": 26209, "pred": "the second compartment of the stomach of a ruminant in which folds of the mucous membrane form hexagonal cells — compare abomasum, omasum", "gold": "second compartment of the stomach", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 19847, "pred": "yellow", "gold": "dark yellow", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 46838, "pred": "1, 2, 3, 4, 5", "gold": "dream-like feeling", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 67546, "pred": "$30,000", "gold": "$2,760", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 60975, "pred": "45 quarter term credits converted to semester credits", "gold": "Multiply by 1.5", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35658, "pred": "insulin injections", "gold": "insulin injections", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 47866, "pred": "yes pulp is good for you because it is a good source of fiber, not only that but it also helps slow down digestion of sugars", "gold": "Yes", "em": 0, "f1": 0.2143, "correct": 1}
+{"query_id": 24759, "pred": "$65-$120", "gold": "$65 to $120", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 44619, "pred": "1", "gold": "Leave the area", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57948, "pred": "90-120 minutes", "gold": "15-30 minutes", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 60766, "pred": "unknown", "gold": "osteoarthritis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 91118, "pred": "June to August", "gold": "June to early December", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 96622, "pred": "1.1 million", "gold": "$1.1 million", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 79456, "pred": "2 days rest between pitching", "gold": "two calendar days rest", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 34792, "pred": "", "gold": "021-68347575/021-32531090", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35659, "pred": "ABAB CDCD EFEF GG", "gold": "ABAB CDCD EFEF GG", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 69731, "pred": "tropospheric ozone affects the environment by blocking the most harmful rays of the sun", "gold": "plants", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39932, "pred": "unknown", "gold": "Australia", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 33232, "pred": "sodium laureth sulfate", "gold": "anionic detergent and surfactant", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97074, "pred": "", "gold": "One and a half weeks", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 89521, "pred": "a recessive X-linked form of muscular dystrophy, affecting around 1 in 3,600 boys, which results in muscle degeneration and premature death", "gold": "muscular dystrophy", "em": 0, "f1": 0.1667, "correct": 1}
+{"query_id": 69049, "pred": "1/3 teaspoon SteviaClear Liquid for every 1/4 cup of honey in your recipe", "gold": "1/3 teaspoon", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 82873, "pred": "", "gold": "the rate charged by banks", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 100051, "pred": "", "gold": "Jon Bon Jovi", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 19768, "pred": "203 seconds", "gold": "181 seconds", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 29658, "pred": "", "gold": "Too much exercise", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81126, "pred": "$2,100 to $7,000", "gold": "$2,100 to $7,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24797, "pred": "$700-$1,300 per tooth", "gold": "$700-$1,300 per tooth", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 92767, "pred": "67 million miles (108 million km)", "gold": "162 million miles", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 83503, "pred": "August 15th 1947", "gold": "August 15th 1947", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 52482, "pred": "$45,478", "gold": "$45,478", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24192, "pred": "anisocytosis", "gold": "anisocytosis", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 80638, "pred": "possums are protected in australia because they are native to australia and are endangered in some areas", "gold": "native to Australia", "em": 0, "f1": 0.3, "correct": 1}
+{"query_id": 59526, "pred": "inflammation", "gold": "inflammation", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 35143, "pred": "to treat knee pain in patients with joint inflammation (osteoarthritis)", "gold": "knee pain", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 99139, "pred": "Novavax", "gold": "Novavax", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 71231, "pred": "to provide oxygenated blood to the body tissues and remove waste gases", "gold": "provides oxygenated blood", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 79043, "pred": "", "gold": "fictionalization", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80284, "pred": "the flow of genetic information within a biological system", "gold": "flow of genetic information", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 39770, "pred": "a game mode in League of Legends", "gold": "game mode", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 30950, "pred": "", "gold": "unsubscribe", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 34156, "pred": "Lochaber area of Scotland, close to the town of Fort William", "gold": "Lochaber area of Scotland", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 52485, "pred": "-28 degrees Celsius", "gold": "-28 degrees Celsius", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 74882, "pred": "$350", "gold": "$350 a month", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 64563, "pred": "", "gold": "flexible schedules", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20475, "pred": "18-27 °C (64-81 °F)", "gold": "18–27 °C", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 77998, "pred": "connective tissue", "gold": "a chemical", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49719, "pred": "a wired remote communication interface developed by the Sony Corporation and is found primarily on Sony camcorders and some Canon camcorders", "gold": "wired remote communication interface", "em": 0, "f1": 0.3478, "correct": 1}
+{"query_id": 98276, "pred": "unknown", "gold": "minus 234 degrees Fahrenheit", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 100483, "pred": "12-16 days from when you expect the next menstrual period to start", "gold": "11-21 days", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 66623, "pred": "5 minutes", "gold": "5 minutes", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 60758, "pred": "", "gold": "south western Africa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 56559, "pred": "unknown", "gold": "not possible", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 100045, "pred": "", "gold": "a set of stretching techniques", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20699, "pred": "", "gold": "3 to 4 years old", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61041, "pred": "70-130 mg/dL before meals and less than 180 mg/dL 2 hours after starting a meal", "gold": "70 to 130 mg/dL", "em": 0, "f1": 0.381, "correct": 1}
+{"query_id": 54601, "pred": "Sinking Spring Farm, which is located on Nolin Creek about three miles south of Hodgenville, Kentucky", "gold": "Hodgenville, Kentucky", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 70760, "pred": "", "gold": "surgery", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 77688, "pred": "stemcell technologies is a biotechnology company that develops specialty cell culture media and cell separation products to support research in the fields of immunology, hematology, neuroscience", "gold": "biotechnology company", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 47459, "pred": "1988", "gold": "1988", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 59461, "pred": "positive feedback mechanism", "gold": "positive feedback mechanism", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 97346, "pred": "nucleotides", "gold": "nucleotides", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 19836, "pred": "", "gold": "a blood test", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57562, "pred": "", "gold": "coniferous and boreal forests", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31379, "pred": "the fiberglass base sheet is torched on", "gold": "bitumen-backed membrane", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 42872, "pred": "$600", "gold": "less than $600", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 90774, "pred": "Rajasthan", "gold": "Rajasthan", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 33454, "pred": "", "gold": "move the eyeball", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31706, "pred": "2", "gold": "10 to 14 days", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 38416, "pred": "", "gold": "lymphatic drainage", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 45644, "pred": "57.5 cents per mile for business miles", "gold": "57 5 cents per mile", "em": 0, "f1": 0.7692, "correct": 1}
+{"query_id": 28220, "pred": "21 days", "gold": "more than three weeks", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87169, "pred": "8pm to 7am", "gold": "8pm and 7am", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 81466, "pred": "$131.55 - $216.42 per wiring", "gold": "$131.55 - $216.42 per wiring", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 89795, "pred": "unknown", "gold": "English", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72236, "pred": "$125", "gold": "$125 and $190", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 32510, "pred": "infinite impulse response filter", "gold": "most efficient type of filter", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 21812, "pred": "unrefined salt is often called sea salt", "gold": "sea salt", "em": 0, "f1": 0.4444, "correct": 1}
+{"query_id": 95695, "pred": "", "gold": "extra liability insurance", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31420, "pred": "100", "gold": "120", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20004, "pred": "1-3 years", "gold": "one to three years", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32908, "pred": "Sport psychology is a proficiency that uses psychological knowledge and skills to address optimal performance and well-being of athletes, developmental and social aspects of sports participation, and systemic issues", "gold": "a proficiency", "em": 0, "f1": 0.0667, "correct": 1}
+{"query_id": 79875, "pred": "a medication used to treat psoriasis and psoriatic arthritis", "gold": "prescription medicine", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 42538, "pred": "ICQ is an instant messaging computer program, owned by Time Warner's AOL subsidiary", "gold": "instant messaging computer program", "em": 0, "f1": 0.4706, "correct": 1}
+{"query_id": 49212, "pred": "4", "gold": "fourth Generation", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72059, "pred": "The star topology is easy to install and wire.The star topology gives a better performance than any other network topology as there is no clogging of nodes", "gold": "easy to install and wire", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 61598, "pred": "$60,000", "gold": "$49,196 – $81,797", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66643, "pred": "fiber", "gold": "wheat dextrin", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 99892, "pred": "unknown", "gold": "Florida real estate license", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 53969, "pred": "10 years", "gold": "10 years", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 77200, "pred": "a rare infection caused by organisms that belong to a group of fungi called Mucoromycotina in the order Mucorales", "gold": "rare infection", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 24601, "pred": "Glycolysis is the first phase of cellular respiration", "gold": "series of reactions", "em": 0, "f1": 0.2, "correct": 0}
+{"query_id": 27038, "pred": "$419", "gold": "$419", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 64708, "pred": "2,029 feet", "gold": "2,029 feet", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 23375, "pred": "$26", "gold": "$5 to more than $80", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87108, "pred": "", "gold": "master's degree", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31680, "pred": "noble", "gold": "noble", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 98401, "pred": "unknown", "gold": "213 milligrams", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 86927, "pred": "Passover", "gold": "major holiday in Jewish tradition", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24613, "pred": "Kiri-bass", "gold": "Kiri-bass", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 66822, "pred": "Spindle fibers are aggregates of microtubules that move chromosomes during cell division", "gold": "aggregates of microtubules", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 77014, "pred": "", "gold": "red meat", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31564, "pred": "nuclear pores", "gold": "Chromosomes", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 68901, "pred": "unknown", "gold": "$2,750 to $11,667", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 22998, "pred": "", "gold": "frizz cream", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 33388, "pred": "$50 to $60", "gold": "$50 to $60", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86733, "pred": "Paul Morphy, Garry Kasparov, Bobby Fischer, Magnus Carlsen, Anatoly Karpov, Viswanathan Anand, Vladimir Kram", "gold": "Garry Kasparov", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 87683, "pred": "unknown", "gold": "$150-$600", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 96483, "pred": "replication fork", "gold": "replication fork", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 45337, "pred": "a liqueur flavored with the dried peel of the laraha citrus, fruit grown on the island Of", "gold": "liqueur", "em": 0, "f1": 0.1429, "correct": 1}
+{"query_id": 88180, "pred": "unknown", "gold": "Thursday", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 51496, "pred": "$4,500", "gold": "$3,900 to $4,500", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 45029, "pred": "unknown", "gold": "$2,500", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 77207, "pred": "non-volatile memory express", "gold": "NVM Express", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 77921, "pred": "Pharm.D", "gold": "two years of undergraduate study", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72409, "pred": "neural pathway that controls a reflex action", "gold": "neural pathway", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 61414, "pred": "", "gold": "Scrapes, cuts and burns", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 74949, "pred": "1 atm", "gold": "two atmospheres", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57051, "pred": "", "gold": "very light or delicate", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87190, "pred": "unknown", "gold": "Australia", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63403, "pred": "unknown", "gold": "No", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63576, "pred": "a cinnamon-flavored whisky-based liqueur produced by the Sazerac Company", "gold": "Cinnamon Whisky", "em": 0, "f1": 0.7143, "correct": 1}
+{"query_id": 46191, "pred": "a genetic defect (mutation) that is passed from parent to child", "gold": "genetic defect", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 19908, "pred": "aldehydes and ketones are simple compounds that contain a carbonyl group (a carbon-oxygen double bond)", "gold": "compounds containing a carbonyl group", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 76065, "pred": "$64,450 a year", "gold": "$64,450", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 92559, "pred": "", "gold": "leak of potassium ions", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 54695, "pred": "heredity", "gold": "Heredity", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 78332, "pred": "a fish", "gold": "food fishes", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 20534, "pred": "", "gold": "personal context", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72795, "pred": "$165", "gold": "$130 to $230", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58501, "pred": "1.2.3.4", "gold": "well hydrated and properly fueled", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49689, "pred": "in a cool area in a covered and airtight container once the box or bag has been opened", "gold": "cool area", "em": 0, "f1": 0.2353, "correct": 1}
+{"query_id": 65434, "pred": "native mineral", "gold": "NATIVE minerals", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 96321, "pred": "", "gold": "near the trachea", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31425, "pred": "measles", "gold": "a highly contagious infection", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 65925, "pred": "unknown", "gold": "Pacific Ocean", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 91835, "pred": "a colorimeter is a device that measures the concentration of a substance in a solution", "gold": "test the concentration of disinfectants", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 40649, "pred": "50 mg once daily", "gold": "50 mg once daily", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 39578, "pred": "2 percent more protein and more calcium content to promote better eggshells", "gold": "2 percent more protein", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 94453, "pred": "", "gold": "mitochodrion", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97938, "pred": "excess tearing or epiphora", "gold": "excess tearing", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86436, "pred": "to identify for potential employees the personal qualities required to carry out the duties of the post", "gold": "identify personal qualities", "em": 0, "f1": 0.4444, "correct": 0}
+{"query_id": 24633, "pred": "unknown", "gold": "$30,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 95849, "pred": "list open files", "gold": "list open files", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 28647, "pred": "a trained craftsman who produces steel fabrications from plates and sections", "gold": "trained craftsman", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 38321, "pred": "25-30 grams of protein in one meal", "gold": "25–30 grams", "em": 0, "f1": 0.7692, "correct": 1}
+{"query_id": 57826, "pred": "", "gold": "measures of the spread", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 28969, "pred": "$43.08", "gold": "$30.04 to $57.55", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80574, "pred": "40 °C (104 °F)", "gold": "40-49 °C", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 58844, "pred": "$42,500", "gold": "$42,500 per year", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 77526, "pred": "RM 23,532 per year", "gold": "RM 23,532 per year", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 58919, "pred": "Nereocystis luetkeana", "gold": "Nereocystis luetkeana", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 35976, "pred": "", "gold": "nine minutes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66454, "pred": "thin out or cut back some of the overhead branches to allow some light to get through to your vinca plants", "gold": "getting some sunlight", "em": 0, "f1": 0.0952, "correct": 1}
+{"query_id": 24517, "pred": "unknown", "gold": "fictional superhero", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 89905, "pred": "a contagious upper respiratory tract infection of horses and other equines caused by a bacterium, Streptococcus equi var", "gold": "equine distemper", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68778, "pred": "10-14 g/dL", "gold": "10-14 g/dL", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 78357, "pred": "SYAH", "gold": "SYAH", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86233, "pred": "sourdough", "gold": "sourdough", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 63746, "pred": "September 19-20, 1863, Tennessee", "gold": "September 19–20, 1863", "em": 0, "f1": 0.8889, "correct": 1}
+{"query_id": 31415, "pred": "in parts per thousand (ppt or)", "gold": "parts per thousand", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 31661, "pred": "permissible", "gold": "permissible", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 95170, "pred": "12.5 km", "gold": "12.5 km", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 28438, "pred": "unknown", "gold": "rock and roll", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29083, "pred": "a person who is specifically dedicated to God or to God's service", "gold": "a person dedicated to God", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 82944, "pred": "0.5 to 2.0", "gold": "between 0.5 and 2.0", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 47899, "pred": "", "gold": "Basal metabolic rate", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 45478, "pred": "", "gold": "not strategically important", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 93495, "pred": "$34,000", "gold": "$34,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 49580, "pred": "", "gold": "BNP test", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39489, "pred": "70 mg/dl (3.9 mmol/L)", "gold": "120 mg/dl", "em": 0, "f1": 0.5714, "correct": 0}
+{"query_id": 69418, "pred": "MCH blood test", "gold": "Mean Corpuscular Hemoglobin", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 70493, "pred": "protects the brain and head, and supports facial structures such as the eyes and ears, holding them in the proper place to receive sensory information most efficiently", "gold": "protects the brain and head", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 25296, "pred": "", "gold": "surgical procedure", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48627, "pred": "an intermediate quantity surveyor is required for a very well established construction company based in central london", "gold": "Intermediate Quantity Surveyor", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 51213, "pred": "per game", "gold": "per game", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 37311, "pred": "a platform as a service product from Red Hat", "gold": "platform as a service", "em": 0, "f1": 0.6, "correct": 1}
+{"query_id": 87001, "pred": "3-4 weeks", "gold": "3-4 hours", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 74784, "pred": "$400", "gold": "$400", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 84496, "pred": "1, 2, 3, 4, 5, 6, 7", "gold": "severe nausea and sudden vomiting", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 37383, "pred": "a person who writes scripts for films, plays, or television dramas", "gold": "person who writes scripts", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 80831, "pred": "", "gold": "giraffes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81051, "pred": "to attract peahens", "gold": "attract and mate", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 34448, "pred": "62.49°F", "gold": "62.49°F", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 72692, "pred": "", "gold": "NetBEUI, TCP/IP, or IPX", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 65279, "pred": "derived from the brittish nottinghamshire place name of annesley", "gold": "From Ann's meadow", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 35957, "pred": "Wiltshire, England, about 2 miles (3 km) west of Amesbury and 8 miles (13 km) north of Salisbury", "gold": "Wiltshire, England", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 45778, "pred": "", "gold": "bacterial vaginosis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 73729, "pred": "", "gold": "venae cavae", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 46713, "pred": "", "gold": "More than 3 weeks", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 37443, "pred": "pumps blood throughout the body", "gold": "pumping blood", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 65900, "pred": "$6 per pound", "gold": "$25 to $30 per pound", "em": 0, "f1": 0.5714, "correct": 0}
+{"query_id": 33118, "pred": "20-30 mins", "gold": "a day or two", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 101291, "pred": "", "gold": "30.48", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 44197, "pred": "3", "gold": "Salishan people", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 73935, "pred": "prokaryotic bacteria and algae like cyanobacteria", "gold": "Prokaryotic bacteria and algae", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 97702, "pred": "$700-3000 per year", "gold": "$700-3000 per year", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 97889, "pred": "$155 to $304", "gold": "$315 to $507", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 43921, "pred": "1921", "gold": "1902", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61664, "pred": "pearl", "gold": "Pearl", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 54887, "pred": "because the pictogram of the god osiris depicts the star as his dog", "gold": "pictogram of the god Osiris", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 43942, "pred": "A pressure transmitter is a device that measures the pressure of a fluid and converts it into an electrical signal", "gold": "generates a signal", "em": 0, "f1": 0.2222, "correct": 0}
+{"query_id": 85543, "pred": "$39", "gold": "$39", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 68450, "pred": "it is used to add flavor to salads, sandwiches, and teas", "gold": "add flavor", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 28387, "pred": "5 minutes", "gold": "5 minutes", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 65110, "pred": "dip a cotton swab into the clove oil and apply to the painful area", "gold": "apply to the painful area", "em": 0, "f1": 0.5333, "correct": 1}
+{"query_id": 99896, "pred": "a type of landslide involving a rapid downward sliding and forward rolling of comparatively dry, unconsolidated earth and rocky debris", "gold": "landslide", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 86672, "pred": "a rabbit or hare", "gold": "rabbits and hares", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99985, "pred": "Chicago, IL", "gold": "Chicago, IL", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 94748, "pred": "", "gold": "replace it", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 90094, "pred": "BPV", "gold": "Papilloma virus", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 94104, "pred": "JH EH NSHAHN", "gold": "gen-tian", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 38051, "pred": "unknown", "gold": "13°C", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 23201, "pred": "", "gold": "bigger surface area", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 55157, "pred": "15 to 20 days after sowing", "gold": "14 days", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 52213, "pred": "4", "gold": "Scrape out the grout", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 78416, "pred": "1 April 1974", "gold": "1 April 1974", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32647, "pred": "", "gold": "bent only at the hips", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48892, "pred": "unknown", "gold": "Miami, Florida", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75037, "pred": "Arabian Desert lies to the south of the Fertile Crescent", "gold": "Arabian Desert", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 75302, "pred": "", "gold": "Mexico's National Food Dish", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63513, "pred": "", "gold": "Charro suit", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99643, "pred": "", "gold": "cellulose acetate", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 43724, "pred": "unknown", "gold": "Loud", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 22544, "pred": "Europe and Asia", "gold": "Europe and Asia", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 93664, "pred": "Dianthus gratianopolitanus", "gold": "Dianthus", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 60612, "pred": "$7.40-$30.00 per hour for Stocker to $100,000 per year for District Manager", "gold": "$7.40 per hour", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 76340, "pred": "unknown", "gold": "Military-grade bow", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87153, "pred": "Cushing's disease is a common condition in older dogs, often mistaken for the aging process itself", "gold": "common condition in older dogs", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 26839, "pred": "glutathione", "gold": "Glutathione", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 54701, "pred": "3-4 days", "gold": "Three to four days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32124, "pred": "", "gold": "a mathematical technique", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75683, "pred": "normative pure sociology definition", "gold": "sociological paradigm", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48301, "pred": "transition metal", "gold": "transition metal", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 36586, "pred": "24-72 hours", "gold": "24-72 hours", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 64889, "pred": "$300 to $700 per window", "gold": "$300 to $700", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 28120, "pred": "to transfer pollen to the female reproductive organs of seed plants, thereby enabling fertilization and reproduction through growth of the pollen tube and eventual release of sperm", "gold": "a process", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48384, "pred": "oranges", "gold": "Oranges", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 59756, "pred": "24 days", "gold": "24 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 27083, "pred": "", "gold": "immunoglobulin", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 83414, "pred": "Australia", "gold": "Sydney, New South Wales, Australia", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 64519, "pred": "", "gold": "park customers' vehicles", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 71021, "pred": "Dimethylamine is used as a raw material to produce agents that remove suspended solids for water clarification in industrial and municipal raw, potable, and wastewater treatment plants", "gold": "raw material", "em": 0, "f1": 0.3226, "correct": 1}
+{"query_id": 42787, "pred": "the fluid found in the nucleus of eukaryotic cells", "gold": "nuclear sap", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 71194, "pred": "$1,000 to $2,000", "gold": "$1,000-$2,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 61116, "pred": "$116,429", "gold": "$116,429", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 31571, "pred": "November 1982", "gold": "November 1982", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24016, "pred": "", "gold": "state by state basis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 92216, "pred": "a food derived from organisms whose genetic material (DNA) has been modified in a way that does not occur naturally, e.g", "gold": "Foods derived from organisms", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 23856, "pred": "unknown", "gold": "Olive", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68847, "pred": "$900", "gold": "$900 per square foot", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 70125, "pred": "animal", "gold": "A living creature; an animal", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 88706, "pred": "Emmental or Emmentaler", "gold": "Emmental", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 82082, "pred": "unknown", "gold": "Mineral composition", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66771, "pred": "€40.00", "gold": "€40.00", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 78118, "pred": "unknown", "gold": "Pizza and pasta", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49043, "pred": "1967", "gold": "1967", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 27106, "pred": "", "gold": "A long, thin pod", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 26408, "pred": "Newport County is one of five counties located in the U.S", "gold": "Newport County", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 22740, "pred": "Princess or Queen", "gold": "Princess or Queen", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 98213, "pred": "1", "gold": "transaction SPAM", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 73815, "pred": "", "gold": "Pertussis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85453, "pred": "$2 for 60 minutes", "gold": "$2 for 60 minutes", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24438, "pred": "German, English, Sorbian, Romani, Danish, North Frisian", "gold": "German", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 76116, "pred": "unknown", "gold": "3 Aug 1826", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 83003, "pred": "the si system of measurement is a scientific method of expressing the magnitudes or quantities of important natural phenomena", "gold": "scientific method", "em": 0, "f1": 0.6087, "correct": 1}
+{"query_id": 30907, "pred": "", "gold": "group of phosphate minerals", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 34284, "pred": "", "gold": "Amylase, Lipase, Protease", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 45673, "pred": "a charge nurse is a nurse who is responsible for the operation and management of a hospital facility or department and performs regular nursing assignments such as patient care while acting as", "gold": "charge nurse", "em": 0, "f1": 0.1333, "correct": 1}
+{"query_id": 93452, "pred": "a photodiode is a transducer that takes light energy and converts it into electrical energy", "gold": "a transducer", "em": 0, "f1": 0.3529, "correct": 1}
+{"query_id": 37651, "pred": "$1,000-$3,000 for rigid thermofoil (RTF) or plastic laminate and $2,500-$6,000 for real wood vene", "gold": "$1,000-$3,000", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 69954, "pred": "6 feet apart", "gold": "1 foot", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 101623, "pred": "", "gold": "Italian maschera", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 47586, "pred": "24 hours", "gold": "24 hours", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 29284, "pred": "1 hour and 40 minutes", "gold": "one hour and forty minutes", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32837, "pred": "60 to 90 days", "gold": "60 to 90 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 81969, "pred": "52 days", "gold": "52 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 26250, "pred": "unknown", "gold": "metal oxide", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 77208, "pred": "10-500$ million", "gold": "$10 to $500 million", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 56654, "pred": "submontane forests, lowland forests, and swamps", "gold": "Montane bamboo forests", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 55911, "pred": "", "gold": "auto sales industry", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 40905, "pred": "", "gold": "rod-shaped cytoplasmic protein", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61351, "pred": "120", "gold": "120 to 128", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 98395, "pred": "1, 2, 3, 4, 5, 6, 7", "gold": "pain while swallowing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 69543, "pred": "a concubine in the harem of a Turkish sultan", "gold": "chamber girl or attendant", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 26805, "pred": "Robert J", "gold": "Robert J. Havighurst", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 52672, "pred": "", "gold": "Autosomal dominant", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 77323, "pred": "withdrawn and appearing sad", "gold": "dull or dark", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 75341, "pred": "", "gold": "$200 to $20000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 26769, "pred": "unknown", "gold": "vary widely", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57913, "pred": "", "gold": "quartzite", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 24292, "pred": "rebellion", "gold": "Wished-for child, rebellion, bitter", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 54563, "pred": "", "gold": "Phototherapy", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63340, "pred": "unknown", "gold": "$3587", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85237, "pred": "Hans Selye's theory profoundly influenced the scientific study of stress", "gold": "General Adaptation Syndrome", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 89476, "pred": "1 2 3 4 5", "gold": "headache", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 67848, "pred": "the sebaceous glands of wool-bearing animals", "gold": "domestic sheep", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 35008, "pred": "computer worms are standalone malware computer programs that replicate themselves in order to spread to other computers", "gold": "standalone malware computer program", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 44134, "pred": "a vampire", "gold": "higher vampire", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 35480, "pred": "a tree native to Mexico and Central America, classified in the flowering plant family Lauraceae along with cinnamon, camphor and bay laurel", "gold": "a tree", "em": 0, "f1": 0.0952, "correct": 1}
+{"query_id": 33011, "pred": "unknown", "gold": "having a rough texture", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66371, "pred": "24 to 36 hours", "gold": "24 to 36 hours", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 101868, "pred": "$110", "gold": "$110", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 20735, "pred": "$3.16 a gallon", "gold": "$3.16", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 50536, "pred": "a bic code is a standard format of bank identifier codes approved by the international standard organization (iso)", "gold": "Bank Identifier Codes", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 33766, "pred": "", "gold": "$ 250 a square foot", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 42485, "pred": "3, 11", "gold": "Construction paper", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80971, "pred": "$8,387 per year", "gold": "$7,762 per year", "em": 0, "f1": 0.5714, "correct": 0}
+{"query_id": 35147, "pred": "throat", "gold": "bacterial infection", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 96633, "pred": "2,220,300 adults were incarcerated in U.S", "gold": "2,220,300", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 40838, "pred": "", "gold": "muscle cell", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 19955, "pred": "Count Schlieffen", "gold": "Count Schlieffen", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 73262, "pred": "unknown", "gold": "Cassia cinnamon", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70272, "pred": "unknown", "gold": "a wide variety of infections", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66613, "pred": "programming language", "gold": "a programming language", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 85247, "pred": "$46,907", "gold": "$46,907", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86219, "pred": "3.9 to 5.5 mmol/L (70 to 100 mg/dL)", "gold": "3.9 and 5.5 mmol/L", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 49184, "pred": "$5,223", "gold": "$5,223", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 99678, "pred": "90 degrees Fahrenheit combined with high humidity", "gold": "90 degrees Fahrenheit", "em": 0, "f1": 0.6, "correct": 1}
+{"query_id": 61789, "pred": "$1.04 per square foot", "gold": "$1.04 per square foot", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 48358, "pred": "Congress repealed the Gulf of Tonkin Resolution and passed the War Powers Resolution", "gold": "War Powers Resolution", "em": 0, "f1": 0.4286, "correct": 1}
+{"query_id": 39984, "pred": "Pegasus", "gold": "Gorgon Medusa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 50781, "pred": "1, 2, 3, 4, 5, 6, 7", "gold": "Pain", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 69567, "pred": "30 minutes", "gold": "15 or 20 minutes", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 99830, "pred": "alias dictus", "gold": "alias dictus", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 73697, "pred": "$5 per credit hour for courses offered online", "gold": "$15 plus $5", "em": 0, "f1": 0.2, "correct": 0}
+{"query_id": 46450, "pred": "ADH is also known as vasopressin because it has a vasopressor action", "gold": "vasopressin", "em": 0, "f1": 0.1667, "correct": 1}
+{"query_id": 36341, "pred": "30 days", "gold": "three days to one week", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 81824, "pred": "stress to the temporomandibular joint", "gold": "TMD", "em": 0, "f1": 0.5714, "correct": 0}
+{"query_id": 46905, "pred": "flatten rice into a square and wrap tightly", "gold": "Cook your rice", "em": 0, "f1": 0.2222, "correct": 0}
+{"query_id": 27195, "pred": "unknown", "gold": "too tight shoes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 82306, "pred": "68", "gold": "68", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 79871, "pred": "external candidate sourcing is a method of recruitment that conducts an employee candidate search through external recruitment tools, such as job boards, newspaper advertisements and trade publication announcements", "gold": "method of recruitment", "em": 0, "f1": 0.2069, "correct": 1}
+{"query_id": 49979, "pred": "in the plasma membrane of bacteria", "gold": "plasma membranes", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 71821, "pred": "$288,874", "gold": "$249,900", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80470, "pred": "because they have a legal identity separate from those of their owners", "gold": "legal identity separate", "em": 0, "f1": 0.625, "correct": 1}
+{"query_id": 51326, "pred": "98.6°F (37°C)", "gold": "37°C", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 60349, "pred": "home erectus", "gold": "home erectus", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 83248, "pred": "lock-type canal", "gold": "lock-type canal", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 73779, "pred": "Platyhelminthes, Plathelminthes, or platyhelminths", "gold": "Platyhelminthes", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 27723, "pred": "", "gold": "Cancer Center", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70255, "pred": "$40,000 on up to $85,000", "gold": "$40,000", "em": 0, "f1": 0.4444, "correct": 1}
+{"query_id": 58557, "pred": "limbic system", "gold": "limbic system", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 36093, "pred": "16,634", "gold": "16,634", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 77956, "pred": "a wedge-shaped mark made on written or printed matter to indicate the place where something is to be inserted", "gold": "wedge-shaped mark", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 44498, "pred": "", "gold": "moderate-intensity", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72876, "pred": "chocolate bar brand owned by Mondelēz International, Inc., which acquired the product from former owner Jacobs Suchard in 1990", "gold": "chocolate bar brand", "em": 0, "f1": 0.2727, "correct": 1}
+{"query_id": 90235, "pred": "800-780-6941, Opt 3", "gold": "800-780-6941, 800-233-2160", "em": 0, "f1": 0.5455, "correct": 0}
+{"query_id": 25789, "pred": "$956 billion per year", "gold": "$956 billion per year", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 67837, "pred": "unknown", "gold": "liver disease", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 94920, "pred": "unknown", "gold": "Butter Caramel, Raspberry, Hazelnut, Orange", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29766, "pred": "a non-protein chemical compound that is required for the protein's biological activity", "gold": "non-protein chemical compound", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 69069, "pred": "$33,480", "gold": "$33,480", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 19803, "pred": "", "gold": "hemolysis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 27442, "pred": "", "gold": "fusiform (diamond-shaped) cells", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 69200, "pred": "unknown", "gold": "occasionally", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 83971, "pred": "", "gold": "northern Alaska, Canada, and Greenland", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 102112, "pred": "highly contagious", "gold": "highly contagious", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 47055, "pred": "cirrhosis", "gold": "yellowish", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 64668, "pred": "printed products, food products, concrete, machinery, silver, diatomite, barite, clays, copper, gypsum, limestone, lithium, carbonate", "gold": "printed products", "em": 0, "f1": 0.2353, "correct": 1}
+{"query_id": 46146, "pred": "", "gold": "stimulates the sweat glands", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 91715, "pred": "", "gold": "calcium titanium oxide mineral", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 34131, "pred": "500 hours", "gold": "500 hours", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 75521, "pred": "", "gold": "manipulate a text document", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61696, "pred": "$163,356", "gold": "$163,356", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 69838, "pred": "eczema, rashes, and skin irritation", "gold": "eczema and rashes", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 21216, "pred": "", "gold": "$9,240 and $11,880", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 95499, "pred": "YES", "gold": "YES", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32496, "pred": "the emancipation proclamation was a presidential proclamation issued by Abraham Lincoln on January 1, 1863, during the American Civil War", "gold": "no real impact", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39821, "pred": "unknown", "gold": "Gorgon Medusa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99221, "pred": "honest abe because he gave the correct change to a customer", "gold": "Honest Abe", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 50853, "pred": "the animals that inhabit the forest", "gold": "living organisms", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63672, "pred": "nesting", "gold": "nesting", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 39200, "pred": "", "gold": "Florida", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75776, "pred": "instrumental music", "gold": "instrumental chamber music", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 60316, "pred": "4", "gold": "four", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 80511, "pred": "", "gold": "Cordage", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 60567, "pred": "", "gold": "heat of the eardrum", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 50037, "pred": "suppresses inflammation", "gold": "suppressing inflammation", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 61176, "pred": "united states", "gold": "United States", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 25741, "pred": "a mineral", "gold": "a mineral", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 34531, "pred": "", "gold": "Poussin", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 54666, "pred": "The primary difference between transcription and DNA replication is that only a single strand of mRNA is produced during transcription", "gold": "single strand of mRNA", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 88846, "pred": "colorless", "gold": "colorless", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 52915, "pred": "nuts", "gold": "Nuts", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24053, "pred": "", "gold": "high-fiber foods", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 38664, "pred": "106000", "gold": "$106,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57325, "pred": "", "gold": "one and six hours", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 96150, "pred": "727-1727", "gold": "£727 - £1,727", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 39981, "pred": "", "gold": "John Hanson", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 59923, "pred": "", "gold": "archipelago", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 59361, "pred": "", "gold": "cold sterilization", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 53687, "pred": "", "gold": "separately incorporated branch", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 90727, "pred": "$29,591 - $76,611", "gold": "$44,913", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39124, "pred": "$108K", "gold": "six-figure salaries", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 50835, "pred": "unknown", "gold": "near Hammanskraal", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20123, "pred": "management, care, combating, disease, disorder, therapy, occupational therapy, example, Pedretti, Early, unknown", "gold": "therapy", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 66632, "pred": "protoplasm", "gold": "Protoplasm", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 67087, "pred": "", "gold": "Transcendentalism", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 21464, "pred": "$281.49", "gold": "$281.49", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 70501, "pred": "an associate degree in arts is a two-year undergraduate degree, usually offered at community, junior and technical colleges–although some four-year colleges also offer AA degrees", "gold": "two-year undergraduate degree", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 37981, "pred": "445 days", "gold": "445 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 28854, "pred": "Asia", "gold": "Asia", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 94395, "pred": "unknown", "gold": "No", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 25915, "pred": "", "gold": "Santa Cruz County, Arizona", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 41144, "pred": "a legendary aquatic creature with the upper body of a female human and the tail of a fish", "gold": "legendary aquatic creature", "em": 0, "f1": 0.375, "correct": 1}
+{"query_id": 78594, "pred": "", "gold": "4x", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 30602, "pred": "the nervous system consists of the brain, spinal cord, sensory organs, and all of the nerves that connect these organs with the rest of the body", "gold": "peripheral nervous system", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 62716, "pred": "", "gold": "$3,000 and $7,500", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75084, "pred": "", "gold": "A workflow diagram", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48641, "pred": "27th September", "gold": "Sunday 27th September", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 62185, "pred": "Mpumalanga", "gold": "Mpumalanga", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 20951, "pred": "700-800 dollars is outrageous for timing belt replacement", "gold": "300-400", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 39430, "pred": "golden", "gold": "pale yellow to golden", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 25223, "pred": "Good luck, have fun", "gold": "Good luck, have fun", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 79753, "pred": "", "gold": "historical geographical term", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75004, "pred": "", "gold": "Supply blood to the tissues", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 25140, "pred": "", "gold": "computer and video games", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 51047, "pred": "unknown", "gold": "gram negative rod-shaped bacteria", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 65501, "pred": "deoxyribose", "gold": "deoxyribose", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86271, "pred": "unknown", "gold": "Samarkand", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58767, "pred": "20 minutes for a puppy, 30 minutes to 45 minutes for an adult", "gold": "30 minutes to 45 minutes", "em": 0, "f1": 0.7778, "correct": 1}
+{"query_id": 83729, "pred": "10,971 meters (35,994 feet) deep", "gold": "10,971 meters", "em": 0, "f1": 0.9231, "correct": 1}
+{"query_id": 27462, "pred": "$114", "gold": "$114", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 92013, "pred": "", "gold": "remove the crankset", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 23951, "pred": "bushido", "gold": "code of conduct", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48001, "pred": "$400 + $800 = $1200", "gold": "CA$800", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 92445, "pred": "", "gold": "fictional superhero", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81029, "pred": "unknown", "gold": "Extraterritorial jurisdiction", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 30122, "pred": "2 weeks", "gold": "Two weeks", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 37694, "pred": "$372", "gold": "$372 per semester unit", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 59661, "pred": "a type of beer that is conditioned at low temperatures, normally in cold storage at the brewery, before being delivered to the consumer", "gold": "a type of beer", "em": 0, "f1": 0.2609, "correct": 1}
+{"query_id": 53076, "pred": "a drug that lowers blood pressure", "gold": "group (class) of medicines", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97018, "pred": "", "gold": "Meat tenderizer, sports drinks", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35694, "pred": "$28,000-$50,000 per year on average", "gold": "$28,000-$50,000", "em": 0, "f1": 0.8571, "correct": 1}
+{"query_id": 48742, "pred": "unknown", "gold": "Almost $4,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87659, "pred": "", "gold": "location and cause", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99454, "pred": "", "gold": "an acute-phase protein", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 53477, "pred": "who is like god", "gold": "chalk landing place", "em": 0, "f1": 0.7273, "correct": 0}
+{"query_id": 37026, "pred": "a botanical variety of the species Allium cepa", "gold": "Allium cepa", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 28267, "pred": "a concretion is a hard, compact mass of matter formed by the precipitation of mineral cement within the spaces between particles, and is found in sedimentary rock or", "gold": "hard, compact mass of matter", "em": 0, "f1": 0.3448, "correct": 1}
+{"query_id": 61668, "pred": "unknown", "gold": "$2,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 27272, "pred": "14 years old", "gold": "14", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 38014, "pred": "", "gold": "an injunction", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97972, "pred": "", "gold": "tropical plant", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70975, "pred": "$58,600-$83,900", "gold": "$58,600 and $83,900", "em": 0, "f1": 0.8889, "correct": 1}
+{"query_id": 23041, "pred": "$33450", "gold": "$33450", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 57246, "pred": "allergies, asthma, eczema, premenstrual syndrome, rheumatoid arthritis, fibromyalgia, migraine, menopausal symptoms, chronic", "gold": "many conditions", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 66489, "pred": "a type of recording in which the sensory information about a physical object is described in a medium", "gold": "A type of recording", "em": 0, "f1": 0.3529, "correct": 1}
+{"query_id": 24240, "pred": "indices are designed to be broad measures of performance of an asset class or a subset of that asset class", "gold": "broad measures of performance", "em": 0, "f1": 0.56, "correct": 1}
+{"query_id": 57002, "pred": "ZAN-thuhn", "gold": "ZAN-thuhn", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 20615, "pred": "Chase Farm Hospital in north London", "gold": "Chase Farm Hospital", "em": 1, "f1": 1.0, "correct": 1}

@@ -1,0 +1,9 @@
+[after-base] GPU idle, starting
+######## E7: head-set ablation on qwen (k=20)
+[done] results/gen/qwen25_7b_inst_k20ch3_val_edit_strict_a4.0.jsonl n=700 146s
+qwen25_7b_inst_k20ch3_val_edit_strict_a4.0.jsonl: n=545 skipped=155 EM=24.22 F1=38.02 correct=40.55
+[done] results/gen/qwen25_7b_inst_k20ch4_val_edit_strict_a4.0.jsonl n=700 148s
+qwen25_7b_inst_k20ch4_val_edit_strict_a4.0.jsonl: n=545 skipped=155 EM=24.59 F1=40.46 correct=44.95
+[done] results/gen/qwen25_7b_inst_k20rand_val_edit_strict_a4.0.jsonl n=700 148s
+qwen25_7b_inst_k20rand_val_edit_strict_a4.0.jsonl: n=545 skipped=155 EM=23.85 F1=38.95 correct=43.12
+######## 8B test confirmation
