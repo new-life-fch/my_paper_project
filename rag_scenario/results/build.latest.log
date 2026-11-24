@@ -1,0 +1,4 @@
+excluding 1500 query ids used for fitting heads/probe
+collected 300 fresh queries
+gold slot histogram (stratified): [60, 60, 60, 60, 60]
+wrote /root/autodl-tmp/my_paper_project/rag_scenario/results/rag_eval_set.json
