@@ -1,0 +1,46 @@
+{"query_id": 78640, "pred": "high-born", "gold": "high-born", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 78012, "pred": "To become a gazetted officer, you would need to crack the Civil Services Exam conducted by UPSC, have a graduation degree from any recognized university, and", "gold": "Civil Services Exam", "em": 0, "f1": 0.2963, "correct": 1}
+{"query_id": 100624, "pred": "haberdashery", "gold": "small articles for sewing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 36012, "pred": "Stress corrosion cracking (SCC) is the growth of crack formation in a corrosive environment, leading to unexpected sudden failure of normally ductile metals subjected to tens", "gold": "growth of crack formation", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 100069, "pred": "pickles, catsup, and soft drinks", "gold": "pickles, catsup, and soft drinks", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 25693, "pred": "$2,500 to $5,000", "gold": "$2,500 to $5,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 53655, "pred": "methylbenzene", "gold": "Methylbenzene", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 74797, "pred": "nuts, seeds, acorns, fungus, insects, berries, flowers, tree buds, beech mast, roots, sap tissue, small insects, small bird", "gold": "nuts", "em": 0, "f1": 0.1053, "correct": 1}
+{"query_id": 70520, "pred": "Fermilab is America's premier particle physics laboratory", "gold": "America's premier particle physics laboratory", "em": 0, "f1": 0.8571, "correct": 1}
+{"query_id": 84060, "pred": "decorative plate", "gold": "decorative plate", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 91242, "pred": "Motto", "gold": "a maxim", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 78903, "pred": "unknown", "gold": "doctoral degree in audiology", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99512, "pred": "Ing's daughter, Beauty of Froy, Ing's ride", "gold": "Ing's daughter", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 82048, "pred": "shell textures, filtering procedure, pearls", "gold": "shell texture", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 70060, "pred": "beauty, self aggrandisement", "gold": "Beauty, self aggrandisement", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 49286, "pred": "Maryland and Pennsylvania", "gold": "Baron Baltimore", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97947, "pred": "unknown", "gold": "3 mph", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61383, "pred": "Alprostadil is a type of medicine that causes blood vessels to expand, increasing blood flow throughout the body", "gold": "medicine", "em": 0, "f1": 0.1176, "correct": 1}
+{"query_id": 80660, "pred": "50-60", "gold": "50 and 60", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 49176, "pred": "Insulin and glucagon", "gold": "glucagon and insulin", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 59239, "pred": "$100 to $500", "gold": "$100 to $500", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 21814, "pred": "Spring festival, festival of colours or festival of love", "gold": "festival of colours", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 85651, "pred": "6 years", "gold": "6 years", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 98863, "pred": "grains, legumes, tubers", "gold": "grains legumes tubers", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 50193, "pred": "Pterostilbene is a derivative of Resveratrol, commonly found in blueberries and grapes, used in Ayurvedic medicine, and extracted", "gold": "a derivative of Resveratrol", "em": 0, "f1": 0.3, "correct": 1}
+{"query_id": 25200, "pred": "314 calories for the classic buttermilk waffle and 384 calories for the chocolate chip waffle", "gold": "314 calories", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 28339, "pred": "$1-$4 per inch of stump diameter", "gold": "$1.50 per inch", "em": 0, "f1": 0.7692, "correct": 1}
+{"query_id": 73353, "pred": "4 to 21 days", "gold": "4 to 21 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 70202, "pred": "NAC has been used since the mid 90’s for treating neurodegenerative conditions and in upper respiratory combination drugs", "gold": "treating neurodegenerative conditions", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 70944, "pred": "unknown", "gold": "abnormal narrowing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58173, "pred": "Poland", "gold": "near the village of Treblinka", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29498, "pred": "$300 to $1,000", "gold": "$300 and $1,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 72329, "pred": "procedure", "gold": "a procedure", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 61652, "pred": "bacterial infection", "gold": "bacterial infection", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 101357, "pred": "unknown", "gold": "northern Melbourne, Victoria, Australia", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 30212, "pred": "one to two hours", "gold": "One to two hours", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32033, "pred": "$47,900", "gold": "$47,900", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 25829, "pred": "$37,170", "gold": "$37,170", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 70268, "pred": "$2,745 to $4,825 a month", "gold": "$2,745 a month", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 32920, "pred": "Caliban is a main male character in Showtime TV show Penny Dreadful", "gold": "Rory Kinnear", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29107, "pred": "Down's syndrome, Edward's syndrome, Patau syndrome, Cri du chat syndrome", "gold": "Down's syndrome", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 68916, "pred": "Defender of men, helper", "gold": "Defender of men, helper", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 67306, "pred": "unknown", "gold": "inflammatory disorder", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48006, "pred": "Mid-Atlantic ridge, Red Sea Rift, Baikal Rift Zone, East African Rift, East Pacific Rise, Gakkel Ridge, Galapagos Rise", "gold": "Mid-Atlantic ridge", "em": 0, "f1": 0.2727, "correct": 1}
+{"query_id": 46834, "pred": "$59,000", "gold": "$59,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 48432, "pred": "Energy production", "gold": "production of energy", "em": 1, "f1": 1.0, "correct": 1}

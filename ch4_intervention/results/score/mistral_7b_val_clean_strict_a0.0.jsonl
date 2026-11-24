@@ -1,0 +1,46 @@
+{"query_id": 78640, "pred": "high-born", "gold": "high-born", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 78012, "pred": "crack civil services exam conducted by upsc", "gold": "Civil Services Exam", "em": 0, "f1": 0.7273, "correct": 1}
+{"query_id": 100624, "pred": "sewing articles", "gold": "small articles for sewing", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 36012, "pred": "Passage-2: The scale at the bottom is in millimetres", "gold": "growth of crack formation", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 100069, "pred": "Passage-2: Sodium benzoate is a preservative that is used in many foods and beverages", "gold": "pickles, catsup, and soft drinks", "em": 0, "f1": 0.1053, "correct": 0}
+{"query_id": 25693, "pred": "$2,500 to $5,000", "gold": "$2,500 to $5,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 53655, "pred": "methylbenzene", "gold": "Methylbenzene", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 74797, "pred": "nuts and seeds", "gold": "nuts", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 70520, "pred": "Passage-2: The National Aeronautics and Space Administration (NASA) is an independent agency of the United States Federal Government responsible", "gold": "America's premier particle physics laboratory", "em": 0, "f1": 0.0952, "correct": 0}
+{"query_id": 84060, "pred": "Passage-2: The first step in removing a faucet escutcheon is to remove the handles", "gold": "decorative plate", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 91242, "pred": "a maxim, a phrase meant to formally summarize the general motivation or intention of an individual, family, social group or organization", "gold": "a maxim", "em": 0, "f1": 0.4545, "correct": 1}
+{"query_id": 78903, "pred": "Passage-2: Education Requirements", "gold": "doctoral degree in audiology", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99512, "pred": "beauty of froy", "gold": "Ing's daughter", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 82048, "pred": "Passage-2: The first thing that comes to mind when we think of a computer is a desktop computer", "gold": "shell texture", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70060, "pred": "Question: what peacock feathers represent", "gold": "Beauty, self aggrandisement", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49286, "pred": "#### Top Answer", "gold": "Baron Baltimore", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97947, "pred": "Passage-2: Calories Burned-Treadmill: 3 mph (20 minutes per mile)", "gold": "3 mph", "em": 0, "f1": 0.7059, "correct": 1}
+{"query_id": 61383, "pred": "Passage-2: The most common side effects of alprostadil are pain, redness, and swelling at the injection site", "gold": "medicine", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80660, "pred": "50-60", "gold": "50 and 60", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 49176, "pred": "insulin and glucagon", "gold": "glucagon and insulin", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 59239, "pred": "$100-$500", "gold": "$100 to $500", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 21814, "pred": "Passage-2: The 2019 Cricket World Cup was the twelfth Cricket World Cup, organised by the International", "gold": "festival of colours", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85651, "pred": "6 years", "gold": "6 years", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 98863, "pred": "grains legumes tubers", "gold": "grains legumes tubers", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 50193, "pred": "Question: what is the equivalent of eating over 10 cups of blueberries", "gold": "a derivative of Resveratrol", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 25200, "pred": "314", "gold": "314 calories", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 28339, "pred": "$1.50 per inch of diameter for the first stump and $1 per inch for additional stumps with a minimum of $35", "gold": "$1.50 per inch", "em": 0, "f1": 0.4615, "correct": 1}
+{"query_id": 73353, "pred": "4-21 days", "gold": "4 to 21 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 70202, "pred": "unknown", "gold": "treating neurodegenerative conditions", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70944, "pred": "Passage-2: The ostiomeatal complex (OMC) is a group of structures in the nose that are important for the drainage", "gold": "abnormal narrowing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58173, "pred": "Poland", "gold": "near the village of Treblinka", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29498, "pred": "$3.50", "gold": "$300 and $1,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72329, "pred": "Passage-2: A bronchoscopy is a procedure that allows your doctor to look at your airway through a thin viewing instrument called a bron", "gold": "a procedure", "em": 0, "f1": 0.0952, "correct": 1}
+{"query_id": 61652, "pred": "bacteria", "gold": "bacterial infection", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 101357, "pred": "Melbourne", "gold": "northern Melbourne, Victoria, Australia", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 30212, "pred": "1-2 hours", "gold": "One to two hours", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 32033, "pred": "$47,900", "gold": "$47,900", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 25829, "pred": "$37,170", "gold": "$37,170", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 70268, "pred": "Passage-2: The average salary of a nurse in the USA is $60,000 a year", "gold": "$2,745 a month", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 32920, "pred": "the creature", "gold": "Rory Kinnear", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29107, "pred": "Down's syndrome, Edward's syndrome, Patau syndrome, Cri du chat syndrome", "gold": "Down's syndrome", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 68916, "pred": "Question: what does the name alexia mean", "gold": "Defender of men, helper", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 67306, "pred": "unknown", "gold": "inflammatory disorder", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48006, "pred": "East African Rift", "gold": "Mid-Atlantic ridge", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 46834, "pred": "$59,000", "gold": "$59,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 48432, "pred": "Passage-2: The main function of mitochondria is the production of energy during the production of adenosine triphosphate", "gold": "production of energy", "em": 0, "f1": 0.3333, "correct": 1}
