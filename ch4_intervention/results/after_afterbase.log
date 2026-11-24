@@ -1,0 +1,8 @@
+[after-afterbase] GPU idle, starting E3
+== n=1 baseline
+[done] results/gen/qwen25_7b_inst_sweep_n1_rag_strict_a0.0.jsonl n=1500 132s
+qwen25_7b_inst_sweep_n1_rag_strict_a0.0.jsonl: n=1500 skipped=0 EM=37.93 F1=52.23 correct=58.73
+== n=1 edit
+[done] results/gen/qwen25_7b_inst_sweep_n1_edit_strict_a4.0.jsonl n=1500 140s
+qwen25_7b_inst_sweep_n1_edit_strict_a4.0.jsonl: n=1500 skipped=0 EM=40.80 F1=55.89 correct=62.07
+== n=2 baseline

@@ -7,3 +7,8 @@ qwen25_7b_inst_k20ch4_val_edit_strict_a4.0.jsonl: n=545 skipped=155 EM=24.59 F1=
 [done] results/gen/qwen25_7b_inst_k20rand_val_edit_strict_a4.0.jsonl n=700 148s
 qwen25_7b_inst_k20rand_val_edit_strict_a4.0.jsonl: n=545 skipped=155 EM=23.85 F1=38.95 correct=43.12
 ######## 8B test confirmation
+[done] results/gen/llama31_8b_inst_test_rag_strict_a4.0.jsonl n=3450 814s
+[done] results/gen/llama31_8b_inst_test_edit_strict_a4.0.jsonl n=3450 824s
+llama31_8b_inst_test_rag_strict_a4.0.jsonl: n=2790 skipped=660 EM=22.19 F1=43.78 correct=49.43
+llama31_8b_inst_test_edit_strict_a4.0.jsonl: n=2790 skipped=660 EM=24.12 F1=44.92 correct=48.06
+######## AFTER-BASE DONE
