@@ -38,7 +38,9 @@ def main() -> None:
     base_path = Path(args.scores) / f"{args.tag}_{args.split}_rag_strict_a0.0.jsonl"
     base = load(base_path)
     rows = []
-    for path in sorted(Path(args.scores).glob(f"{args.tag}_{args.split}_*_strict_a*.jsonl")):
+    cands = [p for p in Path(args.scores).glob(f"*_{args.split}_*_strict_a*.jsonl")
+             if p.name.startswith(args.tag + "_")]
+    for path in sorted(cands):
         d = load(path)
         qs = sorted(set(base) & set(d))
         if not qs:
@@ -52,7 +54,7 @@ def main() -> None:
         df1, lo, hi, pv = boot(bf, tf)
         dc = tc.mean() - bc.mean()
         de = te.mean() - be.mean()
-        name = path.name.replace(f"{args.tag}_{args.split}_", "").replace("_strict", "").replace(".jsonl", "")
+        name = path.name.replace(".jsonl", "").replace(f"_{args.split}_", " ").replace("_strict", "").replace(args.tag + "_", "")
         rows.append((name, 100 * tf.mean(), 100 * df1, 100 * lo, 100 * hi, pv, 100 * dc, 100 * de))
 
     print(f"{'condition':28s} {'F1':>6s} {'dF1':>7s} {'CI':>17s} {'p_le0':>6s} {'dCorr':>7s} {'dEM':>7s}")
