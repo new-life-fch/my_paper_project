@@ -1,0 +1,22 @@
+{
+  "val": {
+    "n": 545,
+    "l0_pass": 360,
+    "l0_rate": 0.661,
+    "pos_among_l0": 250,
+    "pos_rate_among_l0": 0.694,
+    "missing_score": 155,
+    "f1_clean_mean": 57.63,
+    "f1_rag_mean": 41.15
+  },
+  "train": {
+    "n": 3492,
+    "l0_pass": 2258,
+    "l0_rate": 0.647,
+    "pos_among_l0": 1425,
+    "pos_rate_among_l0": 0.631,
+    "missing_score": 1008,
+    "f1_clean_mean": 56.88,
+    "f1_rag_mean": 39.6
+  }
+}
