@@ -148,7 +148,7 @@ def main() -> None:
         for layer in {l for l, *_ in heads}:
             mod = model.model.layers[layer].self_attn.o_proj
             handles.append(mod.register_forward_pre_hook(hook_factory(layer)))
-    out_path = Path(args.out) / f"{args.tag_out or args.tag}_{args.condition}_{style}_a{args.alpha}.jsonl"
+    out_path = Path(args.out) / f"{args.tag_out or args.tag}_{args.split}_{args.condition}_{style}_a{args.alpha}.jsonl"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     t0 = time.time()

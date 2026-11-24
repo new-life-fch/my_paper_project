@@ -116,6 +116,18 @@ def main() -> None:
     for k in KS:
         topk[str(k)] = [[int(i // H), int(i % H)] for i in order[:k]]
 
+    # 组合探针（与第三章 attn 探针同规格）：top-K 拼接后标准化再训一个 LR
+    combined = {}
+    for k in KS:
+        sel = topk[str(k)]
+        ftr = np.concatenate([Xtr[:, l, h, :] for l, h in sel], axis=1)
+        fva = np.concatenate([Xva[:, l, h, :] for l, h in sel], axis=1)
+        mu, sd = ftr.mean(0), ftr.std(0) + 1e-6
+        clf = LogisticRegression(C=args.C, solver="liblinear", max_iter=1000)
+        clf.fit((ftr - mu) / sd, ytr)
+        combined[str(k)] = float(roc_auc_score(yva, clf.decision_function((fva - mu) / sd)))
+        print(f"  combined K={k}: val AUC={combined[str(k)]:.3f}", flush=True)
+
     # 纯文本基线
     rows_tr = [json.loads(x) for x in (data / "contexts_train.jsonl").read_text(encoding="utf-8").split("\n") if x.strip()]
     rows_va = [json.loads(x) for x in (data / "contexts_val.jsonl").read_text(encoding="utf-8").split("\n") if x.strip()]
@@ -138,12 +150,27 @@ def main() -> None:
         "topk": topk,
         "dirs": {k: dirs[k] for k in [f"{l},{h}" for l, h in topk["96"]]},
         "sigmas": {k: sigmas[k] for k in [f"{l},{h}" for l, h in topk["96"]]},
+        "combined_auc": combined,
         "text_baseline_auc": base_auc,
     }
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
     path = out_dir / f"{args.tag}.json"
     path.write_text(json.dumps(out, ensure_ascii=False))
+
+    # 导出 30_generate.py --heads 直接可用的文件
+    for k in KS:
+        heads = topk[str(k)]
+        blob = {
+            "tag": args.tag,
+            "K": k,
+            "heads": heads,
+            "dirs": {f"{l},{h}": dirs[f"{l},{h}"] for l, h in heads},
+            "sigmas": {f"{l},{h}": sigmas[f"{l},{h}"] for l, h in heads},
+            "val_auc_mean_heads": float(np.mean([auc[l, h] for l, h in heads])),
+            "val_auc_combined": combined[str(k)],
+        }
+        (out_dir / f"{args.tag}_k{k}_heads.json").write_text(json.dumps(blob))
     print(f"[save] {path} top AUC={ranking[0][2]:.3f} at {ranking[0][:2]} | text-baseline AUC={base_auc:.3f}")
 
 

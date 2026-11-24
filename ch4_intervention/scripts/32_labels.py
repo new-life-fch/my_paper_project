@@ -48,13 +48,14 @@ def main() -> None:
     args = ap.parse_args()
 
     data = Path(args.data)
-    clean = load_score(Path(args.scores) / f"{args.tag}_clean_strict_a0.0.jsonl")
-    rag = load_score(Path(args.scores) / f"{args.tag}_rag_strict_a0.0.jsonl")
-    print(f"[load] clean={len(clean)} rag={len(rag)}")
+    print(f"[score dir] {args.scores}")
 
     stats = {}
     for split in args.splits.split(","):
         split = split.strip()
+        clean = load_score(Path(args.scores) / f"{args.tag}_{split}_clean_strict_a0.0.jsonl")
+        rag = load_score(Path(args.scores) / f"{args.tag}_{split}_rag_strict_a0.0.jsonl")
+        print(f"[load {split}] clean={len(clean)} rag={len(rag)}")
         rows = [
             json.loads(l)
             for l in (data / f"contexts_{split}.jsonl").read_text(encoding="utf-8").split("\n")
