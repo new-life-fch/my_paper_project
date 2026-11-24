@@ -1,0 +1,12 @@
+{
+  "val": {
+    "n": 545,
+    "l0_pass": 360,
+    "l0_rate": 0.661,
+    "pos_among_l0": 250,
+    "pos_rate_among_l0": 0.694,
+    "missing_score": 155,
+    "f1_clean_mean": 57.63,
+    "f1_rag_mean": 41.15
+  }
+}

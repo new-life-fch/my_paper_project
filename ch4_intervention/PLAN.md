@@ -86,7 +86,10 @@ MS MARCO v1.1（本地 HF 缓存，`microsoft/ms_marco`）：
 - 输出 JSON：`{short_answer, aliases[], answerable, evidence_span}`；
 - 约束：`short_answer` ≤ 4 词；`aliases` ≤ 5；`answerable=false` 的样本进"不可答"桶，**不用于训练、不进主评测**；
 - 缓存：`data/answers.jsonl`（一行一条，含 `query_id`），逐条 append，断点续跑；失败重试 3 次，仍失败记 `null` 并计数；
-- 规模：约 5,000–8,000 条（训练 3,000 + 验证 500 + 测试 1,500 + 备用）。
+- 规模：约 8,000–9,000 条（训练 4,500 + 验证 700 + 测试 3,450 + 余量）——**只做这一遍**；
+- **省 token 的口径**：规范化每 query 只调一次，之后所有"答对/答错"判定都用规范化答案做
+  字符串匹配（`normalize_answer` + 别名），**不再对每条生成答案调判官**；
+  判官只在两处用：①规范化 ②κ 一致性抽样 300 条；
 
 ### 3.4 划分
 
@@ -103,15 +106,19 @@ MS MARCO v1.1（本地 HF 缓存，`microsoft/ms_marco`）：
 - **上下文**：固定 5 段（1 金 + 4 个同 query 的未选中段）；金标位置 5 个槽位**分层各 20%**，种子固定；
 - **提示**：沿用 `ch4_legacy/rag_act/RAG/utils/prompts_templates.py` 的 `qa` 模板（`Passage-k:` 编号 +
   `Question:` + `Answer:`），末尾加一句强约束"Answer with a single short phrase; do not explain."
-  instruct 模型走 chat template；base 模型走 completion 形式（同样文本，不加角色标记）；
+  instruct 模型走 chat template；base 模型走 completion 形式（同样文本，不加角色标记）。
+  base 模型容易续写跑飞，截断规则：取到第一个句号/换行/"\n" 为止，且最多 12 个词；
 - **解码**：贪心，`max_new_tokens=32`，遇 eos 即停；抽答案 = 第一行 + 去首尾空白 + 去句末标点。
   不允许"先解释再给答案"——旧实验 EM=0.003 就是栽在这；
 - **条件**（同一份提示只生成一次）：
   1. Naive LLM（不给段落，下界）
   2. Naive RAG（5 段）
   3. CoT（"think step by step, then answer"）
-  4. EvidITI（K、α、方向全部由验证集定）
+  4. **本文方法**（K、α、方向全部由验证集定）
   5. **α=0 恒等对照**：必须与 Naive RAG **逐字相同**，用来证明干预管线本身不改输出
+
+> 基线只有 Naive LLM / Naive RAG / CoT 三个。**旧 EvidITI 方法不作为对照复现**（跑不起来，也没意义）；
+> 消融实验也不再重复跑一遍完整方法，直接引用 E2 的同一批结果。
 - **指标**：主 = 规范化答案上的 **EM / F1**（`short_answer` + `aliases`，`normalize_answer`）；
   辅 = **判官准确率**（DeepSeek，条件盲：只给 query、待判答案、参考答案清单）；
   全部按 query **配对**，自助法 5,000 次，报 95% CI；
@@ -169,7 +176,7 @@ MS MARCO 本身**就是"附带检索片段"的数据集**：10 段是 Bing 真�
   在答案末位取激活会让探针看到"答案已经说出来之后"的状态，与施加干预的位置不是同一个分布；
 - 因此：**主设计在 prompt 末位**；
 - **旧构造彻底不作保留**：teacher forcing 的"同提示 + 不同答案"版本不实现、不做对照、不进主表。
-  它唯一的用处是解释旧实验为什么测不出东西（§2），写进正文"与旧实验的差异"即可。
+  它唯一的用处是解释旧实验为什么测不出东西（§2）。
 
 ### 5.2 抓取
 
@@ -291,7 +298,9 @@ MS MARCO 本身**就是"附带检索片段"的数据集**：10 段是 Bing 真�
 4. **衔接**：B + C，不做 D（探针门控）。E3/E7 最后做。
 5. **旧构造**（teacher forcing + 答案末位提取）：**不实现、不做对照**。
 
-**仍待确认**：答辩时间（决定 E3/E7 与 TriviaQA 第二数据集做不做）。
+6. **对照**：基线只保留 Naive LLM / Naive RAG / CoT；旧 EvidITI 不复现，消融不重复跑完整方法。
+7. **第二数据集**：TriviaQA-rc 暂定，等 E2 出结果后再决定。
+8. **节奏**：按阶段推进，不设答辩倒排。
 
 ---
 
@@ -310,3 +319,29 @@ ch4_intervention/
 
 命名约定：脚本一律 `NN_动词.py`（如 `10_build_contexts.py`、`20_extract.py`、`30_probe.py`），
 结果一律 `<实验号>_<模型tag>_<条件>.json`，日志同名 `.log`。
+
+---
+
+## 15. 进度记录（每次跑完更新）
+
+### 2026-11-24 · 数据与冒烟
+
+| 步骤 | 结果 |
+|---|---|
+| 上下文构造（`10_build_contexts.py`） | 扫 82,326 行 → 候选 45,373 → test 3,450 / val 700 / train 4,500（金标位置 5 槽均分） |
+| 丢弃原因 | 噪声段含答案 14,537；金标缺答案 8,858；非唯一金标 10,403；段落不足 1,430；与第三章重叠 1,500 |
+| 答案规范化（`11_canonicalize.py`，**deepseek-chat**） | 7,230 条成功；3.01M 输入 + 0.43M 输出 token；**22.4% 判为"压不成短答案"**（定义题为主） |
+| 可答 query | test **2,790** / val **545** / train **3,492** |
+| E0a 生成（Llama-3.2-3B-Inst，strict 提示，val 545） | 干净上下文：F1 **57.63**，correct **66.06%**，EM 36.70；5 段噪声：F1 **41.15**，correct **54.13%**，EM 18.90 |
+| G0（干净 F1 ≥ 0.45） | **通过**（57.63） |
+| L0 通过率 | **66.1%**（360/545）；L0 内正例率 **69.4%**（250/360） |
+| nnsight 抽取校验 | 与 HF `o_proj` forward_pre_hook 逐位比对 **max|Δ| = 0.000e+00** |
+| 抽取速度 | 0.05–0.09 s/row（batch 16，warmup 后）；train.npz 774 MB / val.npz 120 MB |
+
+**模型口径的说明**：规范化用的是 `deepseek-chat`（跑完才发现应当用 `deepseek-flash`）；
+已有的 7,230 条结果保留（重跑要再花 ~3.4M token，属于浪费），后续 API 调用（判官一致性等）
+统一用 `deepseek-flash`，并在论文附录注明两处分别用了哪个模型。
+
+**提示模板的偏离**：主实验默认用 `strict`（只许依据给定段落），而不是 RAG-ACT 的 `legacy`
+（含 "or your internal knowledge"）。理由：依从性标签要求"答对"能归因于证据；
+`legacy` 版本保留为 E4 的提示消融。
