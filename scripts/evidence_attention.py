@@ -123,6 +123,8 @@ def eligible_contexts(qids, labels, rows, rng, n_pos=1, n_neg=4):
             "gold_idx": int(np.argmax([y for _, y in rr])),
             "passages": [rows[r]["passage"] for r, _ in rr],
             "query": rows[rr[0][0]]["query"],
+            "query_words": rows[rr[0][0]]["query"].lower().split(),
+            "passage_words": [rows[r]["passage"].lower().split() for r, _ in rr],
         })
     return out
 
@@ -167,7 +169,8 @@ def measure(contexts, tok, model, n_layers, n_heads, args):
             pos_bias[li] += mass[li]
         n_by_slot[c["gold_idx"]] += 1
         ctx_records.append({"gold_pos": c["gold_idx"], "probe_scores": c["probe_scores"],
-                            "mass": mass})
+                            "mass": mass, "query_words": c["query_words"],
+                            "passage_words": c["passage_words"]})
         n_ok += 1
         del out
         if torch.cuda.is_available():
@@ -195,6 +198,57 @@ def measure(contexts, tok, model, n_layers, n_heads, args):
         "pos_bias": pos_bias / max(n_ok, 1),
         "ctx": ctx_records,
     }
+
+
+def identify(ctx_recs, flat_set, n_heads):
+    """Can this head set PICK the evidence among the five candidates?
+
+    `mean_normalized` measures sensitivity (does the set allocate extra attention
+    to the evidence when present). Identification is a different question: rank
+    the five passages by this set's attention mass and look at where the evidence
+    lands. This is what "can they identify the gold passage" means operationally.
+    """
+    L = np.array([i // n_heads for i in flat_set])
+    H = np.array([i % n_heads for i in flat_set])
+    agg = np.stack([rec["mass"][L, H, :].sum(axis=0) for rec in ctx_recs])  # [n,5]
+    ranks = np.array([int(np.where(np.argsort(agg[i])[::-1]
+                                   == rec["gold_pos"])[0][0]) + 1
+                      for i, rec in enumerate(ctx_recs)])
+    # per-context AUC: evidence vs the four others (ties count 0.5)
+    aucs = []
+    for i, rec in enumerate(ctx_recs):
+        g = agg[i][rec["gold_pos"]]
+        others = np.delete(agg[i], rec["gold_pos"])
+        aucs.append(float((g > others).mean() + 0.5 * (g == others).mean()))
+    ranks = ranks.astype(int)
+    n = len(ranks)
+    return {
+        "mean_gold_rank": round(float(ranks.mean()), 4),
+        "chance_rank": 3.0,
+        "top1_accuracy": round(float((ranks == 1).mean()), 4),
+        "top2_accuracy": round(float((ranks <= 2).mean()), 4),
+        "gold_rank_histogram": np.bincount(ranks, minlength=6).tolist()[1:],
+        "mean_auc_evidence_vs_others": round(float(np.mean(aucs)), 4),
+        "n_contexts": int(n),
+    }
+
+
+def lexical_rank(ctx_recs):
+    """Gold rank by query-passage lexical overlap.
+
+    Confound check: if the evidence passage also wins on plain word overlap, then
+    attention "finding" it may just be lexical matching, not relevance.
+    """
+    ranks = []
+    for rec in ctx_recs:
+        q = set(rec["query_words"])
+        sc = [len(q & set(pw)) / max(len(q), 1) for pw in rec["passage_words"]]
+        ranks.append(int(np.where(np.argsort(sc)[::-1] == rec["gold_pos"])[0][0]) + 1)
+    ranks = np.array(ranks)
+    return {"mean_gold_rank_by_overlap": round(float(ranks.mean()), 4),
+            "chance_rank": 3.0,
+            "top1_accuracy_by_overlap": round(float((ranks == 1).mean()), 4),
+            "gold_rank_histogram_by_overlap": np.bincount(ranks, minlength=6).tolist()[1:]}
 
 
 def within_context(ctx_recs, flat_set, n_heads, n_boot, seed):
@@ -348,6 +402,12 @@ def main():
                                                 tst["norm_balanced"].shape)[1]),
         },
         "within_context": {"decodability20": wd, "attention20": wa},
+        "identification": {
+            "decodability20": identify(tst["ctx"], sel_decod, n_heads),
+            "attention20": identify(tst["ctx"], sel_attn, n_heads),
+            "all_heads": identify(tst["ctx"], all_flat, n_heads),
+            "lexical_overlap_control": lexical_rank(tst["ctx"]),
+        },
         "per_head_norm_balanced_test": [
             [round(float(tst["norm_balanced"][l, h]), 4) for h in range(n_heads)]
             for l in range(n_layers)],
@@ -373,6 +433,15 @@ def main():
           f"(chance 3.0), hist {wd['gold_rank_histogram']}")
     print(f"  Spearman decod-20 {wd['spearman_mean']:+.4f} CI {wd['spearman_ci95']} | "
           f"attn-20 {wa['spearman_mean']:+.4f} CI {wa['spearman_ci95']}")
+    idn = rep["identification"]
+    for k in ("decodability20", "attention20", "all_heads"):
+        v = idn[k]
+        print(f"  IDENTIFY {k:14s} gold rank {v['mean_gold_rank']:.3f} (chance 3.0), "
+              f"top1 {v['top1_accuracy']:.3f}, top2 {v['top2_accuracy']:.3f}, "
+              f"AUC {v['mean_auc_evidence_vs_others']:.3f}")
+    lv = idn["lexical_overlap_control"]
+    print(f"  lexical-overlap baseline: gold rank {lv['mean_gold_rank_by_overlap']:.3f}, "
+          f"top1 {lv['top1_accuracy_by_overlap']:.3f}")
     print(f"\nwrote {p}  ({rep['elapsed_sec']}s)")
     return 0
 

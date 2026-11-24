@@ -174,6 +174,65 @@
       "n_contexts": 188
     }
   },
+  "identification": {
+    "decodability20": {
+      "mean_gold_rank": 2.6117,
+      "chance_rank": 3.0,
+      "top1_accuracy": 0.2819,
+      "top2_accuracy": 0.5053,
+      "gold_rank_histogram": [
+        53,
+        42,
+        42,
+        27,
+        24
+      ],
+      "mean_auc_evidence_vs_others": 0.5971,
+      "n_contexts": 188
+    },
+    "attention20": {
+      "mean_gold_rank": 2.2287,
+      "chance_rank": 3.0,
+      "top1_accuracy": 0.4202,
+      "top2_accuracy": 0.633,
+      "gold_rank_histogram": [
+        79,
+        40,
+        29,
+        27,
+        13
+      ],
+      "mean_auc_evidence_vs_others": 0.6928,
+      "n_contexts": 188
+    },
+    "all_heads": {
+      "mean_gold_rank": 2.7872,
+      "chance_rank": 3.0,
+      "top1_accuracy": 0.1809,
+      "top2_accuracy": 0.4362,
+      "gold_rank_histogram": [
+        34,
+        48,
+        54,
+        28,
+        24
+      ],
+      "mean_auc_evidence_vs_others": 0.5532,
+      "n_contexts": 188
+    },
+    "lexical_overlap_control": {
+      "mean_gold_rank_by_overlap": 2.7234,
+      "chance_rank": 3.0,
+      "top1_accuracy_by_overlap": 0.266,
+      "gold_rank_histogram_by_overlap": [
+        50,
+        45,
+        30,
+        33,
+        30
+      ]
+    }
+  },
   "per_head_norm_balanced_test": [
     [
       1.008,
@@ -1264,5 +1323,5 @@
       1.11
     ]
   ],
-  "elapsed_sec": 118.4
+  "elapsed_sec": 114.1
 }
