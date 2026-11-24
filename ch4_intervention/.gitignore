@@ -1,0 +1,4 @@
+# 派生数据体积大，不进 git；只保留 data/samples/ 的样例
+data/*.jsonl
+data/*.json
+!data/samples/

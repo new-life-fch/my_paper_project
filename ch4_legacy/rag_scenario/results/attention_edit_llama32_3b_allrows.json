@@ -1,0 +1,58 @@
+{
+  "tag": "llama32_3b",
+  "model": "meta-llama/Llama-3.2-3B",
+  "n_contexts": 100,
+  "n_layers_model": 28,
+  "n_heads_model": 24,
+  "head_set": "evidence-attention top-20 (selected on VAL)",
+  "n_heads_in_set": 20,
+  "protocol": "additive bias beta on the evidence span's attention logits, before softmax, at the FINAL query row, for the selected heads at the edited layer; causal mask/scaling/softmax otherwise unchanged. Endpoints: gold attention share at the edited layer (mechanical) and at the final layer (propagation). Controls: same bias on a random non-evidence span of equal length.",
+  "betas": [
+    2.0,
+    4.0
+  ],
+  "scope": "all query rows",
+  "edited_layers": [
+    15
+  ],
+  "results": {
+    "L15": {
+      "heads": [
+        15,
+        18,
+        19,
+        22
+      ],
+      "baseline_target_layer_share": 0.1908,
+      "baseline_final_layer_share_same_slots": 0.18195,
+      "baseline_final_layer_share_all_heads": 0.17863,
+      "conditions": {
+        "beta=2.0": {
+          "target_layer_share_gold": 0.5557,
+          "target_layer_share_randspan": 0.10951,
+          "final_layer_share_gold_same_slots": 0.18758,
+          "final_layer_share_randspan_same_slots": 0.17977,
+          "final_layer_share_gold_all_heads": 0.18097,
+          "final_layer_share_randspan_all_heads": 0.17727,
+          "kl_vs_baseline_gold": 0.053149,
+          "kl_vs_baseline_randspan": 0.086623,
+          "top1_agreement_gold": 0.9,
+          "top1_agreement_randspan": 0.88
+        },
+        "beta=4.0": {
+          "target_layer_share_gold": 0.87044,
+          "target_layer_share_randspan": 0.03245,
+          "final_layer_share_gold_same_slots": 0.18952,
+          "final_layer_share_randspan_same_slots": 0.17807,
+          "final_layer_share_gold_all_heads": 0.1804,
+          "final_layer_share_randspan_all_heads": 0.17649,
+          "kl_vs_baseline_gold": 0.351762,
+          "kl_vs_baseline_randspan": 0.441446,
+          "top1_agreement_gold": 0.66,
+          "top1_agreement_randspan": 0.72
+        }
+      }
+    }
+  },
+  "elapsed_sec": 100.0
+}

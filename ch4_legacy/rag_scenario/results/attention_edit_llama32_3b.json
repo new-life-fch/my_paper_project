@@ -1,0 +1,95 @@
+{
+  "tag": "llama32_3b",
+  "model": "meta-llama/Llama-3.2-3B",
+  "n_contexts": 100,
+  "n_layers_model": 28,
+  "n_heads_model": 24,
+  "head_set": "evidence-attention top-20 (selected on VAL)",
+  "n_heads_in_set": 20,
+  "protocol": "additive bias beta on the evidence span's attention logits, before softmax, at the FINAL query row, for the selected heads at the edited layer; causal mask/scaling/softmax otherwise unchanged. Endpoints: gold attention share at the edited layer (mechanical) and at the final layer (propagation). Controls: same bias on a random non-evidence span of equal length.",
+  "betas": [
+    2.0,
+    4.0
+  ],
+  "edited_layers": [
+    15,
+    18
+  ],
+  "results": {
+    "L15": {
+      "heads": [
+        15,
+        18,
+        19,
+        22
+      ],
+      "baseline_target_layer_share": 0.1908,
+      "baseline_final_layer_share_same_slots": 0.18195,
+      "baseline_final_layer_share_all_heads": 0.17863,
+      "conditions": {
+        "beta=2.0": {
+          "target_layer_share_gold": 0.5557,
+          "target_layer_share_randspan": 0.10951,
+          "final_layer_share_gold_same_slots": 0.19152,
+          "final_layer_share_randspan_same_slots": 0.17939,
+          "final_layer_share_gold_all_heads": 0.18424,
+          "final_layer_share_randspan_all_heads": 0.17691,
+          "kl_vs_baseline_gold": 0.04895,
+          "kl_vs_baseline_randspan": 0.092907,
+          "top1_agreement_gold": 0.88,
+          "top1_agreement_randspan": 0.84
+        },
+        "beta=4.0": {
+          "target_layer_share_gold": 0.87044,
+          "target_layer_share_randspan": 0.03245,
+          "final_layer_share_gold_same_slots": 0.20448,
+          "final_layer_share_randspan_same_slots": 0.17574,
+          "final_layer_share_gold_all_heads": 0.192,
+          "final_layer_share_randspan_all_heads": 0.17444,
+          "kl_vs_baseline_gold": 0.37026,
+          "kl_vs_baseline_randspan": 0.498352,
+          "top1_agreement_gold": 0.69,
+          "top1_agreement_randspan": 0.66
+        }
+      }
+    },
+    "L18": {
+      "heads": [
+        1,
+        11,
+        18,
+        19
+      ],
+      "baseline_target_layer_share": 0.20465,
+      "baseline_final_layer_share_same_slots": 0.17685,
+      "baseline_final_layer_share_all_heads": 0.17863,
+      "conditions": {
+        "beta=2.0": {
+          "target_layer_share_gold": 0.5747,
+          "target_layer_share_randspan": 0.11477,
+          "final_layer_share_gold_same_slots": 0.17676,
+          "final_layer_share_randspan_same_slots": 0.17688,
+          "final_layer_share_gold_all_heads": 0.17787,
+          "final_layer_share_randspan_all_heads": 0.17876,
+          "kl_vs_baseline_gold": 0.010638,
+          "kl_vs_baseline_randspan": 0.008264,
+          "top1_agreement_gold": 0.98,
+          "top1_agreement_randspan": 0.98
+        },
+        "beta=4.0": {
+          "target_layer_share_gold": 0.8757,
+          "target_layer_share_randspan": 0.03205,
+          "final_layer_share_gold_same_slots": 0.17617,
+          "final_layer_share_randspan_same_slots": 0.17667,
+          "final_layer_share_gold_all_heads": 0.1763,
+          "final_layer_share_randspan_all_heads": 0.1789,
+          "kl_vs_baseline_gold": 0.084986,
+          "kl_vs_baseline_randspan": 0.068126,
+          "top1_agreement_gold": 0.84,
+          "top1_agreement_randspan": 0.89
+        }
+      }
+    }
+  },
+  "elapsed_sec": 161.0
+}
