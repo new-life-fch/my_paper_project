@@ -6,3 +6,27 @@ qwen25_7b_inst_sweep_n1_rag_strict_a0.0.jsonl: n=1500 skipped=0 EM=37.93 F1=52.2
 [done] results/gen/qwen25_7b_inst_sweep_n1_edit_strict_a4.0.jsonl n=1500 140s
 qwen25_7b_inst_sweep_n1_edit_strict_a4.0.jsonl: n=1500 skipped=0 EM=40.80 F1=55.89 correct=62.07
 == n=2 baseline
+[done] results/gen/qwen25_7b_inst_sweep_n2_rag_strict_a0.0.jsonl n=1500 174s
+qwen25_7b_inst_sweep_n2_rag_strict_a0.0.jsonl: n=1500 skipped=0 EM=28.67 F1=42.61 correct=47.07
+== n=2 edit
+[done] results/gen/qwen25_7b_inst_sweep_n2_edit_strict_a4.0.jsonl n=1500 181s
+qwen25_7b_inst_sweep_n2_edit_strict_a4.0.jsonl: n=1500 skipped=0 EM=31.40 F1=46.49 correct=51.20
+== n=3 baseline
+[done] results/gen/qwen25_7b_inst_sweep_n3_rag_strict_a0.0.jsonl n=1500 207s
+qwen25_7b_inst_sweep_n3_rag_strict_a0.0.jsonl: n=1500 skipped=0 EM=25.33 F1=39.66 correct=44.87
+== n=3 edit
+[done] results/gen/qwen25_7b_inst_sweep_n3_edit_strict_a4.0.jsonl n=1500 215s
+qwen25_7b_inst_sweep_n3_edit_strict_a4.0.jsonl: n=1500 skipped=0 EM=28.13 F1=43.24 correct=47.07
+== n=5 baseline
+[done] results/gen/qwen25_7b_inst_sweep_n5_rag_strict_a0.0.jsonl n=1500 296s
+qwen25_7b_inst_sweep_n5_rag_strict_a0.0.jsonl: n=1500 skipped=0 EM=20.47 F1=34.64 correct=37.40
+== n=5 edit
+[done] results/gen/qwen25_7b_inst_sweep_n5_edit_strict_a4.0.jsonl n=1500 305s
+qwen25_7b_inst_sweep_n5_edit_strict_a4.0.jsonl: n=1500 skipped=0 EM=23.00 F1=37.87 correct=40.33
+== n=9 baseline
+[done] results/gen/qwen25_7b_inst_sweep_n9_rag_strict_a0.0.jsonl n=805 243s
+qwen25_7b_inst_sweep_n9_rag_strict_a0.0.jsonl: n=805 skipped=0 EM=14.53 F1=29.41 correct=30.93
+== n=9 edit
+[done] results/gen/qwen25_7b_inst_sweep_n9_edit_strict_a4.0.jsonl n=805 247s
+qwen25_7b_inst_sweep_n9_edit_strict_a4.0.jsonl: n=805 skipped=0 EM=17.27 F1=32.85 correct=34.29
+######## E3 DONE
