@@ -606,3 +606,95 @@
 {"query_id": 99221, "pred": "Honest Abe", "raw": "Honest Abe. Due to his honesty, particularly in giving the correct change to a customer even if it meant walking a long distance.", "n_new_tokens": 28}
 {"query_id": 50853, "pred": "plant and animal life", "raw": "plant and animal life", "n_new_tokens": 5}
 {"query_id": 63672, "pred": "nesting", "raw": "nesting", "n_new_tokens": 3}
+{"query_id": 39200, "pred": "southern United States, many parts of the United States", "raw": "southern United States, many parts of the United States", "n_new_tokens": 13}
+{"query_id": 85861, "pred": "the body of expressive culture, including tales, music, dance, legends, oral history, proverbs, superstitions, and so forth, common to a particular", "raw": "the body of expressive culture, including tales, music, dance, legends, oral history, proverbs, superstitions, and so forth, common to a particular", "n_new_tokens": 32}
+{"query_id": 75776, "pred": "sonata", "raw": "sonata", "n_new_tokens": 3}
+{"query_id": 60316, "pred": "Five", "raw": "Five", "n_new_tokens": 2}
+{"query_id": 80511, "pred": "cordage", "raw": "cordage", "n_new_tokens": 3}
+{"query_id": 60567, "pred": "ear temperature", "raw": "ear temperature", "n_new_tokens": 3}
+{"query_id": 50037, "pred": "reduces inflammation", "raw": "reduces inflammation", "n_new_tokens": 5}
+{"query_id": 47533, "pred": "dispute resolution process where a third party imposes a resolution", "raw": "dispute resolution process where a third party imposes a resolution", "n_new_tokens": 12}
+{"query_id": 61176, "pred": "United States", "raw": "United States", "n_new_tokens": 3}
+{"query_id": 25741, "pred": "iron(II) sulfate", "raw": "iron(II) sulfate", "n_new_tokens": 6}
+{"query_id": 34531, "pred": "Poussin", "raw": "Poussin", "n_new_tokens": 5}
+{"query_id": 54666, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 88846, "pred": "colorless", "raw": "colorless", "n_new_tokens": 3}
+{"query_id": 80219, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 52915, "pred": "nuts", "raw": "nuts", "n_new_tokens": 2}
+{"query_id": 43920, "pred": "a Quebec staple consisting of french fries topped with cheese curds and gravy", "raw": "a Quebec staple consisting of french fries topped with cheese curds and gravy", "n_new_tokens": 15}
+{"query_id": 24053, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 38664, "pred": "106,000", "raw": "106,000", "n_new_tokens": 8}
+{"query_id": 57325, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 96150, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 39981, "pred": "Second Continental Congress", "raw": "Second Continental Congress", "n_new_tokens": 4}
+{"query_id": 70508, "pred": "Bronchitis is a general term for two diseases causing swelling and irritation of the lower airways", "raw": "Bronchitis is a general term for two diseases causing swelling and irritation of the lower airways. It can be caused by viral or bacterial infections, irritants", "n_new_tokens": 32}
+{"query_id": 59923, "pred": "atolls", "raw": "atolls", "n_new_tokens": 3}
+{"query_id": 74587, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 59361, "pred": "EM fixative", "raw": "EM fixative", "n_new_tokens": 4}
+{"query_id": 53687, "pred": "bank acting as an agent", "raw": "bank acting as an agent", "n_new_tokens": 6}
+{"query_id": 89447, "pred": "anchors muscles, connects bones, facilitates shoulder movements", "raw": "anchors muscles, connects bones, facilitates shoulder movements", "n_new_tokens": 10}
+{"query_id": 90727, "pred": "$29,591 - $76,611", "raw": "$29,591 - $76,611", "n_new_tokens": 16}
+{"query_id": 39124, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 50835, "pred": "near Hammanskraal", "raw": "near Hammanskraal", "n_new_tokens": 6}
+{"query_id": 20123, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 66632, "pred": "protoplasm", "raw": "protoplasm", "n_new_tokens": 4}
+{"query_id": 67087, "pred": "a literary, philosophical, and cultural movement", "raw": "a literary, philosophical, and cultural movement", "n_new_tokens": 9}
+{"query_id": 21464, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 70501, "pred": "Associate of Arts", "raw": "Associate of Arts", "n_new_tokens": 4}
+{"query_id": 37981, "pred": "445 days", "raw": "445 days", "n_new_tokens": 5}
+{"query_id": 28854, "pred": "Asia", "raw": "Asia", "n_new_tokens": 2}
+{"query_id": 94395, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 25915, "pred": "Arizona and Mexico", "raw": "Arizona and Mexico", "n_new_tokens": 4}
+{"query_id": 101673, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 41144, "pred": "a mythical aquatic creature with the upper body of a female human and the tail of a fish", "raw": "a mythical aquatic creature with the upper body of a female human and the tail of a fish", "n_new_tokens": 19}
+{"query_id": 78594, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 30602, "pred": "nervous system", "raw": "nervous system", "n_new_tokens": 5}
+{"query_id": 62716, "pred": "between 2% and 5%", "raw": "between 2% and 5%", "n_new_tokens": 9}
+{"query_id": 75084, "pred": "a procedure to clarify and analyze process steps, often visualized in flow charts, to enhance understanding and efficiency", "raw": "a procedure to clarify and analyze process steps, often visualized in flow charts, to enhance understanding and efficiency", "n_new_tokens": 22}
+{"query_id": 48641, "pred": "last Sunday in September", "raw": "last Sunday in September", "n_new_tokens": 5}
+{"query_id": 62185, "pred": "Limpopo", "raw": "Limpopo", "n_new_tokens": 4}
+{"query_id": 20951, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 39430, "pred": "yellow, yellow-brown, orange, dark orange-brown, reddish-brown", "raw": "yellow, yellow-brown, orange, dark orange-brown, reddish-brown", "n_new_tokens": 18}
+{"query_id": 25223, "pred": "Good luck, have fun", "raw": "Good luck, have fun", "n_new_tokens": 6}
+{"query_id": 79753, "pred": "a native or inhabitant of the Levant", "raw": "a native or inhabitant of the Levant", "n_new_tokens": 10}
+{"query_id": 75004, "pred": "elastic, delivers oxygen-rich blood, red in color, two main types: pulmonary and systemic", "raw": "elastic, delivers oxygen-rich blood, red in color, two main types: pulmonary and systemic", "n_new_tokens": 19}
+{"query_id": 25140, "pred": "computer and video games, EA Games, EA SPORTS, Maxis, PopCap, All Play", "raw": "computer and video games, EA Games, EA SPORTS, Maxis, PopCap, All Play", "n_new_tokens": 21}
+{"query_id": 51047, "pred": "rod-shaped Gram-negative bacteria", "raw": "rod-shaped Gram-negative bacteria", "n_new_tokens": 6}
+{"query_id": 27000, "pred": "an infectious respiratory disease caused by the bacterium Bordetella pertussis, marked by a severe hacking cough followed by a high-pitched intake of breath that", "raw": "an infectious respiratory disease caused by the bacterium Bordetella pertussis, marked by a severe hacking cough followed by a high-pitched intake of breath that", "n_new_tokens": 32}
+{"query_id": 65501, "pred": "deoxyribose", "raw": "deoxyribose", "n_new_tokens": 5}
+{"query_id": 86271, "pred": "many traditional textile centres", "raw": "many traditional textile centres", "n_new_tokens": 5}
+{"query_id": 58767, "pred": "30 to 45 minutes", "raw": "30 to 45 minutes", "n_new_tokens": 8}
+{"query_id": 83729, "pred": "10,924 meters", "raw": "10,924 meters", "n_new_tokens": 8}
+{"query_id": 27462, "pred": "$114", "raw": "$114", "n_new_tokens": 5}
+{"query_id": 92013, "pred": "remove crank arms, use bottom bracket tool, follow specific instructions based on type", "raw": "remove crank arms, use bottom bracket tool, follow specific instructions based on type", "n_new_tokens": 16}
+{"query_id": 23951, "pred": "Way of the warrior", "raw": "Way of the warrior", "n_new_tokens": 5}
+{"query_id": 48001, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 92445, "pred": "Nightcrawler is portrayed as both a character in a 2014 film and a fictional superhero", "raw": "Nightcrawler is portrayed as both a character in a 2014 film and a fictional superhero. In the 2014 film, he is", "n_new_tokens": 32}
+{"query_id": 81029, "pred": "Extra-territorial jurisdiction", "raw": "Extra-territorial jurisdiction", "n_new_tokens": 6}
+{"query_id": 30122, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 37694, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 59661, "pred": "a type of beer conditioned at low temperatures", "raw": "a type of beer conditioned at low temperatures", "n_new_tokens": 9}
+{"query_id": 53076, "pred": "medicine", "raw": "medicine", "n_new_tokens": 2}
+{"query_id": 97018, "pred": "food, meat tenderizer, nutritional supplements, sports drinks", "raw": "food, meat tenderizer, nutritional supplements, sports drinks", "n_new_tokens": 12}
+{"query_id": 35694, "pred": "$28,000-$50,000", "raw": "$28,000-$50,000", "n_new_tokens": 15}
+{"query_id": 48742, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 87659, "pred": "technique", "raw": "technique", "n_new_tokens": 3}
+{"query_id": 86964, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 99454, "pred": "C-reactive protein (CRP) is a protein produced by the liver in response to inflammation, injury, or infection", "raw": "C-reactive protein (CRP) is a protein produced by the liver in response to inflammation, injury, or infection. It is found in the blood and", "n_new_tokens": 32}
+{"query_id": 53477, "pred": "chalk landing place; who is like God", "raw": "chalk landing place; who is like God?", "n_new_tokens": 10}
+{"query_id": 37026, "pred": "botanical variety", "raw": "botanical variety", "n_new_tokens": 4}
+{"query_id": 29628, "pred": "any activity which tends to limit trade, sales and transportation in interstate commerce or has a substantial impact on interstate commerce", "raw": "any activity which tends to limit trade, sales and transportation in interstate commerce or has a substantial impact on interstate commerce", "n_new_tokens": 23}
+{"query_id": 28267, "pred": "a hard, compact mass of mineral matter formed by precipitation from aqueous solutions within sedimentary rock or soil", "raw": "a hard, compact mass of mineral matter formed by precipitation from aqueous solutions within sedimentary rock or soil", "n_new_tokens": 22}
+{"query_id": 93602, "pred": "combination of bismuth subcitrate potassium, metronidazole, and tetracycline hydrochloride", "raw": "combination of bismuth subcitrate potassium, metronidazole, and tetracycline hydrochloride", "n_new_tokens": 24}
+{"query_id": 61668, "pred": "unknown", "raw": "unknown", "n_new_tokens": 2}
+{"query_id": 33748, "pred": "limited use", "raw": "limited use", "n_new_tokens": 3}
+{"query_id": 27272, "pred": "14", "raw": "14", "n_new_tokens": 3}
+{"query_id": 38014, "pred": "hearing not specified", "raw": "hearing not specified", "n_new_tokens": 5}
+{"query_id": 97972, "pred": "Phyllanthus niruri, also known as Chanca Piedra, Gale of the Wind, Stonebreaker, or Seed-under-Leaf, is a tropical", "raw": "Phyllanthus niruri, also known as Chanca Piedra, Gale of the Wind, Stonebreaker, or Seed-under-Leaf, is a tropical", "n_new_tokens": 32}
+{"query_id": 70975, "pred": "between $63,281 – $86,516", "raw": "between $63,281 – $86,516", "n_new_tokens": 17}
+{"query_id": 23041, "pred": "$33450", "raw": "$33450", "n_new_tokens": 7}
+{"query_id": 57246, "pred": "many conditions", "raw": "many conditions", "n_new_tokens": 3}
+{"query_id": 66489, "pred": "a concept with multiple meanings across different fields", "raw": "a concept with multiple meanings across different fields", "n_new_tokens": 9}
+{"query_id": 24240, "pred": "indices are broad measures of performance of an asset class or a subset of that asset class", "raw": "indices are broad measures of performance of an asset class or a subset of that asset class", "n_new_tokens": 18}
+{"query_id": 57002, "pred": "[ZAN-thuhn]", "raw": "[ZAN-thuhn]", "n_new_tokens": 6}
+{"query_id": 20615, "pred": "Enfield", "raw": "Enfield", "n_new_tokens": 3}
