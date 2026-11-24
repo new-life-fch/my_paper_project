@@ -98,6 +98,7 @@ def main() -> None:
     ap.add_argument("--data", default="data")
     ap.add_argument("--splits", default="val,test,train")
     ap.add_argument("--style", default="strict", choices=["strict", "legacy"])
+    ap.add_argument("--condition", default="rag", choices=["rag", "clean"])
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--dtype", default="float16")
@@ -120,7 +121,7 @@ def main() -> None:
     print(f"[load] {args.tag} L={n_layers} H={n_heads} hd={head_dim} pad={pad_id}", flush=True)
 
     data = Path(args.data)
-    out_dir = data / "acts" / args.tag
+    out_dir = data / "acts" / (args.tag if args.condition == "rag" else f"{args.tag}_clean")
     out_dir.mkdir(parents=True, exist_ok=True)
     for split in args.splits.split(","):
         split = split.strip()
@@ -129,7 +130,13 @@ def main() -> None:
             rows = rows[: args.limit]
         n = len(rows)
         t0 = time.time()
-        texts = [build_prompt(r["query"], r["passages"], style=args.style) for r in rows]
+        if args.condition == "clean":  # 只给金标段，用于估计"噪声方向"
+            texts = [
+                build_prompt(r["query"], [p for p in r["passages"] if p["is_selected"] == 1], style=args.style)
+                for r in rows
+            ]
+        else:
+            texts = [build_prompt(r["query"], r["passages"], style=args.style) for r in rows]
         ids_list = [encode(model.tokenizer, t, kind, device="cpu") for t in texts]
         order = sorted(range(n), key=lambda i: ids_list[i].shape[-1])  # 按长度分桶，减少 padding
 
