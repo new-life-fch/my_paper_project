@@ -114,8 +114,6 @@ def fig_noise():
     ax.errorbar(ns, ds, yerr=[np.array(ds) - los, np.array(his) - ds], marker="o", capsize=3, color="#2b6cb0")
     for n, bf in zip(ns, basef1):
         ax.annotate(f"{bf:.1f}", (n, 0.55), ha="center", fontsize=7, color="gray")
-    ax.annotate("baseline F1 (no intervention):", (ns[0], 0.55), textcoords="offset points",
-                xytext=(0, 12), fontsize=7, color="gray", ha="left")
     ax.set_ylim(0, 5.4)
     ax.axhline(0, color="gray", lw=0.8, ls=":")
     ax.set_xlabel("Number of passages (1 gold + k distractors)")
