@@ -85,5 +85,7 @@ attn_layers.append(ao.view(B, S, n_heads, head_dim)[0, -1, :, :] ...)
 
 - 旧缓存与旧 JSON 已移至 `results/_deprecated_ch3_o_proj_output/`（38 GB，同盘 rename，未删除）。
 - 新缓存写入原路径 `results/cache/<tag>_q1500_instruct`，下游脚本无需改路径。
-- `resid_*.pt` 也被重写：残差流读取位置未变（`layers[i].output`），新值应与旧值逐位一致；
-  本次未做逐位比对（未保留旧 resid 的副本用于比对，见 `open_questions.md`）。
+- `resid_*.pt` 也被重写：残差流读取位置未变（`layers[i].output`）。**间接验证**：
+  重算后三条与 attn 无关的对比（最佳残差−末层 +0.0131~+0.0777、末层−判读 −0.0603~+0.0035、
+  最佳残差−判读 −0.0307~+0.0684）与旧值在 4 位小数上完全一致，说明残差缓存未变。
+  未做逐位哈希比对（旧 resid 已随旧缓存整体归档，可直接比对，见 `open_questions.md`）。
