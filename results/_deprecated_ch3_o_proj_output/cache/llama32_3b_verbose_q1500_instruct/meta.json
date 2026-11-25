@@ -1,0 +1,28 @@
+{
+  "model": "meta-llama/Llama-3.2-3B",
+  "n_queries": 1500,
+  "prompt": "instruct",
+  "prompt_template": "verbose",
+  "env": {
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.19.0",
+    "numpy": "2.3.2",
+    "sklearn": "1.9.1",
+    "scipy": "1.18.1",
+    "datasets": "5.1.0",
+    "nnsight": "0.7.0",
+    "joblib": "1.6.0"
+  },
+  "model_revision": null,
+  "n_layers": 28,
+  "n_heads": 24,
+  "head_dim": 128,
+  "hidden": 3072,
+  "seed": 42,
+  "splits": {
+    "train": 5218,
+    "val": 1121,
+    "test": 1117
+  }
+}
