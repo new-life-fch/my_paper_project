@@ -126,9 +126,9 @@ def fig_depth(R):
     for ax in axes[1]:
         ax.set_xlabel("层号")
     for ax in axes[:, 0]:
-        ax.set_ylabel("残差流探针 测试 AUC ×100")
+        ax.set_ylabel("测试 AUC×100")
     h, l = axes.flat[0].get_legend_handles_labels()
-    fig.tight_layout(rect=[0.03, 0.10, 1, 1])
+    fig.tight_layout(rect=[0.045, 0.10, 1, 1])
     fig.legend(h, l, fontsize=8, frameon=False, ncol=4, loc="lower center",
                bbox_to_anchor=(0.5, 0.005))
     fig.savefig(FIG / "ch3-depth.pdf"); plt.close(fig)
