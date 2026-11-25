@@ -1,0 +1,15 @@
+wrote ch4
+wrote rand
+== heads=ch4 dir=random norm=71.5
+[done] results/gen/qwen25_7b_inst_k20ch4rdir_nm71.5_val_edit_strict_a2.103427849109603.jsonl n=700 146s
+qwen25_7b_inst_k20ch4rdir_nm71.5_val_edit_strict_a2.103427849109603.jsonl: n=545 skipped=155 EM=23.85 F1=37.57 correct=40.18
+== heads=rand dir=random norm=71.5
+[done] results/gen/qwen25_7b_inst_k20randrdir_nm71.5_val_edit_strict_a4.001544885676385.jsonl n=700 144s
+qwen25_7b_inst_k20randrdir_nm71.5_val_edit_strict_a4.001544885676385.jsonl: n=545 skipped=155 EM=22.94 F1=37.17 correct=39.45
+== heads=ch4 dir=random norm=136.0
+[done] results/gen/qwen25_7b_inst_k20ch4rdir_nm136.0_val_edit_strict_a4.000925699005679.jsonl n=700 149s
+qwen25_7b_inst_k20ch4rdir_nm136.0_val_edit_strict_a4.000925699005679.jsonl: n=545 skipped=155 EM=22.94 F1=37.35 correct=40.92
+== heads=rand dir=random norm=136.0
+[done] results/gen/qwen25_7b_inst_k20randrdir_nm136.0_val_edit_strict_a7.61133013219564.jsonl n=700 142s
+qwen25_7b_inst_k20randrdir_nm136.0_val_edit_strict_a7.61133013219564.jsonl: n=545 skipped=155 EM=23.12 F1=36.92 correct=39.27
+######## E7 2x2 DONE
