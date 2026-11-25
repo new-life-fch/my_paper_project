@@ -1,0 +1,76 @@
+{
+ "71.5": {
+  "ch4_heads": {
+   "delta": 2.146770352293578,
+   "ci_lo": 1.0060802752293503,
+   "ci_hi": 3.3621055045871553,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20ch4_nm71.5_val_edit_strict_a2.103427849109603.jsonl"
+  },
+  "random_heads": {
+   "delta": 1.7339194678899081,
+   "ci_lo": 0.38388486238532554,
+   "ci_hi": 3.123727522935776,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20rand_nm71.5_val_edit_strict_a4.001544885676385.jsonl"
+  },
+  "ch3_heads": {
+   "delta": 2.47115983853211,
+   "ci_lo": 0.7168518348623844,
+   "ci_hi": 4.223774311926609,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20ch3_nm71.5_val_edit_strict_a3.469422958789521.jsonl"
+  },
+  "ch4_heads_random_dir": {
+   "delta": 0.322691486238532,
+   "ci_lo": -0.534030733944961,
+   "ci_hi": 1.2350692660550446,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20ch4rdir_nm71.5_val_edit_strict_a2.103427849109603.jsonl"
+  },
+  "random_heads_random_dir": {
+   "delta": -0.07066468256880741,
+   "ci_lo": -1.124034403669722,
+   "ci_hi": 0.9621454128440392,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20randrdir_nm71.5_val_edit_strict_a4.001544885676385.jsonl"
+  }
+ },
+ "136.0": {
+  "ch4_heads": {
+   "delta": 3.106845244036697,
+   "ci_lo": 1.5922931192660588,
+   "ci_hi": 4.665833027522933,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20ch4_nm136.0_val_edit_strict_a4.000925699005679.jsonl"
+  },
+  "random_heads": {
+   "delta": 2.838463086238532,
+   "ci_lo": 1.2178275229357733,
+   "ci_hi": 4.503313761467884,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20rand_nm136.0_val_edit_strict_a7.61133013219564.jsonl"
+  },
+  "ch3_heads": {
+   "delta": 2.550222946788991,
+   "ci_lo": 0.28017568807339577,
+   "ci_hi": 4.816347706422023,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20ch3_nm136.0_val_edit_strict_a6.599182131403843.jsonl"
+  },
+  "ch4_heads_random_dir": {
+   "delta": 0.10649216880733942,
+   "ci_lo": -1.1740798165137598,
+   "ci_hi": 1.4201302752293583,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20ch4rdir_nm136.0_val_edit_strict_a4.000925699005679.jsonl"
+  },
+  "random_heads_random_dir": {
+   "delta": -0.32838343853211027,
+   "ci_lo": -1.772386697247709,
+   "ci_hi": 1.1221706422018372,
+   "n": 545,
+   "file": "qwen25_7b_inst_k20randrdir_nm136.0_val_edit_strict_a7.61133013219564.jsonl"
+  }
+ }
+}

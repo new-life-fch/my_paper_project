@@ -1,0 +1,39 @@
+==== 2026-11-25 20:06:10 wait for extraction
+==== 2026-11-25 22:10:11 extraction done (or timeout)
+==== 2026-11-25 22:10:11 significance
+==== 2026-11-25 22:10:11   sig llama32_3b
+==== 2026-11-25 22:13:30   sig llama31_8b
+==== 2026-11-25 22:17:44   sig mistral_7b
+==== 2026-11-25 22:22:55   sig qwen25_7b
+==== 2026-11-25 22:32:24   sig llama32_3b_instruct
+==== 2026-11-25 22:36:17   sig llama31_8b_instruct
+==== 2026-11-25 22:40:34   sig mistral_7b_instruct
+==== 2026-11-25 22:45:23   sig qwen25_7b_instruct
+==== 2026-11-25 22:52:18   sig llama32_3b_fiqa_bm25
+==== 2026-11-25 22:56:18 aggregate (BH family = the 8 main models only; FiQA excluded)
+==== 2026-11-25 22:56:18 capacity control (8 models)
+==== 2026-11-25 22:56:18   cap llama32_3b
+==== 2026-11-25 23:04:38   cap llama31_8b
+==== 2026-11-25 23:17:07   cap mistral_7b
+==== 2026-11-25 23:27:32   cap qwen25_7b
+==== 2026-11-25 23:39:52   cap llama32_3b_instruct
+==== 2026-11-25 23:48:19   cap llama31_8b_instruct
+==== 2026-11-25 23:58:17   cap mistral_7b_instruct
+==== 2026-11-26 00:08:47   cap qwen25_7b_instruct
+==== 2026-11-26 00:21:32 prompt rewrite + fiqa (internals_vs_output)
+==== 2026-11-26 00:47:45 ALL DONE
+==== 2026-11-26 00:47:45 build per-model reader tables
+llama32_3b: judge 0.545 final 0.536 bestres 0.613(L9) attn 0.679 | val: 0.555/0.559/0.613/0.691
+llama31_8b: judge 0.574 final 0.562 bestres 0.621(L8) attn 0.685 | val: 0.539/0.571/0.612/0.689
+mistral_7b: judge 0.579 final 0.583 bestres 0.606(L16) attn 0.689 | val: 0.540/0.552/0.628/0.685
+qwen25_7b: judge 0.652 final 0.592 bestres 0.655(L22) attn 0.679 | val: 0.650/0.602/0.648/0.688
+/root/miniconda3/lib/python3.12/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+llama32_3b_instruct: judge 0.614 final 0.612 bestres 0.638(L18) attn 0.709 | val: 0.581/0.610/0.640/0.709
+llama31_8b_instruct: judge 0.630 final 0.596 bestres 0.609(L12) attn 0.706 | val: 0.589/0.575/0.641/0.720
+mistral_7b_instruct: judge 0.646 final 0.596 bestres 0.634(L13) attn 0.678 | val: 0.635/0.570/0.630/0.709
+qwen25_7b_instruct: judge 0.660 final 0.610 bestres 0.630(L23) attn 0.663 | val: 0.657/0.635/0.673/0.707
+==== 2026-11-26 01:08:27 refresh ch3 head ranking for bridge
+/root/miniconda3/lib/python3.12/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+llama32_3b_inst: L=28 H=24 overlap=1 (chance 0.95) rho=+0.289 depth3=0.53 depth4=0.68
+llama31_8b_inst: L=32 H=32 overlap=8 (chance 0.62) rho=+0.539 depth3=0.46 depth4=0.61
+mistral_7b_inst: L=32 H=32 overlap=1 (chance 0.62) rho=+0.624 depth3=0.48 depth4=0.80

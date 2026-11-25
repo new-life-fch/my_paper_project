@@ -1,0 +1,55 @@
+control	model_key	condition	setting	metric	value	ci_lo	ci_hi	p	q	note
+capacity_match	llama32_3b	head	k=20	auc	0.6789	0.6452	0.7122	NA	NA	attn_linear
+capacity_match	llama32_3b	final_res_select20	k=20	auc	0.5549	0.5266	0.5846	NA	NA	末层按 128 维切块选 20 块
+capacity_match	llama32_3b	delta_head_minus_select20	k=20	auc_delta	0.1235	0.0835	0.1599	<1e-4	NA	NA
+chunk_ensemble	llama32_3b	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.6205	0.5898	0.6506	NA	NA	NA
+mlp_readout	llama32_3b	final_mlp_sameparams	同参数宽度	auc	0.5937	0.5658	0.6225	NA	NA	NA
+mlp_readout	llama32_3b	final_mlp_wide	加宽宽度	auc	0.5599	0.5275	0.5912	NA	NA	NA
+capacity_match	llama32_3b_inst	head	k=20	auc	0.7092	0.6768	0.7437	NA	NA	attn_linear
+capacity_match	llama32_3b_inst	final_res_select20	k=20	auc	0.6343	0.6031	0.6654	NA	NA	末层按 128 维切块选 20 块
+capacity_match	llama32_3b_inst	delta_head_minus_select20	k=20	auc_delta	0.0749	0.0408	0.1083	<1e-4	NA	NA
+chunk_ensemble	llama32_3b_inst	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.7042	0.6758	0.7332	NA	NA	NA
+mlp_readout	llama32_3b_inst	final_mlp_sameparams	同参数宽度	auc	0.6506	0.6177	0.6827	NA	NA	NA
+mlp_readout	llama32_3b_inst	final_mlp_wide	加宽宽度	auc	0.6493	0.6172	0.6815	NA	NA	NA
+capacity_match	llama31_8b	head	k=20	auc	0.6846	0.6527	0.7161	NA	NA	attn_linear
+capacity_match	llama31_8b	final_res_select20	k=20	auc	0.5754	0.5467	0.6034	NA	NA	末层按 128 维切块选 20 块
+capacity_match	llama31_8b	delta_head_minus_select20	k=20	auc_delta	0.1096	0.0733	0.1427	<1e-4	NA	NA
+chunk_ensemble	llama31_8b	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.6335	0.5990	0.6669	NA	NA	NA
+mlp_readout	llama31_8b	final_mlp_sameparams	同参数宽度	auc	0.5951	0.5656	0.6250	NA	NA	NA
+mlp_readout	llama31_8b	final_mlp_wide	加宽宽度	auc	0.5790	0.5427	0.6157	NA	NA	NA
+capacity_match	llama31_8b_inst	head	k=20	auc	0.7064	0.6737	0.7371	NA	NA	attn_linear
+capacity_match	llama31_8b_inst	final_res_select20	k=20	auc	0.6283	0.5955	0.6602	NA	NA	末层按 128 维切块选 20 块
+capacity_match	llama31_8b_inst	delta_head_minus_select20	k=20	auc_delta	0.0776	0.0402	0.1152	<1e-4	NA	NA
+chunk_ensemble	llama31_8b_inst	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.7011	0.6727	0.7297	NA	NA	NA
+mlp_readout	llama31_8b_inst	final_mlp_sameparams	同参数宽度	auc	0.6713	0.6400	0.7037	NA	NA	NA
+mlp_readout	llama31_8b_inst	final_mlp_wide	加宽宽度	auc	0.6450	0.6132	0.6778	NA	NA	NA
+capacity_match	mistral7b	head	k=20	auc	0.6889	0.6540	0.7224	NA	NA	attn_linear
+capacity_match	mistral7b	final_res_select20	k=20	auc	0.5943	0.5652	0.6243	NA	NA	末层按 128 维切块选 20 块
+capacity_match	mistral7b	delta_head_minus_select20	k=20	auc_delta	0.0952	0.0560	0.1330	<1e-4	NA	NA
+chunk_ensemble	mistral7b	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.6202	0.5875	0.6525	NA	NA	NA
+mlp_readout	mistral7b	final_mlp_sameparams	同参数宽度	auc	0.5920	0.5579	0.6231	NA	NA	NA
+mlp_readout	mistral7b	final_mlp_wide	加宽宽度	auc	0.5962	0.5641	0.6283	NA	NA	NA
+capacity_match	mistral7b_inst	head	k=20	auc	0.6777	0.6400	0.7130	NA	NA	attn_linear
+capacity_match	mistral7b_inst	final_res_select20	k=20	auc	0.6324	0.5979	0.6687	NA	NA	末层按 128 维切块选 20 块
+capacity_match	mistral7b_inst	delta_head_minus_select20	k=20	auc_delta	0.0448	0.0081	0.0816	0.009	NA	NA
+chunk_ensemble	mistral7b_inst	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.6862	0.6563	0.7164	NA	NA	NA
+mlp_readout	mistral7b_inst	final_mlp_sameparams	同参数宽度	auc	0.6166	0.5812	0.6534	NA	NA	NA
+mlp_readout	mistral7b_inst	final_mlp_wide	加宽宽度	auc	0.6511	0.6138	0.6867	NA	NA	NA
+capacity_match	qwen25_7b	head	k=20	auc	0.6790	0.6419	0.7114	NA	NA	attn_linear
+capacity_match	qwen25_7b	final_res_select20	k=20	auc	0.5742	0.5438	0.6044	NA	NA	末层按 128 维切块选 20 块
+capacity_match	qwen25_7b	delta_head_minus_select20	k=20	auc_delta	0.1040	0.0645	0.1421	<1e-4	NA	NA
+chunk_ensemble	qwen25_7b	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.6829	0.6516	0.7110	NA	NA	NA
+mlp_readout	qwen25_7b	final_mlp_sameparams	同参数宽度	auc	0.6179	0.5859	0.6494	NA	NA	NA
+mlp_readout	qwen25_7b	final_mlp_wide	加宽宽度	auc	0.6373	0.6059	0.6678	NA	NA	NA
+capacity_match	qwen25_7b_inst	head	k=20	auc	0.6629	0.6298	0.6959	NA	NA	attn_linear
+capacity_match	qwen25_7b_inst	final_res_select20	k=20	auc	0.6259	0.5914	0.6584	NA	NA	末层按 128 维切块选 20 块
+capacity_match	qwen25_7b_inst	delta_head_minus_select20	k=20	auc_delta	0.0364	-0.0005	0.0756	0.0265	NA	NA
+chunk_ensemble	qwen25_7b_inst	final_headmean_ensemble	20 个逐块 LR 取平均	auc	0.7187	0.6889	0.7467	NA	NA	NA
+mlp_readout	qwen25_7b_inst	final_mlp_sameparams	同参数宽度	auc	0.6542	0.6270	0.6829	NA	NA	NA
+mlp_readout	qwen25_7b_inst	final_mlp_wide	加宽宽度	auc	0.6588	0.6251	0.6939	NA	NA	NA
+prompt_rewrite	llama32_3b	terse	改写模板	auc	0.6800	NA	NA	NA	NA	final=0.5730; judge=0.5610
+prompt_rewrite	llama32_3b	verbose	改写模板	auc	0.6970	NA	NA	NA	NA	final=0.5560; judge=0.5470
+prompt_rewrite	qwen25_7b	terse	改写模板	auc	0.6810	NA	NA	NA	NA	final=0.5800; judge=0.6460
+prompt_rewrite	qwen25_7b	verbose	改写模板	auc	0.7120	NA	NA	NA	NA	final=0.5990; judge=0.6570
+fiqa_replication	llama32_3b	bm25	FiQA-BM25	auc	0.8970	NA	NA	NA	NA	final=0.7300; judge=0.5970
+# capacity/chunk/mlp 来自 scripts/capacity_control.py；prompt_rewrite/fiqa 来自 scripts/internals_vs_output.py；均为 test AUC

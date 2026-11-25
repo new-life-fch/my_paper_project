@@ -1,0 +1,261 @@
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  67%|██████▋   | 1008/1500 [00:00<00:00, 10078.11it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10154.65it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading meta-llama/Llama-3.2-3B ...
+
+Arch: 28L x 24H, head_dim=128, hidden=3072
+
+  train: attn=(5218, 672, 128) resid=(5218, 28, 3072) pos=1121/5218
+
+  val: attn=(1121, 672, 128) resid=(1121, 28, 3072) pos=241/1121
+
+  test: attn=(1117, 672, 128) resid=(1117, 28, 3072) pos=245/1117
+
+Cached to results/cache/llama32_3b_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  69%|██████▉   | 1032/1500 [00:00<00:00, 10318.46it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10453.06it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading meta-llama/Llama-3.2-3B-Instruct ...
+
+Arch: 28L x 24H, head_dim=128, hidden=3072
+
+  train: attn=(5218, 672, 128) resid=(5218, 28, 3072) pos=1121/5218
+
+  val: attn=(1121, 672, 128) resid=(1121, 28, 3072) pos=241/1121
+
+  test: attn=(1117, 672, 128) resid=(1117, 28, 3072) pos=245/1117
+
+Cached to results/cache/llama32_3b_instruct_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  88%|████████▊ | 1319/1500 [00:00<00:00, 13185.89it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 13417.65it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading meta-llama/Llama-3.1-8B ...
+
+Arch: 32L x 32H, head_dim=128, hidden=4096
+
+  train: attn=(5218, 1024, 128) resid=(5218, 32, 4096) pos=1121/5218
+
+  val: attn=(1121, 1024, 128) resid=(1121, 32, 4096) pos=241/1121
+
+  test: attn=(1117, 1024, 128) resid=(1117, 32, 4096) pos=245/1117
+
+Cached to results/cache/llama31_8b_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  66%|██████▌   | 986/1500 [00:00<00:00, 9850.29it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10052.34it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading meta-llama/Llama-3.1-8B-Instruct ...
+
+Arch: 32L x 32H, head_dim=128, hidden=4096
+
+  train: attn=(5218, 1024, 128) resid=(5218, 32, 4096) pos=1121/5218
+
+  val: attn=(1121, 1024, 128) resid=(1121, 32, 4096) pos=241/1121
+
+  test: attn=(1117, 1024, 128) resid=(1117, 32, 4096) pos=245/1117
+
+Cached to results/cache/llama31_8b_instruct_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  66%|██████▌   | 983/1500 [00:00<00:00, 9824.67it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 9999.74it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading mistralai/Mistral-7B-v0.3 ...
+
+Arch: 32L x 32H, head_dim=128, hidden=4096
+
+  train: attn=(5218, 1024, 128) resid=(5218, 32, 4096) pos=1121/5218
+
+  val: attn=(1121, 1024, 128) resid=(1121, 32, 4096) pos=241/1121
+
+  test: attn=(1117, 1024, 128) resid=(1117, 32, 4096) pos=245/1117
+
+Cached to results/cache/mistral_7b_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  66%|██████▌   | 992/1500 [00:00<00:00, 9917.03it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10084.19it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading mistralai/Mistral-7B-Instruct-v0.3 ...
+
+Arch: 32L x 32H, head_dim=128, hidden=4096
+
+  train: attn=(5218, 1024, 128) resid=(5218, 32, 4096) pos=1121/5218
+
+  val: attn=(1121, 1024, 128) resid=(1121, 32, 4096) pos=241/1121
+
+  test: attn=(1117, 1024, 128) resid=(1117, 32, 4096) pos=245/1117
+
+Cached to results/cache/mistral_7b_instruct_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  68%|██████▊   | 1016/1500 [00:00<00:00, 10154.76it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10153.49it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading Qwen/Qwen2.5-7B ...
+
+Arch: 28L x 28H, head_dim=128, hidden=3584
+
+  train: attn=(5218, 784, 128) resid=(5218, 28, 3584) pos=1121/5218
+
+  val: attn=(1121, 784, 128) resid=(1121, 28, 3584) pos=241/1121
+
+  test: attn=(1117, 784, 128) resid=(1117, 28, 3584) pos=245/1117
+
+Cached to results/cache/qwen25_7b_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  69%|██████▉   | 1032/1500 [00:00<00:00, 10296.05it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10443.53it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading Qwen/Qwen2.5-7B-Instruct ...
+
+Arch: 28L x 28H, head_dim=128, hidden=3584
+
+  train: attn=(5218, 784, 128) resid=(5218, 28, 3584) pos=1121/5218
+
+  val: attn=(1121, 784, 128) resid=(1121, 28, 3584) pos=241/1121
+
+  test: attn=(1117, 784, 128) resid=(1117, 28, 3584) pos=245/1117
+
+Cached to results/cache/qwen25_7b_instruct_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading BeIR/fiqa relevance dataset (negatives=bm25)...
+Using the latest cached version of the dataset since BeIR/fiqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'corpus' at /root/autodl-tmp/hf_cache/datasets/BeIR___fiqa/corpus/0.0.0/979c07a7cb5ccc6ca009792241fa1250b98055dd (last modified on Tue Oct 13 14:52:23 2026).
+Using the latest cached version of the dataset since BeIR/fiqa couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'queries' at /root/autodl-tmp/hf_cache/datasets/BeIR___fiqa/queries/0.0.0/979c07a7cb5ccc6ca009792241fa1250b98055dd (last modified on Tue Oct 13 14:52:31 2026).
+Using the latest cached version of the dataset since BeIR/fiqa-qrels couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'default' at /root/autodl-tmp/hf_cache/datasets/BeIR___fiqa-qrels/default/0.0.0/252958f2d646e22cab6d0c72dd3f0d5de6d0655a (last modified on Tue Oct 13 14:52:52 2026).
+  BM25: reusing cached rankings (1500 queries) -> results/cache/bm25/fiqa_pool100_seed42.json
+Built 7500 samples from 1500 queries (pos: 2107, neg: 5393)
+Split: train=5250 samples (1050 queries), val=1125 samples (225 queries), test=1125 samples (225 queries)
+Loading meta-llama/Llama-3.2-3B ...
+
+Arch: 28L x 24H, head_dim=128, hidden=3072
+
+  train: attn=(5250, 672, 128) resid=(5250, 28, 3072) pos=1487/5250
+
+  val: attn=(1125, 672, 128) resid=(1125, 28, 3072) pos=315/1125
+
+  test: attn=(1125, 672, 128) resid=(1125, 28, 3072) pos=305/1125
+
+Cached to results/cache/llama32_3b_fiqa_bm25_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  68%|██████▊   | 1016/1500 [00:00<00:00, 10156.62it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10142.49it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading meta-llama/Llama-3.2-3B ...
+
+Arch: 28L x 24H, head_dim=128, hidden=3072
+
+  train: attn=(5218, 672, 128) resid=(5218, 28, 3072) pos=1121/5218
+
+  val: attn=(1121, 672, 128) resid=(1121, 28, 3072) pos=241/1121
+
+  test: attn=(1117, 672, 128) resid=(1117, 28, 3072) pos=245/1117
+
+Cached to results/cache/llama32_3b_terse_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  68%|██████▊   | 1021/1500 [00:00<00:00, 10209.04it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10192.04it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading meta-llama/Llama-3.2-3B ...
+
+Arch: 28L x 24H, head_dim=128, hidden=3072
+
+  train: attn=(5218, 672, 128) resid=(5218, 28, 3072) pos=1121/5218
+
+  val: attn=(1121, 672, 128) resid=(1121, 28, 3072) pos=241/1121
+
+  test: attn=(1117, 672, 128) resid=(1117, 28, 3072) pos=245/1117
+
+Cached to results/cache/llama32_3b_verbose_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  67%|██████▋   | 1008/1500 [00:00<00:00, 10070.72it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10228.81it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading Qwen/Qwen2.5-7B ...
+
+Arch: 28L x 28H, head_dim=128, hidden=3584
+
+  train: attn=(5218, 784, 128) resid=(5218, 28, 3584) pos=1121/5218
+
+  val: attn=(1121, 784, 128) resid=(1121, 28, 3584) pos=241/1121
+
+  test: attn=(1117, 784, 128) resid=(1117, 28, 3584) pos=245/1117
+
+Cached to results/cache/qwen25_7b_terse_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)
+Loading MS MARCO v1.1 dataset...
+Using the latest cached version of the dataset since microsoft/ms_marco couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'v1.1' at /root/autodl-tmp/hf_cache/datasets/microsoft___ms_marco/v1.1/0.0.0/a47ee7aae8d7d466ba15f9f0bfac3b3681087b3a (last modified on Tue Oct 13 14:48:53 2026).
+
+Building triples:   0%|          | 0/1500 [00:00<?, ?it/s]
+Building triples:  67%|██████▋   | 999/1500 [00:00<00:00, 9987.56it/s]
+Building triples: 100%|██████████| 1500/1500 [00:00<00:00, 10089.61it/s]
+Built 7456 samples from 1500 queries (pos: 1607, neg: 5849)
+Split: train=5218 samples (1050 queries), val=1121 samples (225 queries), test=1117 samples (225 queries)
+Loading Qwen/Qwen2.5-7B ...
+
+Arch: 28L x 28H, head_dim=128, hidden=3584
+
+  train: attn=(5218, 784, 128) resid=(5218, 28, 3584) pos=1121/5218
+
+  val: attn=(1121, 784, 128) resid=(1121, 28, 3584) pos=241/1121
+
+  test: attn=(1117, 784, 128) resid=(1117, 28, 3584) pos=245/1117
+
+Cached to results/cache/qwen25_7b_verbose_q1500_instruct/  (attn_*.pt, resid_*.pt, meta.json)

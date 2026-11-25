@@ -1,0 +1,12 @@
+tau	condition	delta_f1	ci_lo	ci_hi
+71.5	ch4_heads	2.1468	1.0061	3.3621
+71.5	random_heads	1.7339	0.3839	3.1237
+71.5	ch3_heads	2.4712	0.7169	4.2238
+71.5	ch4_heads_random_dir	0.3227	-0.5340	1.2351
+71.5	random_heads_random_dir	-0.0707	-1.1240	0.9621
+136.0	ch4_heads	3.1068	1.5923	4.6658
+136.0	random_heads	2.8385	1.2178	4.5033
+136.0	ch3_heads	2.5502	0.2802	4.8163
+136.0	ch4_heads_random_dir	0.1065	-1.1741	1.4201
+136.0	random_heads_random_dir	-0.3284	-1.7724	1.1222
+# Qwen2.5-7B-Instruct val 545；delta_f1 单位为百分点；ch3_heads 为本轮用真头重跑

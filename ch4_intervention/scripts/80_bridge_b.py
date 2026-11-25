@@ -50,10 +50,12 @@ def rank_ch3(cache_dir: Path, C: float = 1.0):
     for l in range(L):
         for h in range(H):
             xtr, xva = Xtr[:, l, h, :], Xva[:, l, h, :]
-            mu, sd = xtr.mean(0), xtr.std(0) + 1e-6
-            clf = LogisticRegression(C=C, solver="liblinear", max_iter=1000)
-            clf.fit((xtr - mu) / sd, ytr)
-            auc[l, h] = roc_auc_score(yva, clf.decision_function((xva - mu) / sd))
+            # 与 scripts/significance.py（论文第三章）完全同协议：
+            # L1、C=1.0、liblinear、class_weight=balanced、raw 特征不标准化
+            clf = LogisticRegression(penalty="l1", C=C, solver="liblinear",
+                                     max_iter=3000, class_weight="balanced", random_state=42)
+            clf.fit(xtr, ytr)
+            auc[l, h] = roc_auc_score(yva, clf.decision_function(xva))
     order = np.argsort(-auc.reshape(-1))
     top20 = [(int(i // H), int(i % H)) for i in order[:20]]
     return auc, top20, L, H
