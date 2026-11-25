@@ -93,3 +93,19 @@ L27: max|z-in|=0.000e+00  max|z-out|=6.469e+00  rel(recon_z)=1.911e-04
 
 即：缓存与 `o_proj.input.view(H,128)` 逐位相等；用 `W_o` 列块重建 `o_proj` 输出的
 相对误差 2e-4（fp16 舍入量级），与第四章 `o_proj.input` 缓存的 4e-4 ~ 1e-2 同量级。
+
+## 7. 实际执行顺序（与脚本略有出入，如实记录）
+
+1. `run_extract_all.sh`：13 个缓存全部按计划完成（19:50–22:09）。
+2. `run_analysis_all.sh`：significance（9 tag）、aggregate、capacity（8 模型）、
+   internals（4 个改写 + FiQA）全部完成（22:10–00:47）。
+3. `build_tables_data.py`：8 模型逐头 AUC 与四读出器表完成（00:47–01:08）。
+4. **偏差**：`scripts/80_bridge_b.py` 在本轮改动为 L1 后单进程跑了 45 分钟未结束，
+   被终止；改用 `_scripts/build_bridge.py`（读 `_work/*_readers.json` 的逐头 AUC，
+   协议与 significance 完全一致）在秒级生成 `results/bridge_b.json`。
+   两者的 ch3 选头规则相同（L1/C=1.0/balanced，val AUC 前 20）。
+5. 第四章靶点重跑：`46_alt_heads.py --source ch3` → 两次 `30_generate.py --target-norm`
+   → `31_score.py` → `_scripts/compute_ch4_target.py`（02:00）。
+   同时把旧的 ch3 头生成/打分文件移入 `results/{gen,score}/_deprecated_ch3heads/`
+   （其文件名与新的相同前缀，保留会污染 glob）。
+6. `make_figures.py`、`emit_tables.py`、`emit_misc.py` 生成图与表（02:00–02:05）。
