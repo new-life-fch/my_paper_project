@@ -1,0 +1,360 @@
+{
+  "tag": "llama32_3b_instruct",
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "n_items": 300,
+  "gold_slot_histogram": [
+    60,
+    60,
+    60,
+    60,
+    60
+  ],
+  "betas": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "conditions": [
+    "baseline",
+    "gold",
+    "probe",
+    "rand"
+  ],
+  "max_new_tokens": 32,
+  "edit_layer": 18,
+  "edit_heads": [
+    1,
+    11,
+    15,
+    18,
+    19
+  ],
+  "probe_test_auc": null,
+  "protocol": "RAG-ACT prompt and EM/F1 (llama_utils.py:499-569); gold position stratified-random by seed; attention bias applied during the prefill pass only, then greedy decode.",
+  "results": {
+    "baseline": {
+      "EM": 0.0033,
+      "F1": 0.1516,
+      "seconds": 241.3
+    },
+    "gold_beta2": {
+      "EM": 0.0033,
+      "F1": 0.1542,
+      "seconds": 243.3
+    },
+    "gold_beta3": {
+      "EM": 0.0067,
+      "F1": 0.1588,
+      "seconds": 231.2
+    },
+    "gold_beta4": {
+      "EM": 0.0067,
+      "F1": 0.1589,
+      "seconds": 228.1
+    },
+    "probe_beta2": {
+      "EM": 0.0033,
+      "F1": 0.1529,
+      "seconds": 225.5
+    },
+    "probe_beta3": {
+      "EM": 0.0067,
+      "F1": 0.1571,
+      "seconds": 230.9
+    },
+    "probe_beta4": {
+      "EM": 0.0067,
+      "F1": 0.1604,
+      "seconds": 231.7
+    },
+    "rand_beta2": {
+      "EM": 0.0033,
+      "F1": 0.1521,
+      "seconds": 226.9
+    },
+    "rand_beta3": {
+      "EM": 0.0033,
+      "F1": 0.1529,
+      "seconds": 227.5
+    },
+    "rand_beta4": {
+      "EM": 0.0033,
+      "F1": 0.1536,
+      "seconds": 224.2
+    }
+  },
+  "vs_baseline": {
+    "gold_beta2": {
+      "dEM": 0.0,
+      "dEM_ci95": [
+        0.0,
+        0.0
+      ],
+      "dF1": 0.0027,
+      "dF1_ci95": [
+        -0.0008,
+        0.0072
+      ],
+      "p_dEM_le0": 1.0
+    },
+    "gold_beta3": {
+      "dEM": 0.0034,
+      "dEM_ci95": [
+        0.0,
+        0.01
+      ],
+      "dF1": 0.0075,
+      "dF1_ci95": [
+        -0.0005,
+        0.0171
+      ],
+      "p_dEM_le0": 0.357
+    },
+    "gold_beta4": {
+      "dEM": 0.0034,
+      "dEM_ci95": [
+        0.0,
+        0.01
+      ],
+      "dF1": 0.0076,
+      "dF1_ci95": [
+        -0.0005,
+        0.0171
+      ],
+      "p_dEM_le0": 0.357
+    },
+    "probe_beta2": {
+      "dEM": 0.0,
+      "dEM_ci95": [
+        0.0,
+        0.0
+      ],
+      "dF1": 0.0013,
+      "dF1_ci95": [
+        -0.0,
+        0.0031
+      ],
+      "p_dEM_le0": 1.0
+    },
+    "probe_beta3": {
+      "dEM": 0.0034,
+      "dEM_ci95": [
+        0.0,
+        0.01
+      ],
+      "dF1": 0.0057,
+      "dF1_ci95": [
+        -0.0013,
+        0.0145
+      ],
+      "p_dEM_le0": 0.357
+    },
+    "probe_beta4": {
+      "dEM": 0.0034,
+      "dEM_ci95": [
+        0.0,
+        0.01
+      ],
+      "dF1": 0.0091,
+      "dF1_ci95": [
+        0.0014,
+        0.0185
+      ],
+      "p_dEM_le0": 0.357
+    },
+    "rand_beta2": {
+      "dEM": 0.0,
+      "dEM_ci95": [
+        0.0,
+        0.0
+      ],
+      "dF1": 0.0005,
+      "dF1_ci95": [
+        -0.0011,
+        0.0023
+      ],
+      "p_dEM_le0": 1.0
+    },
+    "rand_beta3": {
+      "dEM": 0.0,
+      "dEM_ci95": [
+        0.0,
+        0.0
+      ],
+      "dF1": 0.0014,
+      "dF1_ci95": [
+        -0.0006,
+        0.0036
+      ],
+      "p_dEM_le0": 1.0
+    },
+    "rand_beta4": {
+      "dEM": 0.0,
+      "dEM_ci95": [
+        0.0,
+        0.0
+      ],
+      "dF1": 0.002,
+      "dF1_ci95": [
+        -0.0019,
+        0.0054
+      ],
+      "p_dEM_le0": 1.0
+    }
+  },
+  "examples": {
+    "baseline": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "It seems like you're trying to get to the bottom of the cost of getting a patent.",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "Based on the given information, I'll answer the question:"
+    ],
+    "gold_beta2": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "In animals, somatic cells are produced by mitosis and gametic cells are produced by meiosis."
+    ],
+    "gold_beta3": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "In animals, somatic cells are produced by mitosis and gametic cells are produced by meiosis."
+    ],
+    "gold_beta4": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "In animals, somatic cells are produced by mitosis and gametic cells are produced by meiosis."
+    ],
+    "probe_beta2": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "Based on the given information, I'll answer the question:"
+    ],
+    "probe_beta3": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "Based on the given information, I'll answer the question:"
+    ],
+    "probe_beta4": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "In animals, somatic cells are produced by mitosis and gametic cells are produced by meiosis."
+    ],
+    "rand_beta2": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "It seems like you're trying to get to the bottom of the cost of getting a patent.",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "Based on the given information, I'll answer the question:"
+    ],
+    "rand_beta3": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "It seems like you're trying to get to the bottom of the cost of getting a patent.",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "Based on the given information, I'll answer the question:"
+    ],
+    "rand_beta4": [
+      "Results-Based Accountability (RBA) is a method of measuring and improving performance by focusing on the results of actions, rather than just the actions themselves. It involves",
+      "No, Ronald Reagan was not a Democrat. According to Passage-1, Passage-2, Passage-3, and Passage-5, he was a member",
+      "You're looking for information on how long you need to visit Sydney and its surrounding areas.",
+      "Based on the information provided, here's a breakdown of the costs for a typical small bathroom remodel and a new shower installation:",
+      "I see what you're doing here!",
+      "The lungs are located in the back, but also in the front and sides of the chest cavity. They are situated on either side of the heart, and are",
+      "The cost to get a patent can vary widely, but here are some general estimates:",
+      "According to Passage-2, we know that the three great tragedians, Aeschylus, Sophocles, and Euripides, wrote about",
+      "A conifer is a type of tree or shrub that produces cones and has needle-like leaves. They are a group of mostly evergreen plants that are classified",
+      "Based on the given information, I'll answer the question:"
+    ]
+  },
+  "gold_answers": [
+    [
+      "Results-Based Accountability is a disciplined way of thinking and taking action that communities can use to improve the lives of children, youth, families, adults and the community as a whole."
+    ],
+    [
+      "Yes"
+    ],
+    [
+      "20-25 minutes"
+    ],
+    [
+      "$11 to $22 per square foot"
+    ],
+    [
+      "Due to symptoms in the body"
+    ],
+    [
+      "Inside the rib cage."
+    ],
+    [
+      "The most expensive patents are international patents, which can run up to $100,000 or higher.Domestically the costs can be $10,000 or above."
+    ],
+    [
+      "Sophocles, Aeschylus and Euripides"
+    ],
+    [
+      "A tree or shrub which produces distinctive cones as part of its sexual reproduction."
+    ],
+    [
+      "Somatic cells are produced by mitosis and gametes produced by most organisms combine to form a zygote with n pairs of chromosomes."
+    ]
+  ],
+  "elapsed_sec": 2561.0
+}

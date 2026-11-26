@@ -73,8 +73,10 @@ def extract_both_sites(model, samples, n_layers, n_heads, head_dim, max_length,
         attn_layers, resid_layers = [], []
         with model.trace(prompt):
             for i in range(n_layers):
-                # attention head output (o_proj is nn.Linear -> already [B,S,H])
-                ao = model.model.layers[i].self_attn.o_proj.output
+                # per-head representation = INPUT of o_proj: the heads' outputs
+                # concatenated as [B,S,H*hd]. (o_proj.output is already mixed
+                # across heads and cannot be split back per head.)
+                ao = model.model.layers[i].self_attn.o_proj.input
                 B, S, H = ao.shape
                 attn_layers.append(
                     ao.view(B, S, n_heads, head_dim)[0, -1, :, :].detach().cpu().save())

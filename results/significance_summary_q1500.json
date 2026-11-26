@@ -1,18 +1,14 @@
 {
   "meta": {
     "files": [
-      "significance_llama31_8b_instruct_q1500.json",
-      "significance_llama31_8b_q1500.json",
-      "significance_llama32_3b_instruct_q1500.json",
       "significance_llama32_3b_q1500.json",
-      "significance_llama32_3b_terse_q1500.json",
-      "significance_llama32_3b_verbose_q1500.json",
-      "significance_mistral_7b_instruct_q1500.json",
+      "significance_llama31_8b_q1500.json",
       "significance_mistral_7b_q1500.json",
-      "significance_qwen25_7b_instruct_q1500.json",
       "significance_qwen25_7b_q1500.json",
-      "significance_qwen25_7b_terse_q1500.json",
-      "significance_qwen25_7b_verbose_q1500.json"
+      "significance_llama32_3b_instruct_q1500.json",
+      "significance_llama31_8b_instruct_q1500.json",
+      "significance_mistral_7b_instruct_q1500.json",
+      "significance_qwen25_7b_instruct_q1500.json"
     ],
     "suffix": "_q1500",
     "n_records": 8,
@@ -35,15 +31,15 @@
       "n_models": 8,
       "per_model": [
         {
-          "tag": "llama31_8b_instruct",
-          "mean": 0.0131,
+          "tag": "llama32_3b",
+          "mean": 0.0777,
           "ci95": [
-            -0.032,
-            0.058
+            0.036,
+            0.121
           ],
-          "p_le0": 0.2886,
-          "q_bh": 0.2886,
-          "ci_excludes_0": false
+          "p_le0": 0.0002,
+          "q_bh": 0.0016,
+          "ci_excludes_0": true
         },
         {
           "tag": "llama31_8b",
@@ -54,6 +50,28 @@
           ],
           "p_le0": 0.0044,
           "q_bh": 0.0117,
+          "ci_excludes_0": true
+        },
+        {
+          "tag": "mistral_7b",
+          "mean": 0.0225,
+          "ci95": [
+            -0.017,
+            0.062
+          ],
+          "p_le0": 0.1356,
+          "q_bh": 0.155,
+          "ci_excludes_0": false
+        },
+        {
+          "tag": "qwen25_7b",
+          "mean": 0.0631,
+          "ci95": [
+            0.023,
+            0.103
+          ],
+          "p_le0": 0.0008,
+          "q_bh": 0.0032,
           "ci_excludes_0": true
         },
         {
@@ -68,15 +86,15 @@
           "ci_excludes_0": false
         },
         {
-          "tag": "llama32_3b",
-          "mean": 0.0777,
+          "tag": "llama31_8b_instruct",
+          "mean": 0.0131,
           "ci95": [
-            0.036,
-            0.121
+            -0.032,
+            0.058
           ],
-          "p_le0": 0.0002,
-          "q_bh": 0.0016,
-          "ci_excludes_0": true
+          "p_le0": 0.2886,
+          "q_bh": 0.2886,
+          "ci_excludes_0": false
         },
         {
           "tag": "mistral_7b_instruct",
@@ -90,37 +108,15 @@
           "ci_excludes_0": false
         },
         {
-          "tag": "mistral_7b",
-          "mean": 0.0225,
-          "ci95": [
-            -0.017,
-            0.062
-          ],
-          "p_le0": 0.1356,
-          "q_bh": 0.155,
-          "ci_excludes_0": false
-        },
-        {
           "tag": "qwen25_7b_instruct",
-          "mean": 0.02,
+          "mean": 0.0198,
           "ci95": [
-            -0.014,
-            0.054
+            -0.013,
+            0.053
           ],
-          "p_le0": 0.122,
+          "p_le0": 0.123,
           "q_bh": 0.155,
           "ci_excludes_0": false
-        },
-        {
-          "tag": "qwen25_7b",
-          "mean": 0.0635,
-          "ci95": [
-            0.023,
-            0.103
-          ],
-          "p_le0": 0.0008,
-          "q_bh": 0.0032,
-          "ci_excludes_0": true
         }
       ],
       "n_ci_excludes_0": 3,
@@ -136,14 +132,14 @@
       "n_models": 8,
       "per_model": [
         {
-          "tag": "llama31_8b_instruct",
-          "mean": -0.0347,
+          "tag": "llama32_3b",
+          "mean": -0.0093,
           "ci95": [
-            -0.077,
-            0.005
+            -0.051,
+            0.031
           ],
-          "p_le0": 0.952,
-          "q_bh": 0.9992,
+          "p_le0": 0.6734,
+          "q_bh": 0.9994,
           "ci_excludes_0": false
         },
         {
@@ -154,8 +150,30 @@
             0.03
           ],
           "p_le0": 0.714,
-          "q_bh": 0.9992,
+          "q_bh": 0.9994,
           "ci_excludes_0": false
+        },
+        {
+          "tag": "mistral_7b",
+          "mean": 0.0035,
+          "ci95": [
+            -0.033,
+            0.041
+          ],
+          "p_le0": 0.4246,
+          "q_bh": 0.9994,
+          "ci_excludes_0": false
+        },
+        {
+          "tag": "qwen25_7b",
+          "mean": -0.0603,
+          "ci95": [
+            -0.096,
+            -0.024
+          ],
+          "p_le0": 0.9994,
+          "q_bh": 0.9994,
+          "ci_excludes_0": true
         },
         {
           "tag": "llama32_3b_instruct",
@@ -165,18 +183,18 @@
             0.037
           ],
           "p_le0": 0.5448,
-          "q_bh": 0.9992,
+          "q_bh": 0.9994,
           "ci_excludes_0": false
         },
         {
-          "tag": "llama32_3b",
-          "mean": -0.0093,
+          "tag": "llama31_8b_instruct",
+          "mean": -0.0347,
           "ci95": [
-            -0.051,
-            0.031
+            -0.077,
+            0.005
           ],
-          "p_le0": 0.6734,
-          "q_bh": 0.9992,
+          "p_le0": 0.952,
+          "q_bh": 0.9994,
           "ci_excludes_0": false
         },
         {
@@ -187,40 +205,18 @@
             -0.012
           ],
           "p_le0": 0.9936,
-          "q_bh": 0.9992,
+          "q_bh": 0.9994,
           "ci_excludes_0": true
-        },
-        {
-          "tag": "mistral_7b",
-          "mean": 0.0035,
-          "ci95": [
-            -0.033,
-            0.041
-          ],
-          "p_le0": 0.4246,
-          "q_bh": 0.9992,
-          "ci_excludes_0": false
         },
         {
           "tag": "qwen25_7b_instruct",
-          "mean": -0.0506,
+          "mean": -0.0505,
           "ci95": [
-            -0.088,
+            -0.089,
             -0.013
           ],
-          "p_le0": 0.9958,
-          "q_bh": 0.9992,
-          "ci_excludes_0": true
-        },
-        {
-          "tag": "qwen25_7b",
-          "mean": -0.0605,
-          "ci95": [
-            -0.096,
-            -0.025
-          ],
-          "p_le0": 0.9992,
-          "q_bh": 0.9992,
+          "p_le0": 0.9968,
+          "q_bh": 0.9994,
           "ci_excludes_0": true
         }
       ],
@@ -237,11 +233,11 @@
       "n_models": 8,
       "per_model": [
         {
-          "tag": "llama31_8b_instruct",
-          "mean": 0.1291,
+          "tag": "llama32_3b",
+          "mean": 0.1433,
           "ci95": [
-            0.09,
-            0.169
+            0.1,
+            0.186
           ],
           "p_le0": 0.0,
           "q_bh": 0.0,
@@ -249,43 +245,10 @@
         },
         {
           "tag": "llama31_8b",
-          "mean": 0.1144,
+          "mean": 0.1226,
           "ci95": [
-            0.077,
-            0.151
-          ],
-          "p_le0": 0.0,
-          "q_bh": 0.0,
-          "ci_excludes_0": true
-        },
-        {
-          "tag": "llama32_3b_instruct",
-          "mean": 0.0997,
-          "ci95": [
-            0.064,
-            0.134
-          ],
-          "p_le0": 0.0,
-          "q_bh": 0.0,
-          "ci_excludes_0": true
-        },
-        {
-          "tag": "llama32_3b",
-          "mean": 0.148,
-          "ci95": [
-            0.106,
-            0.189
-          ],
-          "p_le0": 0.0,
-          "q_bh": 0.0,
-          "ci_excludes_0": true
-        },
-        {
-          "tag": "mistral_7b_instruct",
-          "mean": 0.1166,
-          "ci95": [
-            0.082,
-            0.153
+            0.088,
+            0.158
           ],
           "p_le0": 0.0,
           "q_bh": 0.0,
@@ -293,9 +256,31 @@
         },
         {
           "tag": "mistral_7b",
-          "mean": 0.101,
+          "mean": 0.1057,
           "ci95": [
-            0.066,
+            0.068,
+            0.143
+          ],
+          "p_le0": 0.0,
+          "q_bh": 0.0,
+          "ci_excludes_0": true
+        },
+        {
+          "tag": "qwen25_7b",
+          "mean": 0.0868,
+          "ci95": [
+            0.046,
+            0.127
+          ],
+          "p_le0": 0.0,
+          "q_bh": 0.0,
+          "ci_excludes_0": true
+        },
+        {
+          "tag": "llama32_3b_instruct",
+          "mean": 0.0974,
+          "ci95": [
+            0.061,
             0.134
           ],
           "p_le0": 0.0,
@@ -303,25 +288,36 @@
           "ci_excludes_0": true
         },
         {
-          "tag": "qwen25_7b_instruct",
-          "mean": 0.0586,
+          "tag": "llama31_8b_instruct",
+          "mean": 0.1103,
           "ci95": [
-            0.02,
-            0.096
-          ],
-          "p_le0": 0.001,
-          "q_bh": 0.001,
-          "ci_excludes_0": true
-        },
-        {
-          "tag": "qwen25_7b",
-          "mean": 0.0882,
-          "ci95": [
-            0.049,
-            0.128
+            0.071,
+            0.151
           ],
           "p_le0": 0.0,
           "q_bh": 0.0,
+          "ci_excludes_0": true
+        },
+        {
+          "tag": "mistral_7b_instruct",
+          "mean": 0.0819,
+          "ci95": [
+            0.043,
+            0.122
+          ],
+          "p_le0": 0.0,
+          "q_bh": 0.0,
+          "ci_excludes_0": true
+        },
+        {
+          "tag": "qwen25_7b_instruct",
+          "mean": 0.0529,
+          "ci95": [
+            0.012,
+            0.096
+          ],
+          "p_le0": 0.0044,
+          "q_bh": 0.0044,
           "ci_excludes_0": true
         }
       ],
@@ -338,15 +334,15 @@
       "n_models": 8,
       "per_model": [
         {
-          "tag": "llama31_8b_instruct",
-          "mean": -0.0216,
+          "tag": "llama32_3b",
+          "mean": 0.0684,
           "ci95": [
-            -0.062,
-            0.019
+            0.024,
+            0.113
           ],
-          "p_le0": 0.8534,
-          "q_bh": 0.9494,
-          "ci_excludes_0": false
+          "p_le0": 0.0014,
+          "q_bh": 0.0112,
+          "ci_excludes_0": true
         },
         {
           "tag": "llama31_8b",
@@ -360,39 +356,6 @@
           "ci_excludes_0": true
         },
         {
-          "tag": "llama32_3b_instruct",
-          "mean": 0.024,
-          "ci95": [
-            -0.018,
-            0.067
-          ],
-          "p_le0": 0.134,
-          "q_bh": 0.268,
-          "ci_excludes_0": false
-        },
-        {
-          "tag": "llama32_3b",
-          "mean": 0.0684,
-          "ci95": [
-            0.024,
-            0.113
-          ],
-          "p_le0": 0.0014,
-          "q_bh": 0.0112,
-          "ci_excludes_0": true
-        },
-        {
-          "tag": "mistral_7b_instruct",
-          "mean": -0.0129,
-          "ci95": [
-            -0.058,
-            0.032
-          ],
-          "p_le0": 0.7116,
-          "q_bh": 0.9488,
-          "ci_excludes_0": false
-        },
-        {
           "tag": "mistral_7b",
           "mean": 0.026,
           "ci95": [
@@ -404,25 +367,58 @@
           "ci_excludes_0": false
         },
         {
+          "tag": "qwen25_7b",
+          "mean": 0.0029,
+          "ci95": [
+            -0.035,
+            0.039
+          ],
+          "p_le0": 0.4404,
+          "q_bh": 0.7046,
+          "ci_excludes_0": false
+        },
+        {
+          "tag": "llama32_3b_instruct",
+          "mean": 0.024,
+          "ci95": [
+            -0.018,
+            0.067
+          ],
+          "p_le0": 0.134,
+          "q_bh": 0.268,
+          "ci_excludes_0": false
+        },
+        {
+          "tag": "llama31_8b_instruct",
+          "mean": -0.0216,
+          "ci95": [
+            -0.062,
+            0.019
+          ],
+          "p_le0": 0.8534,
+          "q_bh": 0.9428,
+          "ci_excludes_0": false
+        },
+        {
+          "tag": "mistral_7b_instruct",
+          "mean": -0.0129,
+          "ci95": [
+            -0.058,
+            0.032
+          ],
+          "p_le0": 0.7116,
+          "q_bh": 0.9428,
+          "ci_excludes_0": false
+        },
+        {
           "tag": "qwen25_7b_instruct",
-          "mean": -0.0306,
+          "mean": -0.0307,
           "ci95": [
             -0.068,
             0.007
           ],
-          "p_le0": 0.9494,
-          "q_bh": 0.9494,
-          "ci_excludes_0": false
-        },
-        {
-          "tag": "qwen25_7b",
-          "mean": 0.003,
-          "ci95": [
-            -0.035,
-            0.04
-          ],
-          "p_le0": 0.4278,
-          "q_bh": 0.6845,
+          "p_le0": 0.9428,
+          "q_bh": 0.9428,
           "ci_excludes_0": false
         }
       ],

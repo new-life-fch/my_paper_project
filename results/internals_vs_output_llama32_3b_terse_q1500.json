@@ -71,5 +71,5 @@
     "layer": 14,
     "auc": 0.621
   },
-  "attn_head_probe(ours)": 0.67
+  "attn_head_probe(ours)": 0.68
 }
