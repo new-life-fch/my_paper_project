@@ -7,7 +7,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent.parent
 WORK = HERE / "_work"
-RES = Path("/root/autodl-tmp/my_paper_project/results")
+RES = Path("/root/autodl-tmp/pw_ch4/ch3/results")
 ORDER = ["llama32_3b", "llama31_8b", "mistral_7b", "qwen25_7b",
          "llama32_3b_instruct", "llama31_8b_instruct",
          "mistral_7b_instruct", "qwen25_7b_instruct"]
@@ -88,7 +88,7 @@ def main():
           f"| top20 depth=[{min(depths):.2f},{max(depths):.2f}] layers={sorted(set(s//H for s in sel))} "
           f"| L0 min={layer0.min():.4f} max={layer0.max():.4f}")
 
-    b = Path("/root/autodl-tmp/pw_ch4/ch4_intervention/results/bridge_b.json")
+    b = Path("/root/autodl-tmp/pw_ch4/ch4/results/bridge_b.json")
     if b.exists():
         B = json.loads(b.read_text())
         p("\n## F. bridge")

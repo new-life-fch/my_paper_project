@@ -1,0 +1,92 @@
+[after-e3] GPU idle, starting E7-norm
+== ch3 norm=71.5
+[done] results/gen/qwen25_7b_inst_k20ch3_nm71.5_val_edit_strict_a5.319852127811288.jsonl n=700 147s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 131, in <module>
+    main()
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 94, in main
+    for line in pred_path.read_text(encoding="utf-8").split("\n"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/gen/qwen25_7b_inst_k20ch3_nm71.5_val_edit_strict_a4.0.jsonl'
+== ch4 norm=71.5
+[done] results/gen/qwen25_7b_inst_k20ch4_nm71.5_val_edit_strict_a2.103427849109603.jsonl n=700 148s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 131, in <module>
+    main()
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 94, in main
+    for line in pred_path.read_text(encoding="utf-8").split("\n"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/gen/qwen25_7b_inst_k20ch4_nm71.5_val_edit_strict_a4.0.jsonl'
+== rand norm=71.5
+[done] results/gen/qwen25_7b_inst_k20rand_nm71.5_val_edit_strict_a4.001544885676385.jsonl n=700 148s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 131, in <module>
+    main()
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 94, in main
+    for line in pred_path.read_text(encoding="utf-8").split("\n"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/gen/qwen25_7b_inst_k20rand_nm71.5_val_edit_strict_a4.0.jsonl'
+== ch3 norm=136.0
+[done] results/gen/qwen25_7b_inst_k20ch3_nm136.0_val_edit_strict_a10.118879571780912.jsonl n=700 153s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 131, in <module>
+    main()
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 94, in main
+    for line in pred_path.read_text(encoding="utf-8").split("\n"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/gen/qwen25_7b_inst_k20ch3_nm136.0_val_edit_strict_a4.0.jsonl'
+== ch4 norm=136.0
+[done] results/gen/qwen25_7b_inst_k20ch4_nm136.0_val_edit_strict_a4.000925699005679.jsonl n=700 148s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 131, in <module>
+    main()
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 94, in main
+    for line in pred_path.read_text(encoding="utf-8").split("\n"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/gen/qwen25_7b_inst_k20ch4_nm136.0_val_edit_strict_a4.0.jsonl'
+== rand norm=136.0
+[done] results/gen/qwen25_7b_inst_k20rand_nm136.0_val_edit_strict_a7.61133013219564.jsonl n=700 148s
+Traceback (most recent call last):
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 131, in <module>
+    main()
+  File "/root/autodl-tmp/pw_ch4/ch4/scripts/31_score.py", line 94, in main
+    for line in pred_path.read_text(encoding="utf-8").split("\n"):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/miniconda3/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'results/gen/qwen25_7b_inst_k20rand_nm136.0_val_edit_strict_a4.0.jsonl'
+######## E7NORM DONE

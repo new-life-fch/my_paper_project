@@ -5,7 +5,7 @@ import numpy as np
 from scipy.stats import spearmanr
 
 HERE = Path(__file__).resolve().parent.parent
-WORK, CH4 = HERE / "_work", Path("/root/autodl-tmp/pw_ch4/ch4_intervention")
+WORK, CH4 = HERE / "_work", Path("/root/autodl-tmp/pw_ch4/ch4")
 PAIR = {"llama32_3b_inst": "llama32_3b_instruct", "llama31_8b_inst": "llama31_8b_instruct",
         "mistral_7b_inst": "mistral_7b_instruct", "qwen25_7b_inst": "qwen25_7b_instruct"}
 out = {}

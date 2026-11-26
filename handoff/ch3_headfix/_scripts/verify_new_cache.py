@@ -11,7 +11,7 @@ import numpy as np
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-ROOT = "/root/autodl-tmp/my_paper_project"
+ROOT = "/root/autodl-tmp/pw_ch4/ch3"
 sys.path.insert(0, ROOT)
 
 MODELS = {

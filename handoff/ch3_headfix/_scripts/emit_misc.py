@@ -5,7 +5,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent.parent
 WORK = HERE / "_work"
-RES = Path("/root/autodl-tmp/my_paper_project/results")
+RES = Path("/root/autodl-tmp/pw_ch4/ch3/results")
 KEY = {"llama32_3b": "llama32_3b", "llama32_3b_instruct": "llama32_3b_inst",
        "llama31_8b": "llama31_8b", "llama31_8b_instruct": "llama31_8b_inst",
        "mistral_7b": "mistral7b", "mistral_7b_instruct": "mistral7b_inst",

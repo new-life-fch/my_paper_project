@@ -3,7 +3,7 @@
 ## 1. 问题
 
 第三章的激活缓存由 `scripts/extract_instruct.py` 产生。修复前，该脚本在
-[`scripts/extract_instruct.py:77`](file:///root/autodl-tmp/my_paper_project/scripts/extract_instruct.py) 读取的是：
+[`scripts/extract_instruct.py:77`](file:///root/autodl-tmp/pw_ch4/ch3/scripts/extract_instruct.py) 读取的是：
 
 ```python
 ao = model.model.layers[i].self_attn.o_proj.output      # [B, S, d_model]
@@ -14,7 +14,7 @@ attn_layers.append(ao.view(B, S, n_heads, head_dim)[0, -1, :, :] ...)
 `view(H, 128)` 得到的 24/28/32 个 128 维切片只是输出向量上的**坐标分块**，
 不对应任何单个注意力头。因此旧的"头级探针""top-20 头""逐头 AUC"等单位不成立。
 
-同一处错误还存在于 [`src/activations.py:56,61,121,125`](file:///root/autodl-tmp/my_paper_project/src/activations.py)，
+同一处错误还存在于 [`src/activations.py:56,61,121,125`](file:///root/autodl-tmp/pw_ch4/ch3/src/activations.py)，
 但该模块只被 `initial_validation.py` 引用，不参与论文结果链路，本次未改（见 `open_questions.md`）。
 
 ## 2. 改动（唯一一处语义变更）

@@ -68,7 +68,7 @@ def main():
         p = work / f"{tag}_readers.json"
         if p.exists():
             readers[tag] = json.loads(p.read_text())
-    sig = json.loads((Path("/root/autodl-tmp/my_paper_project/results/significance_summary_q1500.json")).read_text())
+    sig = json.loads((Path("/root/autodl-tmp/pw_ch4/ch3/results/significance_summary_q1500.json")).read_text())
 
     # ---------- t_readers ----------
     rows = []
@@ -106,7 +106,7 @@ def main():
     # ---------- t_controls ----------
     rows = []
     for tag in ORDER:
-        p = Path(f"/root/autodl-tmp/my_paper_project/results/capacity_control_{tag}_q1500.json")
+        p = Path(f"/root/autodl-tmp/pw_ch4/ch3/results/capacity_control_{tag}_q1500.json")
         if not p.exists():
             continue
         c = json.loads(p.read_text())
@@ -134,14 +134,14 @@ def main():
                      f4(rd["final_mlp_wide"]["ci95"][1]), "NA", "NA", "NA"])
     for m in ("llama32_3b", "qwen25_7b"):
         for t in ("terse", "verbose"):
-            p = Path(f"/root/autodl-tmp/my_paper_project/results/internals_vs_output_{m}_{t}_q1500.json")
+            p = Path(f"/root/autodl-tmp/pw_ch4/ch3/results/internals_vs_output_{m}_{t}_q1500.json")
             if not p.exists():
                 continue
             d = json.loads(p.read_text())
             rows.append(["prompt_rewrite", KEY[m], t, "改写模板", "auc",
                          f4(d["attn_head_probe(ours)"]), "NA", "NA", "NA", "NA",
                          f"final={f4(d['resid_final_layer(output_repr)'])}; judge={f4(d['llm_judge_zeroshot'])}"])
-    p = Path("/root/autodl-tmp/my_paper_project/results/internals_vs_output_llama32_3b_fiqa_bm25_q1500.json")
+    p = Path("/root/autodl-tmp/pw_ch4/ch3/results/internals_vs_output_llama32_3b_fiqa_bm25_q1500.json")
     if p.exists():
         d = json.loads(p.read_text())
         rows.append(["fiqa_replication", "llama32_3b", "bm25", "FiQA-BM25", "auc",
@@ -177,7 +177,7 @@ def main():
 
     # ---------- t_ch4_bridge ----------
     rows = []
-    bridge_p = Path("/root/autodl-tmp/pw_ch4/ch4_intervention/results/bridge_b.json")
+    bridge_p = Path("/root/autodl-tmp/pw_ch4/ch4/results/bridge_b.json")
     bridge = json.loads(bridge_p.read_text()) if bridge_p.exists() else {}
     if bridge:
         CH4KEY = {"llama32_3b_inst": "llama32_3b_inst", "llama31_8b_inst": "llama31_8b_inst",

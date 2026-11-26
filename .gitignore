@@ -7,20 +7,24 @@ __pycache__/
 .venv/
 venv/
 
-# Results and outputs
-#
-# 2026-10-12: this used to be a blanket `results/` + `*.png` + `*.csv`. That
-# silently excluded every figure and result JSON from each clone, and two
-# figures referenced by paper/main.tex (llama32_3b_layer_signal.png,
-# causal_steer_3b.png) were lost that way -- they survived only inside the
-# compiled paper/main.pdf and had to be re-extracted from it.
-# Only the multi-GB activation caches are ignored now; figures, result JSONs
-# and meta.json are tracked on purpose. See results/figures/README.md.
-results/cache/*
-# keep the old->new directory-name map next to the caches themselves
-!results/cache/README.md
-results/**/*.pt
-results/logs/
+# ---------------------------------------------------------------------------
+# 大文件：不入库（2026-11-26 重整目录后更新）
+# ---------------------------------------------------------------------------
+# 第三章激活缓存（38 GB：13 个 instruct + 13 个 judge + BM25 排名）
+ch3/results/cache/*
+!ch3/results/cache/README.md
+ch3/results/logs/
+
+# 归档区：旧缓存（38 GB）、旧脚本、旧结果 JSON
+_archive/
+
+# 本地工具（tectonic 36 MB 静态二进制，需要时手动放回）
+tools/
+
+# 模型权重
+*.bin
+*.pt
+*.safetensors
 
 # IDE
 .idea/
@@ -33,20 +37,7 @@ results/logs/
 # Secrets / local env
 .env
 .env.local
+ch4/api-key.txt
 
 # OS
 .DS_Store
-
-# Model weights
-*.bin
-*.pt
-*.safetensors
-tools/
-# 例外：LaTeX 引擎（37MB 静态二进制）。tectonic 首次编译需联网拉 CTAN 包，
-# 之后离线可用；没有它 main.tex 改了无法编译验证（TODO.md P3-1）。
-!paper/tools/tectonic
-paper/*.aux
-paper/*.bbl
-paper/*.out
-paper/*.log
-paper/compile.log

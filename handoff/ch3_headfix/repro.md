@@ -4,7 +4,7 @@
 
 | 项 | 值 |
 |---|---|
-| 仓库 | `/root/autodl-tmp/my_paper_project` |
+| 仓库 | `/root/autodl-tmp/pw_ch4/ch3` |
 | 修复前 commit | `3c047cd` |
 | 修复后 commit | `d016ce3`（`fix(ch3): 头级激活改为读 o_proj 输入，旧结果归档`） |
 | 改动文件 | `scripts/extract_instruct.py`（1 处语义变更 + 注释） |

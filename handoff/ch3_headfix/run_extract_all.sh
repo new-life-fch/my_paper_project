@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 重新抽取第三章全部 instruct 缓存（读 o_proj.input）
 set -uo pipefail
-cd /root/autodl-tmp/my_paper_project
+cd /root/autodl-tmp/pw_ch4/ch3
 export HF_HOME=/root/autodl-tmp/hf_cache
 export HF_DATASETS_CACHE=/root/autodl-tmp/hf_cache/datasets
 export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_XET=1

@@ -1,96 +1,124 @@
-# Internals Know More Than the Model Can Say
+# 论文实验工作区（第三章 + 第四章）
 
-> **一句话**：同一个模型、同一个 prompt、同一个 answer token 上，
-> 「这段文档是否与 query 相关」这个信号，从**注意力头激活**里读出来，
-> 明显比从**输出层表示**（最终层 hidden）里读出来更准——**跨 8 个模型无一例外**。
+本仓库是学位论文《大语言模型检索增强生成中证据依从性的表征定位与推理时干预方法》
+第三、四章的全部实验代码与结果。**2026-11-26 完成目录重整**：原 `my_paper_project`
+（第三章）与 `pw_ch4`（第四章）两个工作区合并为当前唯一工作区，分支 `ch4-rebuild`
+已并入 `paper-A` 的第三章工作。
 
-这是一篇**可解释性 / 探针（probing）**方向的论文。它**不是**「做一个更好的 RAG reranker」，
-也**不主张**探针在重排精度上打赢 cross-encoder（那条路在本项目早期已被自己的实验证伪）。
-
-## 两版论文（同一实验库，两种主张跨度）
-
-| | **窄版** `paper-A`（← 你在这里） | **宽版** `paper-wide` |
-|---|---|---|
-| 主张 | 读注意力头 > 读输出层表示，8/8 模型，唯一过 BH 校正的对比 | 窄版全部 **+** 机制：为什么输出端读不出来 |
-| 机制/因果 | **不主张**（正文明确写"本文不含机制断言"） | **主张 misalignment** |
-| 关键证据 | `attn−final` 8/8（q<0.001）；capacity 对照；训练贡献 0/8 | 窄版证据 + patch v2（8 模型）+ 梯度对齐（8 模型） |
-| 图 | `fig1`–`fig6` | 窄版全套 **+** `fig7`（patch）、`fig8`（梯度对齐） |
-| 代价 | 故事小，但每条都硬 | 机制证据**只覆盖残差流**，头条效应在**注意力头**——已写进 Limitations (0) |
-
-两个分支用 **git worktree** 共存（共享一个 `.git`），所以磁盘上有两个目录：
-
-```bash
-git worktree list
-# /root/autodl-tmp/my_paper_project  [paper-A]    ← 窄版（本目录）
-# /root/autodl-tmp/pw_wide           [paper-wide] ← 宽版
+```
+pw_ch4/
+├── ch3/                     # 第三章：证据相关性信号的表征定位
+│   ├── scripts/             # 现行脚本（12 个）
+│   │   └── _legacy/         # 归档脚本（39 个，早期探索/一次性实验）
+│   ├── src/                 # 数据加载、缓存路径、环境记录
+│   └── results/
+│       ├── cache/           # 38 GB 激活缓存（fp16，o_proj.input）+ judge 分数
+│       ├── figures/         # 第三章图
+│       └── *.json           # significance / capacity_control / internals 结果
+├── ch4/                     # 第四章：头级激活干预 EvidITI
+│   ├── scripts/             # 20 抽取、30 生成、40 探针、45/46 方向、60-72 分析、80 桥接/作图
+│   ├── data/                # 上下文、答案、逐头激活（14 GB）
+│   ├── results/             # 探针、方向、生成与打分结果
+│   └── PLAN.md              # 第四章实验计划与决策记录（权威）
+├── handoff/ch3_headfix/     # 第三章读取位置修复的完整交付包（裁决/表格/图/复现）
+├── _archive/                # 归档区（不入库）
+│   ├── ch3_o_proj_output/cache/   # 旧缓存 38 GB（o_proj.output 切块，已作废）
+│   ├── ch3_o_proj_output_json/    # 旧结果 JSON
+│   └── rag_scenario/              # 早期 RAG 场景实验
+├── tools/tectonic           # LaTeX 引擎（本地二进制，不入库）
+├── requirements.txt
+└── README.md
 ```
 
-**注意两边 `paper/main.tex` 同名但内容不同**，改论文前先确认目录。
-详见 `STATUS.md` §0.1。
+---
 
-## 现在的状态
+## 一、第三章（ch3/）
 
-| 项 | 值 |
+**任务**：在 8 个模型（4 基座 + 4 指令）上比较四种读出器——零样本判读、末层表示探针、
+最佳残差层探针、头级探针（top-20 头拼接，2,560 维）——判断证据相关性信号在哪里最可解码。
+
+**数据**：MS MARCO v1.1，1,500 查询，查询级 70/15/15 划分
+（1,050 / 225 / 225 查询 → 5,218 / 1,121 / 1,117 训练三元组）。
+
+**关键修复（2026-11-25）**：`scripts/extract_instruct.py` 原先读 `o_proj.output`
+（已完成跨头混合，`view(H,128)` 切出的不是头），已改为读 `o_proj.input`。
+全部 13 个缓存重抽、8 个模型重算。旧缓存在 `_archive/ch3_o_proj_output/`，**不要再引用**。
+
+**重算后的主要数字**（test AUC）：
+
+| 读出器 | 区间（8 模型） |
 |---|---|
-| 分支 | **`paper-A`（← 你在这里，窄版论文）** ／ `paper-wide`（宽版：加机制叙事） |
-| 权威状态文档 | **[`STATUS.md`](STATUS.md)** —— 实测数据由脚本从 `results/*.json` 生成 |
-| 旧文档 | 全部在 **[`archive/`](archive/)**（`git mv` 移入，历史保留，不再维护） |
-| 论文 | `paper/main.tex` + `paper/main.pdf` |
-| 取数单一来源 | `results/PAPER_NUMBERS.json`（每个值带 provenance） |
+| 零样本判读 | 0.545 – 0.660 |
+| 末层表示探针 | 0.536 – 0.612 |
+| 最佳残差层探针 | 0.606 – 0.655 |
+| 头级探针 | 0.663 – 0.709 |
 
-## 核心结果（8 模型 × 1500 query，val 选层，配对 bootstrap + BH 校正）
+- 头级 − 末层：**8/8 显著，+0.053 ~ +0.143**（BH 后 8/8，q ≤ 0.0044）
+- 最佳残差 − 末层：3/8 显著；末层 − 判读：0/8（"纯训练"否定性结论）
+- 容量匹配（末层切 128 维块选 20）：头级领先 **7/8**（+0.036 ~ +0.124）
 
-| 模型 | judge | final | best-resid | **attn（ours）** | attn − final |
-|---|---|---|---|---|---|
-| LLaMA-3.2-3B | 0.545 | 0.536 | 0.613 (L9) | **0.684** | **+0.148** |
-| LLaMA-3.1-8B | 0.574 | 0.562 | 0.621 (L8) | **0.677** | **+0.114** |
-| Mistral-7B-v0.3 | 0.579 | 0.583 | 0.606 (L16) | **0.684** | **+0.101** |
-| LLaMA-3.2-3B-Instruct | 0.614 | 0.612 | 0.638 (L18) | **0.712** | **+0.100** |
-| LLaMA-3.1-8B-Instruct | 0.630 | 0.596 | 0.609 (L12) | **0.725** | **+0.129** |
-| Mistral-7B-Instruct | 0.646 | 0.596 | 0.634 (L13) | **0.713** | **+0.117** |
-| Qwen2.5-7B | 0.652 | 0.592 | 0.655 (L22) | **0.680** | **+0.088** |
-| Qwen2.5-7B-Instruct | 0.660 | 0.610 | 0.630 (L23) | **0.669** | **+0.059** |
-
-**`attn − final` 是唯一在 8/8 模型上全部通过 BH 校正的效应**（逐模型 q<0.001）。
-四条 edge 的存活数：`attn−final` **8/8**、`internal_edge` 3/8、`resid−judge` 1/8、`train_edge` 0/8。
-
-## 怎么复现
+**复现**：
 
 ```bash
-# 1) 结构自检 + 证据纪律检查（纯 CPU，秒级）
-python scripts/selfcheck.py
-python scripts/build_status.py --check      # 同一量在不同 JSON 里不一致会报警
-
-# 2) 论文取数（纯 CPU）
-python scripts/collect_paper_numbers.py --n 1500    # → results/PAPER_NUMBERS.json
-python scripts/aggregate_significance.py --suffix _q1500   # BH 校正 → significance_summary
-
-# 3) 复现核心结果（纯 CPU，需要 results/cache/ 的 .pt）
-python scripts/internals_vs_output.py --cache results/cache/llama32_3b_q1500_instruct
-python scripts/significance.py --cache results/cache/llama32_3b_q1500_instruct \
-    --judge-cache results/cache/llama32_3b_q1500_judge --tag llama32_3b --n-boot 5000
-
-# 4) 出图（主图三连 + 因果/机制图）
-python scripts/plot_layer_signal.py --cache results/cache/llama32_3b_q1500_instruct \
-    --judge-cache results/cache/llama32_3b_q1500_judge --tag llama32_3b
-python scripts/plot_causal.py --json results/causal_steer_llama32_3b_q1500.json --tag llama32_3b
-
-# 5) 编译论文（需先开代理：tectonic 缓存不自足，见 STATUS §7.2 第 17 条）
-source /etc/network_turbo
-cd paper && ../paper/tools/tectonic main.tex && ls -la main.pdf   # 用 mtime 确认真的写出
+cd ch3
+python scripts/extract_instruct.py --model meta-llama/Llama-3.2-3B --n-queries 1500 \
+    --out results/cache/llama32_3b_q1500_instruct
+python scripts/llm_judge.py --model meta-llama/Llama-3.2-3B --n-queries 1500 \
+    --out results/cache/llama32_3b_q1500_judge
+python scripts/significance.py --suffix _q1500 --only llama32_3b --boot 5000 \
+    --out results/significance_llama32_3b_q1500.json
+python scripts/aggregate_significance.py --files results/significance_*_q1500.json \
+    --out results/significance_summary_q1500.json
+python scripts/capacity_control.py --cache results/cache/llama32_3b_q1500_instruct \
+    --judge-cache results/cache/llama32_3b_q1500_judge --tag llama32_3b --topk 20 \
+    --out results/capacity_control_llama32_3b_q1500.json
 ```
 
-## 需要 GPU 的部分
+完整的修复与新旧对比见 `handoff/ch3_headfix/`（先读 `INDEX.md`，再读 `00_verdict.md`）。
 
-激活提取、judge、因果 steering、patch、梯度对齐都要加载模型（`extract_instruct.py`、
-`llm_judge.py`、`causal_steer.py`、`patch_internal_v2.py`、`gradient_alignment.py` 等）。
-GPU 阶段**必须串行**——32 GB 显存下两个 7B 进程会 OOM（已实测）。
-队列脚本支持 `WAIT_PID=<pid>` 串接。
+---
 
-## 阅读顺序
+## 二、第四章（ch4/）
 
-1. **[`STATUS.md`](STATUS.md)** —— 唯一权威状态文档（实测数据自动生成，含判据与更正记录）
-2. **[`archive/README.md`](archive/README.md)** —— 旧文档清单与它们现在的作用
-3. `paper/main.tex` —— 论文正文
-4. `results/figures/README.md` —— 图的来源与重生成方式
-5. `docs/` —— 缓存命名规范、模型实测 config、文献调研（仍然有效）
+**方法**：EvidITI——在 `o_proj` 输入端按头注入 `α·σ·v`（质心方向），
+靶点为按依从性探针 AUC 选出的 top-32 头，三级标签筛选（L0 干净正确 → L1 含噪 → L2 只在 L0 训练）。
+
+**主要结果**（验证集 545 / 测试集 2,790）：
+
+| 模型 | 基线 F1 | 干预 F1 | ΔF1 [95% CI] |
+|---|---|---|---|
+| Llama-3.2-3B-Instruct | 41.15 | 40.65 | −0.51 [−1.71, +0.69] |
+| Llama-3.1-8B-Instruct | 44.52 | 45.61 | +1.08 [−0.37, +2.44] |
+| Qwen2.5-7B-Instruct | 35.04 | 38.58 | **+3.54 [+2.81, +4.27]** |
+| Mistral-7B-Instruct-v0.3 | 38.56 | 39.35 | +0.80 [−0.67, +2.25] |
+
+机制：输出抑制率与增益的 Pearson r = 0.96；方向消融显示只有"质心差"方向有效
+（探针法向与"干净−噪声"方向均无效）；噪声扫描（1→9 段）增益平坦 +3.2 ~ +3.9。
+
+**复现**：见 `ch4/PLAN.md` 与 `ch4/scripts/`（`20_extract → 40_probe → 45/46 → 30_generate → 31_score → 60_analyze`）。
+
+---
+
+## 三、两章衔接
+
+- 描述性比对：两章 top-20 / top-32 交集 1–8（随机期望 0.62–0.95），逐头 AUC Spearman +0.29 ~ +0.69。
+- 因果比对：把第 3 章相关性头当干预靶点，ΔF1 = **+2.47 / +2.55**（范数 71.5 / 136），
+  与本章头（+2.15 / +3.11）同档、高于随机头（+1.73 / +2.84）——**方向比靶点重要**。
+  这一结论与 2026-11-25 之前的旧版（第 3 章头"最差靶点"）相反，旧值已作废。
+
+---
+
+## 四、环境
+
+- GPU：RTX 4080 SUPER 32 GB
+- torch 2.8.0+cu128、transformers 5.19.0、nnsight 0.7.0、scikit-learn 1.9.1、numpy 2.3.2
+- `HF_HOME=/root/autodl-tmp/hf_cache`（模型与数据集缓存在数据盘）
+- 代理：`source /etc/network_turbo`（仅下载时需要）
+
+## 五、其他
+
+- `tools/tectonic`：编译论文用的 LaTeX 引擎，本地二进制，未纳入 git；论文源码在
+  `/root/autodl-tmp/big-paper/`。
+- 归档脚本 `ch3/scripts/_legacy/`：保留备查，不再维护；其中 `build_status.py`、
+  `selfcheck.py` 依赖已删除的 `docs/`、`STATUS.md`，无法直接运行。
+- 旧工作区 `my_paper_project` 的内容已全部并入本目录，该目录已删除。

@@ -22,7 +22,7 @@ HERE = Path(__file__).resolve().parent.parent
 WORK = HERE / "_work"
 FIG = HERE / "figures"
 FIG.mkdir(exist_ok=True)
-RES = Path("/root/autodl-tmp/my_paper_project/results")
+RES = Path("/root/autodl-tmp/pw_ch4/ch3/results")
 
 ORDER = ["llama32_3b", "llama32_3b_instruct", "llama31_8b", "llama31_8b_instruct",
          "mistral_7b", "mistral_7b_instruct", "qwen25_7b", "qwen25_7b_instruct"]

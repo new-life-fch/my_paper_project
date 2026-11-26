@@ -15,12 +15,12 @@ say "extraction done (or timeout)"
 
 bash "$H/run_analysis_all.sh" >> "$LOG" 2>&1
 
-cd /root/autodl-tmp/my_paper_project
+cd /root/autodl-tmp/pw_ch4/ch3
 export HF_HOME=/root/autodl-tmp/hf_cache HF_DATASETS_OFFLINE=1
 say "build per-model reader tables"
 python -u "$H/_scripts/build_tables_data.py" --out "$H/_work" >> "$LOG" 2>&1
 
-cd /root/autodl-tmp/pw_ch4/ch4_intervention
+cd /root/autodl-tmp/pw_ch4/ch4
 say "refresh ch3 head ranking for bridge"
 python -u scripts/80_bridge_b.py --out results/bridge_b.json >> "$LOG" 2>&1
 say "build ch3-heads target file (qwen, k=20)"

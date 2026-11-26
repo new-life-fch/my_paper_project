@@ -46,7 +46,7 @@ def load(cache, scheme, split):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--cache-root", default="/root/autodl-tmp/my_paper_project/results/cache")
+    ap.add_argument("--cache-root", default="/root/autodl-tmp/pw_ch4/ch3/results/cache")
     ap.add_argument("--out", default="_work")
     ap.add_argument("--topk", type=int, default=20)
     ap.add_argument("--tags", default="llama32_3b,llama31_8b,mistral_7b,qwen25_7b,"

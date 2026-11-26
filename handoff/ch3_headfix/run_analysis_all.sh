@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 新缓存上的第三章全部统计（协议与旧版一致：L1 + balanced + C=1.0、k=20、5000 次自助）
 set -uo pipefail
-cd /root/autodl-tmp/my_paper_project
+cd /root/autodl-tmp/pw_ch4/ch3
 export HF_HOME=/root/autodl-tmp/hf_cache HF_DATASETS_OFFLINE=1
 LOG=/root/autodl-tmp/pw_ch4/handoff/ch3_headfix/_logs/analysis.log
 : > "$LOG"
