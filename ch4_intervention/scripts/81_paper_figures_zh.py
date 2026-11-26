@@ -20,8 +20,15 @@ plt.rcParams["axes.unicode_minus"] = False
 plt.rcParams.update({"font.size": 11, "axes.titlesize": 12, "axes.labelsize": 11.5,
                      "xtick.labelsize": 10.5, "ytick.labelsize": 10.5, "legend.fontsize": 9.5})
 
-S = Path("results/score")
-OUT = Path("results/figures_zh")
+import argparse
+
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--scores", default="results/score", help="逐条打分 jsonl 所在目录")
+_ap.add_argument("--out", default="results/figures_zh", help="图输出目录")
+_args = _ap.parse_args()
+
+S = Path(_args.scores)
+OUT = Path(_args.out)
 OUT.mkdir(parents=True, exist_ok=True)
 
 

@@ -18,8 +18,15 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-S = Path("results/score")
-OUT = Path("results/figures")
+import argparse
+
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--scores", default="results/score", help="逐条打分 jsonl 所在目录")
+_ap.add_argument("--out", default="results/figures", help="图输出目录")
+_args = _ap.parse_args()
+
+S = Path(_args.scores)
+OUT = Path(_args.out)
 OUT.mkdir(parents=True, exist_ok=True)
 
 
