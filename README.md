@@ -14,11 +14,12 @@ my_paper_project/
 │   └── results/
 │       ├── cache/           # 38 GB 激活缓存（fp16，o_proj.input）+ judge 分数
 │       ├── figures/         # 第三章图
-│       └── *.json           # significance / capacity_control / internals 结果
+│       ├── logs/            # 历史运行日志（51 MB）
+│       └── *.json           # significance / capacity_control / internals 结果（约 45 个）
 ├── ch4/                     # 第四章：头级激活干预 EvidITI
 │   ├── scripts/             # 20 抽取、30 生成、40 探针、45/46 方向、60-72 分析、80 桥接/作图
 │   ├── data/                # 上下文、答案、逐头激活（14 GB）
-│   ├── results/             # 探针、方向、生成与打分结果
+│   ├── results/             # probes/ 探针、gen/ 生成、score/ 打分、figures/ 图
 │   └── PLAN.md              # 第四章实验计划与决策记录（权威）
 ├── handoff/ch3_headfix/     # 第三章读取位置修复的完整交付包（裁决/表格/图/复现）
 ├── _archive/                # 归档区（不入库）
