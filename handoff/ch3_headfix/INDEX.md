@@ -1,7 +1,7 @@
 # INDEX — 第三章头级激活修复包
 
 - **生成时间**：2026-11-26 02:04（CST）
-- **根目录**：`/root/autodl-tmp/pw_ch4/handoff/ch3_headfix/`
+- **根目录**：`/root/autodl-tmp/my_paper_project/handoff/ch3_headfix/`
 - **一句话**：把第三章的激活读取从 `o_proj.output` 改成 `o_proj.input` 后，13 个缓存全部重抽、
   8 个模型全部重算；核心结论"头级 > 末层，8/8"**存活**，但有两处需要改写（容量匹配 8/8→7/8；
   第四章"第 3 章头是最差靶点"被推翻）。

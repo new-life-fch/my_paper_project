@@ -3,7 +3,7 @@ import json, sys
 from pathlib import Path
 import numpy as np
 
-CH4 = Path("/root/autodl-tmp/pw_ch4/ch4")
+CH4 = Path("/root/autodl-tmp/my_paper_project/ch4")
 SC = CH4 / "results/score"
 OUT = Path(__file__).resolve().parent.parent / "results/ch4_target.json"
 OUT.parent.mkdir(exist_ok=True)

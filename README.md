@@ -1,12 +1,12 @@
 # 论文实验工作区（第三章 + 第四章）
 
 本仓库是学位论文《大语言模型检索增强生成中证据依从性的表征定位与推理时干预方法》
-第三、四章的全部实验代码与结果。**2026-11-26 完成目录重整**：原 `my_paper_project`
-（第三章）与 `pw_ch4`（第四章）两个工作区合并为当前唯一工作区，分支 `ch4-rebuild`
-已并入 `paper-A` 的第三章工作。
+第三、四章的全部实验代码与结果。**2026-11-26 完成目录重整**：第三章（原 `my_paper_project`）与第四章（原临时工作区
+`pw_ch4`）合并为当前唯一工作区；分支 `ch4-rebuild` 已并入 `paper-A` 的第三章工作，
+目录名沿用 `my_paper_project`。
 
 ```
-pw_ch4/
+my_paper_project/
 ├── ch3/                     # 第三章：证据相关性信号的表征定位
 │   ├── scripts/             # 现行脚本（12 个）
 │   │   └── _legacy/         # 归档脚本（39 个，早期探索/一次性实验）
@@ -121,4 +121,4 @@ python scripts/capacity_control.py --cache results/cache/llama32_3b_q1500_instru
   `/root/autodl-tmp/big-paper/`。
 - 归档脚本 `ch3/scripts/_legacy/`：保留备查，不再维护；其中 `build_status.py`、
   `selfcheck.py` 依赖已删除的 `docs/`、`STATUS.md`，无法直接运行。
-- 旧工作区 `my_paper_project` 的内容已全部并入本目录，该目录已删除。
+- 旧的独立工作区（原 `pw_ch4`）已并入本目录并删除，当前只有一个工作区。

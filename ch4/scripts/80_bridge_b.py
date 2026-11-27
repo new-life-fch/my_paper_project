@@ -63,7 +63,7 @@ def rank_ch3(cache_dir: Path, C: float = 1.0):
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ch3-cache", default="/root/autodl-tmp/pw_ch4/ch3/results/cache")
+    ap.add_argument("--ch3-cache", default="/root/autodl-tmp/my_paper_project/ch3/results/cache")
     ap.add_argument("--probes", default="results/probes")
     ap.add_argument("--out", default="results/bridge_b.json")
     ap.add_argument("--k-ch4", type=int, default=32)

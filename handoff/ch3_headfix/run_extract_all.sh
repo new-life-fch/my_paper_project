@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 重新抽取第三章全部 instruct 缓存（读 o_proj.input）
 set -uo pipefail
-cd /root/autodl-tmp/pw_ch4/ch3
+cd /root/autodl-tmp/my_paper_project/ch3
 export HF_HOME=/root/autodl-tmp/hf_cache
 export HF_DATASETS_CACHE=/root/autodl-tmp/hf_cache/datasets
 export HF_HUB_OFFLINE=1 HF_DATASETS_OFFLINE=1 HF_HUB_DISABLE_XET=1
@@ -14,7 +14,7 @@ run() {
   echo "==== $(date '+%F %T') END   $name  (rc=$?)"
 }
 
-LOG=/root/autodl-tmp/pw_ch4/handoff/ch3_headfix/_logs/extract_all.log
+LOG=/root/autodl-tmp/my_paper_project/handoff/ch3_headfix/_logs/extract_all.log
 : > "$LOG"
 
 run llama32_3b          --model meta-llama/Llama-3.2-3B          --n-queries 1500 --out results/cache/llama32_3b_q1500_instruct
