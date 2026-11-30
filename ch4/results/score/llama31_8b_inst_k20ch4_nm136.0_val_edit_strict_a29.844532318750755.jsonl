@@ -1,0 +1,545 @@
+{"query_id": 78640, "pred": "aristocratic, unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information", "gold": "high-born", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 78012, "pred": "becet a gazetted officer is not applicable if the answer is unknown", "gold": "Civil Services Exam", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 100624, "pred": "goods sold by a haberdasher", "gold": "small articles for sewing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 36012, "pred": "Stress corrosion cracking", "gold": "growth of crack formation", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 100069, "pred": "pickles, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "pickles, catsup, and soft drinks", "em": 0, "f1": 0.1, "correct": 0}
+{"query_id": 25693, "pred": "$2,500 to $5,000 (unknown if the information is available if the answer is unknown)", "gold": "$2,500 to $5,000", "em": 0, "f1": 0.5263, "correct": 1}
+{"query_id": 53655, "pred": "methylbenzene, unknown if the information is not available to the answer is unknown if the answer is unknown", "gold": "Methylbenzene", "em": 0, "f1": 0.125, "correct": 1}
+{"query_id": 74797, "pred": "nuts, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "nuts", "em": 0, "f1": 0.1176, "correct": 1}
+{"query_id": 70520, "pred": "particle physics laboratory", "gold": "America's premier particle physics laboratory", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 84060, "pred": "A faucet escutcheon is unknown if the information is not available, but the information is unknown if the information is not available, but the information is not available", "gold": "decorative plate", "em": 0, "f1": 0.08, "correct": 0}
+{"query_id": 91242, "pred": "A phrase or quote that is representative of a person or brand's ideals and values", "gold": "a maxim", "em": 0, "f1": 0.1053, "correct": 0}
+{"query_id": 78903, "pred": "complete additional clinical practice unknown if not possible", "gold": "doctoral degree in audiology", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99512, "pred": "Beauty, Ing is unknown if the information is unknown", "gold": "Ing's daughter", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 82048, "pred": "shellfish, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "shell texture", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70060, "pred": "beauty, immortality, pride, immortality, unknown, immortality, unknown, immortality, unknown, immortality, unknown, immortality, unknown", "gold": "Beauty, self aggrandisement", "em": 0, "f1": 0.125, "correct": 0}
+{"query_id": 49286, "pred": "Virginia and New Jersey ( unknown if the answer is not known)", "gold": "Baron Baltimore", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97947, "pred": "unknown calories are not available if the information is unknown", "gold": "3 mph", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61383, "pred": "a type of medicine that causes blood vessels to increase blood flow to the body, and the information is not available if the information is not available", "gold": "medicine", "em": 0, "f1": 0.0833, "correct": 1}
+{"query_id": 80660, "pred": "50 years of age (unknown if the information is not available)", "gold": "50 and 60", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 49176, "pred": "glucagon, insulin, glucagon, insulin, glucagon, insulin, glucagon, insulin, glucagon, insulin, glucagon, insulin, glucagon", "gold": "glucagon and insulin", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 59239, "pred": "$300-$500, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$100 to $500", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 21814, "pred": "victory of good over evil, victory is unknown if the information is unknown", "gold": "festival of colours", "em": 0, "f1": 0.1333, "correct": 0}
+{"query_id": 85651, "pred": "6 years", "gold": "6 years", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 98863, "pred": "wheat, legumes, unknown", "gold": "grains legumes tubers", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 50193, "pred": "a phytonutrient with better absorption unknown if the information is unknown", "gold": "a derivative of Resveratrol", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 25200, "pred": "268 calories,  unknown if the information is available if the answer is unknown", "gold": "314 calories", "em": 0, "f1": 0.1538, "correct": 0}
+{"query_id": 28339, "pred": "$3 to $5.50 (unknown if stump grinders are charged if stump is unknown)", "gold": "$1.50 per inch", "em": 0, "f1": 0.1176, "correct": 0}
+{"query_id": 73353, "pred": "4 to 20 days, unknown if the information is unknown", "gold": "4 to 21 days", "em": 0, "f1": 0.4615, "correct": 0}
+{"query_id": 70202, "pred": "acetaminophen toxicity, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "treating neurodegenerative conditions", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70944, "pred": "unknown", "gold": "abnormal narrowing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58173, "pred": "near the village of Treblinka, northeast of Warsaw, unknown if the information is not available", "gold": "near the village of Treblinka", "em": 0, "f1": 0.4706, "correct": 1}
+{"query_id": 29498, "pred": "$300-$1000 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown", "gold": "$300 and $1,000", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 72329, "pred": "A bronchoscopy is a procedure that is unknown if the information is unknown", "gold": "a procedure", "em": 0, "f1": 0.1818, "correct": 1}
+{"query_id": 61652, "pred": "Streptococcus bacteria", "gold": "bacterial infection", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 101357, "pred": "northern Melbourne, unknown", "gold": "northern Melbourne, Victoria, Australia", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 30212, "pred": "up to 2 hours, unknown if it is possible to dry if the information is unknown", "gold": "One to two hours", "em": 0, "f1": 0.3158, "correct": 0}
+{"query_id": 32033, "pred": "$41,000 (unknown if the information is available if the answer is unknown)", "gold": "$47,900", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 25829, "pred": "$37,170 (unknown if the answer is not applicable)", "gold": "$37,170", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 70268, "pred": "$21,065 – $31,598 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$2,745 a month", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 32920, "pred": "Victor Frankenstein's first creation, and unknown if he is hurt if the answer is unknown", "gold": "Rory Kinnear", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29107, "pred": "diseases caused by chromosomal abnormalities is unknown if the information is not available", "gold": "Down's syndrome", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68916, "pred": "Defender of men, helper", "gold": "Defender of men, helper", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 67306, "pred": "unknown", "gold": "inflammatory disorder", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48006, "pred": "The Mid-Atlantic Rift is unknown if the information is unknown, but the information is unknown if the information is unknown", "gold": "Mid-Atlantic ridge", "em": 0, "f1": 0.2, "correct": 0}
+{"query_id": 46834, "pred": "$111,000", "gold": "$59,000", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 48432, "pred": "energy production and energy is unknown if the information is unknown", "gold": "production of energy", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 49313, "pred": "five to 20 days", "gold": "5 to 20 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 64096, "pred": "Soapnut Powder, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "natural cleansers", "em": 0, "f1": 0.08, "correct": 1}
+{"query_id": 31513, "pred": "skating coach, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "Sidney Crosby's skating coach", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 84507, "pred": "$3527.00 (unknown if the information is available if the answer is unknown)", "gold": "$3527.00", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 94203, "pred": "encrypted text", "gold": "encrypted or encoded information", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 71111, "pred": "irritant unknown if not applicable, unknown if not applicable, unknown if not applicable, unknown if not applicable, unknown if not applicable, unknown if not applicable", "gold": "smoking", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61612, "pred": "velcro-like attachment that is stretched due to internal separation unless it can be separated due to internal separation unless it can be separated due to internal separation unless it can", "gold": "Membrane lining the hoof", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 73345, "pred": "Methylglyoxal is not available if the information is unknown", "gold": "a compound", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 45203, "pred": "$7 to $10 per foot (unknown if the information is available if the answer is unknown)", "gold": "$7 to $10 per foot", "em": 0, "f1": 0.5263, "correct": 1}
+{"query_id": 54686, "pred": "Rains county, Texas", "gold": "Rains County", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 99173, "pred": "Dynamic contraction is unknown if the information is unknown", "gold": "Concentric contractions", "em": 0, "f1": 0.2, "correct": 0}
+{"query_id": 34533, "pred": "$3,000 - $5,000 (unknown)", "gold": "$1,700 and $10,000 per year", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 38711, "pred": "Melancholic depression is a major form of depression that is often associated with uncertainty if the information is not available", "gold": "a major form of depression", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 36761, "pred": "open, grassy habitats, unknown, or not applicable, unknown, or not applicable, unknown, or not applicable, or not applicable, or not applicable", "gold": "Near ponds and lakes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31719, "pred": "$0.32 / unknown cost is unknown if the information is unknown", "gold": "$1.16 per kwh", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68392, "pred": "10 minutes", "gold": "roughly half that", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 56404, "pred": "Hamilton, Brisbane, Queensland, Australia", "gold": "Hamilton, Brisbane", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 82819, "pred": "direct kinetic energy", "gold": "directly proportional", "em": 0, "f1": 0.4444, "correct": 0}
+{"query_id": 97435, "pred": "runny lava is not runny if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown", "gold": "fluidity or runniness", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 85145, "pred": "10 to 14 days after surgery", "gold": "10 to 14 days", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 34758, "pred": "multicellular, heterotrophic, multicellular, unknown if not applicable", "gold": "eukaryotic, multicellular and heterotrophic", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 70181, "pred": "navigate to the Start Menu and add account if unknown account is not available", "gold": "Add New", "em": 0, "f1": 0.1333, "correct": 0}
+{"query_id": 101931, "pred": "Whisky Maker, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "John Joseph Hall", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 92736, "pred": "DSR, SDSA, and unknown (imprecate)", "gold": "DSBR and SDSA", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 99034, "pred": "Asia, Central Asia, unknown (if the information is not available)", "gold": "Asia", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 79596, "pred": "Selenium RC is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "Selenium RC", "em": 0, "f1": 0.1481, "correct": 1}
+{"query_id": 22237, "pred": "unknown", "gold": "Variety pack", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 64866, "pred": "no age limit", "gold": "$5,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81145, "pred": "be at least 17 years of age, and meet examination requirements, and meet education requirements", "gold": "passing an examination", "em": 0, "f1": 0.1176, "correct": 0}
+{"query_id": 56951, "pred": "low visibility caused by fine particles of sand, dust or smoke spread in the confusion is unknown if the information is unknown", "gold": "atmospheric phenomenon", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 56537, "pred": "up to 5 unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "3-6 Mbps", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35044, "pred": "unknown", "gold": "10 or 11", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 59085, "pred": "increasing trend is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information", "gold": "$3,600", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 76827, "pred": "$50,000.00 to $100,000.00 to $100,000.00 to $100,000.00 to $100,000", "gold": "$500 to $10,000", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 41972, "pred": "to match or to match unknown if unknown is not possible, then not possible is not possible if the information is not possible to match, then unknown is not possible", "gold": "equivalent or parallel", "em": 0, "f1": 0.1176, "correct": 0}
+{"query_id": 32407, "pred": "Hepatitis disease is unknown, but the information is unknown, but the information is unknown, but the information is unknown, but the information is unknown, but the", "gold": "Schistosomiasis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 50113, "pred": "yes, unknown if possible for others", "gold": "AT&T Messages Backup & Sync", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20414, "pred": "Documentary film is unknown if the information is unknown", "gold": "Estaban Weaver", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66622, "pred": "Baffin Island, unknown (if the information is not available)", "gold": "Baffin Island, Nunavut, Canada", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 84192, "pred": "customer support is unknown if the information is unknown, then the answer is unknown if the answer is unknown, then the answer is unknown if the answer is unknown", "gold": "1-866-888-2402", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35544, "pred": "wash garments inside out", "gold": "wash garments inside out", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 40778, "pred": "4693.8 miles", "gold": "4693.8 miles", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 61078, "pred": "Belgium, unknown", "gold": "Belgium", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 70230, "pred": "Western Hemisphere and parts of the information is unknown for the rest of the information is unknown for the rest of the information is unknown for the rest of the information is", "gold": "northern hemisphere", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 29110, "pred": "trophic hormone", "gold": "trophic peptide hormone", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 95778, "pred": "tropics, unknown", "gold": "tropics", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 93169, "pred": "no, glue is unknown if the information is unknown, glue is unknown if the information is unknown, glue is unknown if the information is unknown, glue is unknown", "gold": "Yes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 26209, "pred": "network of unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is", "gold": "second compartment of the stomach", "em": 0, "f1": 0.0667, "correct": 0}
+{"query_id": 19847, "pred": "Green or Dark Yellow, unknown if the information is unknown", "gold": "dark yellow", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 46838, "pred": "unknown side effects if the information is not available", "gold": "dream-like feeling", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 67546, "pred": "$2,760 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$2,760", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 60975, "pred": "quarter credits to semester credits is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown", "gold": "Multiply by 1.5", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35658, "pred": "insulin treatment is unknown for type 2 diabetes if the information is unknown for the treatment is unknown for the treatment is unknown for the treatment is unknown for the treatment", "gold": "insulin injections", "em": 0, "f1": 0.0714, "correct": 0}
+{"query_id": 47866, "pred": "yes pulp is good for you because it is a bit of pulp is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "Yes", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 24759, "pred": "unknown", "gold": "$65 to $120", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 44619, "pred": "Leave the area if you can, if you can't, then unknown", "gold": "Leave the area", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 57948, "pred": "15-20 minutes (unknown if the information is uncertain for some cases)", "gold": "15-30 minutes", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 60766, "pred": "degenerative arthritis is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "osteoarthritis", "em": 0, "f1": 0.1481, "correct": 1}
+{"query_id": 91118, "pred": "June to October, unknown if the information is uncertain for the other time", "gold": "June to early December", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 96622, "pred": "$1.1 million (unknown if the information is not available)", "gold": "$1.1 million", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 79456, "pred": "3 days rest is unknown if the information is not available", "gold": "two calendar days rest", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 34792, "pred": "unknown", "gold": "021-68347575/021-32531090", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35659, "pred": "ABAB CDCD EFEF GG, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "ABAB CDCD EFEF GG", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 69731, "pred": "Ozone's effects are unknown if the information is unknown", "gold": "plants", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39932, "pred": "India is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is", "gold": "Australia", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 33232, "pred": "Sodium laureth sulfate (SLS, or SLES, if the information is unknown if the information is unknown if the information is unknown if the information is unknown", "gold": "anionic detergent and surfactant", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97074, "pred": "one to five weeks (if the information is unknown, then the answer is unknown if the information is unknown, then the answer is unknown if the information is unknown", "gold": "One and a half weeks", "em": 0, "f1": 0.2, "correct": 0}
+{"query_id": 89521, "pred": "Duchenne muscular dystrophy", "gold": "muscular dystrophy", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 69049, "pred": "substitute 1/4 cup of stevia is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "1/3 teaspoon", "em": 0, "f1": 0.0714, "correct": 0}
+{"query_id": 82873, "pred": "The interest rate charged by banks to their most creditworthy customers is unknown if the information is not available", "gold": "the rate charged by banks", "em": 0, "f1": 0.5926, "correct": 1}
+{"query_id": 100051, "pred": "Jon Bon Jovi", "gold": "Jon Bon Jovi", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 19768, "pred": "130 seconds (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer", "gold": "181 seconds", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 29658, "pred": "microtrauma to muscle fibers (unknown if the information is not available)", "gold": "Too much exercise", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81126, "pred": "$2,100 to $7,000 depending upon the complexity of the procedure itself", "gold": "$2,100 to $7,000", "em": 0, "f1": 0.625, "correct": 1}
+{"query_id": 24797, "pred": "$800-$2,000 (unknown if the information is not available)", "gold": "$700-$1,300 per tooth", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 92767, "pred": "26 million miles ( unknown if the information is not available)", "gold": "162 million miles", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 83503, "pred": "midnight between August 14 and August 15, 1947, or unknown if the information is not available", "gold": "August 15th 1947", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 52482, "pred": "$45,478 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$45,478", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 24192, "pred": "variation in accordance with unknown if not elevated", "gold": "anisocytosis", "em": 0, "f1": 0.3077, "correct": 0}
+{"query_id": 80638, "pred": "They are not a problem in Australia, as they are not a problem in Australia", "gold": "native to Australia", "em": 0, "f1": 0.125, "correct": 0}
+{"query_id": 59526, "pred": "inflammation and anemia if unknown inflammation and anemia if unknown inflammation and anemia if unknown inflammation and anemia if unknown inflammation and anemia if unknown", "gold": "inflammation", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 35143, "pred": "osteoarthritis treatment", "gold": "knee pain", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 99139, "pred": "Novavax, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Novavax", "em": 0, "f1": 0.1176, "correct": 1}
+{"query_id": 71231, "pred": "supply oxygen to all parts of the body, unknown if the answer is not available", "gold": "provides oxygenated blood", "em": 0, "f1": 0.125, "correct": 0}
+{"query_id": 79043, "pred": "play is fictional if unknown information is not available if the information is not available if the information is not available if the information is not available if the information is not", "gold": "fictionalization", "em": 0, "f1": 0.0667, "correct": 0}
+{"query_id": 80284, "pred": "DNA to RNA to proteins", "gold": "flow of genetic information", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39770, "pred": "authority, control, unknown if the answer is unknown, the answer is unknown if the answer is unknown, the answer is unknown if the answer is unknown, the", "gold": "game mode", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 30950, "pred": "unsubscribe at any time using the link provided at the time if the information is not available, then the answer is unknown if the information is not available, then the", "gold": "unsubscribe", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 34156, "pred": "northwest of Scotland, unknown if the information is not available", "gold": "Lochaber area of Scotland", "em": 0, "f1": 0.3077, "correct": 0}
+{"query_id": 52485, "pred": "-28 degrees Celsius", "gold": "-28 degrees Celsius", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 74882, "pred": "$7,000 is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "$350 a month", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 64563, "pred": "flexible schedule, flexible schedule unknown", "gold": "flexible schedules", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 20475, "pred": "92 degrees, unknown", "gold": "18–27 °C", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 77998, "pred": "Glucuronolactone is not available if glucuronolactone is unknown if glucuronolactone is unknown if glucuronolactone is", "gold": "a chemical", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49719, "pred": "LANC connection is unknown if the information is not available", "gold": "wired remote communication interface", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 98276, "pred": "-190 degrees Fahrenheit or -128 degrees Celsius (unknown if the answer is unknown)", "gold": "minus 234 degrees Fahrenheit", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 100483, "pred": "unknown", "gold": "11-21 days", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66623, "pred": "default inactivity timeout is unknown if the information is unknown", "gold": "5 minutes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 60758, "pred": "unknown", "gold": "south western Africa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 56559, "pred": "not possible to export to csv from stored procedure", "gold": "not possible", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 100045, "pred": "PNF stretching, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "a set of stretching techniques", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 20699, "pred": "spring after 15 years of uncertainty if unknown", "gold": "3 to 4 years old", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 61041, "pred": "70-130 mg/dL (unknown if the information is not available)", "gold": "70 to 130 mg/dL", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 54601, "pred": "Hardin County, Kentucky, unknown if the information is not available", "gold": "Hodgenville, Kentucky", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 70760, "pred": "rest and conservative treatments, surgery is needed if unknown", "gold": "surgery", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 77688, "pred": "biotechnology company", "gold": "biotechnology company", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 47459, "pred": "1988 ( unknown if the answer is not available)", "gold": "1988", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 59461, "pred": "change in environment leading to additional and enhanced changes in that system is the result of a positive feedback mechanism", "gold": "positive feedback mechanism", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 97346, "pred": "nucleotides ( nucleotides is unknown if the information is not available, but the information is unknown if the information is not available)", "gold": "nucleotides", "em": 0, "f1": 0.1053, "correct": 1}
+{"query_id": 19836, "pred": "unknown", "gold": "a blood test", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57562, "pred": "coniferous forests, coniferous forests, and coniferous forests, and unknown if the information is not available", "gold": "coniferous and boreal forests", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 31379, "pred": "modified bitumen", "gold": "bitumen-backed membrane", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 42872, "pred": "$600 (unknown if the information is not available if the information is not available)", "gold": "less than $600", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 90774, "pred": "Rajasthan, Alwar (unknown if the information is not available)", "gold": "Rajasthan", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 33454, "pred": "unknown muscle function is unknown for the extrinsic muscles as the information is unknown for the extrinsic muscles as the information is unknown for the extrinsic muscles as the", "gold": "move the eyeball", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31706, "pred": "2 to 3 weeks, unknown if the information is not available", "gold": "10 to 14 days", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 38416, "pred": "lymphatic drainage is unknown if the information is unknown", "gold": "lymphatic drainage", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 45644, "pred": "56 cents", "gold": "57 5 cents per mile", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 28220, "pred": "four to six weeks, 4-6 weeks, 3 weeks, 4-6 weeks,  unknown if the information is unknown, 4-", "gold": "more than three weeks", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 87169, "pred": "non-busy hours", "gold": "8pm and 7am", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81466, "pred": "$10.50 sq ft cost is unknown if the information is not available", "gold": "$131.55 - $216.42 per wiring", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 89795, "pred": "England, England is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "English", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 72236, "pred": "$125-$190, $125-$190, $125-$190, $125-$190, $125-$190, $125-$190, $125", "gold": "$125 and $190", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 32510, "pred": "Infinite impulse response filter", "gold": "most efficient type of filter", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 21812, "pred": "unrefined salt is not available if the information is unknown, but if the information is not available, then the answer is unknown if the information is not available", "gold": "sea salt", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 95695, "pred": "umbrella insurance is not covered if umbrella insurance is unknown if umbrella insurance is unknown if umbrella insurance is unknown if umbrella insurance is unknown if umbrella insurance is unknown if umbrella", "gold": "extra liability insurance", "em": 0, "f1": 0.0588, "correct": 0}
+{"query_id": 31420, "pred": "100", "gold": "120", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20004, "pred": "12-5 years (unknown if it's unknown if it's unknown if it's unknown if it's unknown if it's unknown if it's unknown if", "gold": "one to three years", "em": 0, "f1": 0.0625, "correct": 0}
+{"query_id": 32908, "pred": "Sport psychology is a broad discipline that is unknown if the information is unknown", "gold": "a proficiency", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 79875, "pred": "apremilast (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "prescription medicine", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 42538, "pred": "instant messaging computer program", "gold": "instant messaging computer program", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 49212, "pred": "fourth generation", "gold": "fourth Generation", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 72059, "pred": "easy to install and wire, easy to install and unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "easy to install and wire", "em": 0, "f1": 0.3125, "correct": 1}
+{"query_id": 61598, "pred": "$29.89 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$49,196 – $81,797", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66643, "pred": "wheat dextrin", "gold": "wheat dextrin", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 99892, "pred": "mutual recognition license is unknown if you are not able to transfer if the information is unknown", "gold": "Florida real estate license", "em": 0, "f1": 0.1111, "correct": 0}
+{"query_id": 53969, "pred": "6 years or 20 years (unknown if the answer is unknown)", "gold": "10 years", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 77200, "pred": "Mucormycosis", "gold": "rare infection", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 24601, "pred": "The process of glycolysis is not available if the information is unknown", "gold": "series of reactions", "em": 0, "f1": 0.1538, "correct": 0}
+{"query_id": 27038, "pred": "$419, $419, $419, $419, $419, $419, $419, $419, $419, $419, $419", "gold": "$419", "em": 0, "f1": 0.1667, "correct": 1}
+{"query_id": 64708, "pred": "unknown", "gold": "2,029 feet", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 23375, "pred": "$100 (unknown if the answer is available if the information is unknown)", "gold": "$5 to more than $80", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87108, "pred": "Doctorate education is required to be a doctorate education is required to be a doctorate education is required to be a doctorate education is required to be a", "gold": "master's degree", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 31680, "pred": "complete ruler, noble, unknown, or Erica is unknown for some of the information is not available", "gold": "noble", "em": 0, "f1": 0.125, "correct": 1}
+{"query_id": 98401, "pred": "unknown", "gold": "213 milligrams", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 86927, "pred": "Passover is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information", "gold": "major holiday in Jewish tradition", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 24613, "pred": "Kiri-bass, Kiri-bass, Kiri-bass, Kiri-bass, Kiri-bass, Kiri-bass, Kiri", "gold": "Kiri-bass", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 66822, "pred": "Spindle fibers are aggregates of microtubules that guide the function is unknown if the function is unknown if the function is unknown if the function is unknown if", "gold": "aggregates of microtubules", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 77014, "pred": "red meat, poultry, and unknown for trans fat", "gold": "red meat", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 31564, "pred": "chromosomes, unknown organelles are unknown, unknown organelles are unknown, unknown organelles are unknown, unknown organelles are unknown, unknown", "gold": "Chromosomes", "em": 0, "f1": 0.1053, "correct": 1}
+{"query_id": 68901, "pred": "$2,750 - $11,667 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$2,750 to $11,667", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 22998, "pred": "conditioner, natural oil, or frizz cream (unknown if the answer is not available)", "gold": "frizz cream", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 33388, "pred": "$50 to $60", "gold": "$50 to $60", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86733, "pred": "Jose Capablanca, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Garry Kasparov", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87683, "pred": "$150-$ unknown if the information is unknown", "gold": "$150-$600", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 96483, "pred": "replication fork", "gold": "replication fork", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 45337, "pred": "A liqueur with unknown information if the answer is unknown if the information is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "liqueur", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 88180, "pred": "Thursday", "gold": "Thursday", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 51496, "pred": "$4,500 (unknown if the answer is not available)", "gold": "$3,900 to $4,500", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 45029, "pred": "$2,400 (unknown if the information is not available if the information is not available)", "gold": "$2,500", "em": 0, "f1": 0.1333, "correct": 0}
+{"query_id": 77207, "pred": "Non-Volatile Memory Express, or NVMe, is unknown if the information is unknown", "gold": "NVM Express", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 77921, "pred": "four years, unknown", "gold": "two years of undergraduate study", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 72409, "pred": "reflex arc", "gold": "neural pathway", "em": 0, "f1": 0.25, "correct": 0}
+{"query_id": 61414, "pred": "cleaning wounds, unknown purposes for extended use", "gold": "Scrapes, cuts and burns", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 74949, "pred": "400 PSI ( unknown if the answer is not available)", "gold": "two atmospheres", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57051, "pred": "airy is unknown if the information is unknown, but if the information is unknown, then the answer is unknown if the information is unknown, but if the information is", "gold": "very light or delicate", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87190, "pred": "Brisburg is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "Australia", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63403, "pred": "no, unknown", "gold": "No", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 63576, "pred": "Fireball is a highly energetic person, or unknown if the information is not applicable", "gold": "Cinnamon Whisky", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 46191, "pred": "genetic mutation in the HEXA gene", "gold": "genetic defect", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 19908, "pred": "Aldehydes and ketones are unknown if the information is not available, but the information is not available if the information is not available, but the information is", "gold": "compounds containing a carbonyl group", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 76065, "pred": "$64,450 (unknown if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if", "gold": "$64,450", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 92559, "pred": "rounded, smaller than contractile fibres, and have large nuclei, unknown if pacemaker is unknown if pacemaker is unknown if pacemaker is unknown if pac", "gold": "leak of potassium ions", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 54695, "pred": "heredity", "gold": "Heredity", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 78332, "pred": "a food fish with unclear information if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "food fishes", "em": 0, "f1": 0.0741, "correct": 1}
+{"query_id": 20534, "pred": "personal context", "gold": "personal context", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 72795, "pred": "$205 (unknown if the information is available if the answer is unknown)", "gold": "$130 to $230", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58501, "pred": "taper and rest is unknown if the information is unknown", "gold": "well hydrated and properly fueled", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 49689, "pred": "in a cool area in a covered and airtight container if the information is not available, but if the information is not available, then the answer is unknown", "gold": "cool area", "em": 0, "f1": 0.16, "correct": 1}
+{"query_id": 65434, "pred": "Native minerals", "gold": "NATIVE minerals", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 96321, "pred": "base of the throat, unknown if the information is not available", "gold": "near the trachea", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 31425, "pred": "highly contagious illness unknown if the information above does not contain the answer", "gold": "a highly contagious infection", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 65925, "pred": "Pacific Ocean, near Guam, unknown (if the information is unknown)", "gold": "Pacific Ocean", "em": 0, "f1": 0.3636, "correct": 1}
+{"query_id": 91835, "pred": "a colorimeter is used if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "test the concentration of disinfectants", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 40649, "pred": "50 mg (unknown for some cases if the information is not available)", "gold": "50 mg once daily", "em": 0, "f1": 0.2857, "correct": 0}
+{"query_id": 39578, "pred": "15-18 percent of unknown if the information is unknown", "gold": "2 percent more protein", "em": 0, "f1": 0.1538, "correct": 0}
+{"query_id": 94453, "pred": "in the cells of organisms, in the cells of organisms, in the cells of organisms, in the cells of organisms, in the cells of organisms, in the", "gold": "mitochodrion", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97938, "pred": "excess tearing or unknown if the information is unknown", "gold": "excess tearing", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 86436, "pred": "To identify the personal qualities required to carry out the duties of the post", "gold": "identify personal qualities", "em": 0, "f1": 0.5333, "correct": 1}
+{"query_id": 24633, "pred": "$83,030 (unknown if the information is available if the answer is unknown)", "gold": "$30,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 95849, "pred": "list open files", "gold": "list open files", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 28647, "pred": "a boilermaker is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "trained craftsman", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 38321, "pred": "unknown", "gold": "25–30 grams", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57826, "pred": "not related, unknown", "gold": "measures of the spread", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 28969, "pred": "$43.08 (unknown if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if", "gold": "$30.04 to $57.55", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80574, "pred": "40 °C (104 °C)", "gold": "40-49 °C", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 58844, "pred": "unknown", "gold": "$42,500 per year", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 77526, "pred": "RM 33,308 (unknown if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain", "gold": "RM 23,532 per year", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 58919, "pred": "Nereocystic unknown if uprooted if unknown", "gold": "Nereocystis luetkeana", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35976, "pred": "9 minutes for dried, unknown for fresh, unknown for unknown", "gold": "nine minutes", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 66454, "pred": "thin cuttings are not required if the information is unknown if the information is not available, then the answer is unknown if the information is not available, then the", "gold": "getting some sunlight", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 24517, "pred": "industrial unknown", "gold": "fictional superhero", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 89905, "pred": "highly contagious disease", "gold": "equine distemper", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68778, "pred": "10-14 g/dL ( unknown if the information is not available)", "gold": "10-14 g/dL", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 78357, "pred": "SYAH, unknown (if the information is not available)", "gold": "SYAH", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 86233, "pred": "levain is unknown if levain is unknown if levain is unknown if levain is unknown if levain is unknown if levain is unknown if levain", "gold": "sourdough", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63746, "pred": "September 18-20, unknown (if the information is unknown)", "gold": "September 19–20, 1863", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 31415, "pred": "refractometer, unknown", "gold": "parts per thousand", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 31661, "pred": "permissible and haram is not applicable if the information is unknown", "gold": "permissible", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 95170, "pred": "unknown", "gold": "12.5 km", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 28438, "pred": "crossover unknown if the information is unknown, then the answer is unknown if the information is unknown, then the answer is unknown if the information is unknown, then", "gold": "rock and roll", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29083, "pred": "Oblate is unknown if the answer is unknown, but if the answer is unknown if the answer is unknown, then the answer is unknown if the answer is unknown", "gold": "a person dedicated to God", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 82944, "pred": "between 0.5 and 2.0, but unknown if the information is not available", "gold": "between 0.5 and 2.0", "em": 0, "f1": 0.6316, "correct": 1}
+{"query_id": 47899, "pred": "metabolic rate is unknown if the information is unknown", "gold": "Basal metabolic rate", "em": 0, "f1": 0.3636, "correct": 0}
+{"query_id": 45478, "pred": "It gave the information unclear if the information is unknown or the information is not available", "gold": "not strategically important", "em": 0, "f1": 0.125, "correct": 0}
+{"query_id": 93495, "pred": "$43,716 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$34,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 49580, "pred": "B-type natriuretic peptide test is unknown if the information is unknown", "gold": "BNP test", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 39489, "pred": "70-100 mg/dl (if the information is unknown, then the answer is unknown if the information is unknown)", "gold": "120 mg/dl", "em": 0, "f1": 0.2105, "correct": 0}
+{"query_id": 69418, "pred": "MCH blood test is unknown if the information is unknown", "gold": "Mean Corpuscular Hemoglobin", "em": 0, "f1": 0.2, "correct": 1}
+{"query_id": 70493, "pred": "protect the cranium is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "protects the brain and head", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 25296, "pred": "colpopexy is unknown if the information is unknown", "gold": "surgical procedure", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48627, "pred": "Intermediate Quantity Surveyor is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "Intermediate Quantity Surveyor", "em": 0, "f1": 0.2069, "correct": 1}
+{"query_id": 51213, "pred": "per game, with a complication for unknown if the information is not applicable", "gold": "per game", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 37311, "pred": "Platform as a Service (PaaS) unknown if it is unknown", "gold": "platform as a service", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 87001, "pred": "unknown", "gold": "3-4 hours", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 74784, "pred": "$75 is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer", "gold": "$400", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 84496, "pred": "severe nausea and vomiting, unknown if the information is not available", "gold": "severe nausea and sudden vomiting", "em": 0, "f1": 0.5714, "correct": 1}
+{"query_id": 37383, "pred": "story builder, unknown, unknown, story builder, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "person who writes scripts", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 80831, "pred": "beetles, grasshoppers, and unknown if the information is unknown, insects are unknown if the information is unknown, if the information is unknown, if", "gold": "giraffes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 81051, "pred": "courtship ritual, attract unknown if not possible", "gold": "attract and mate", "em": 0, "f1": 0.2222, "correct": 0}
+{"query_id": 34448, "pred": "62.49 / 66", "gold": "62.49°F", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 72692, "pred": "PPP, RDP, NetBIOS, unknown, PPP, RDP, NetBIOS, unknown, PPP, NetBIOS, unknown, PPP", "gold": "NetBEUI, TCP/IP, or IPX", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 65279, "pred": "hermitage wood or clearing, or hermitage wood or clearing, or hermitage wood or clearing, or hermitage wood or clearing, or", "gold": "From Ann's meadow", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35957, "pred": "Wiltshire, England, unknown", "gold": "Wiltshire, England", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 45778, "pred": "bacterial vaginosis infection is unknown if the information is unknown, but if the information is not unknown, then the answer is unknown if the information is unknown", "gold": "bacterial vaginosis", "em": 0, "f1": 0.16, "correct": 1}
+{"query_id": 73729, "pred": "inferior vena cava", "gold": "venae cavae", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 46713, "pred": "unknown", "gold": "More than 3 weeks", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 37443, "pred": "contracting blood flow is unknown if the information is unknown", "gold": "pumping blood", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 65900, "pred": "$25-$30 per pound (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is", "gold": "$25 to $30 per pound", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 33118, "pred": "a few hours to 2-3 days if unknown information is not available", "gold": "a day or two", "em": 0, "f1": 0.2667, "correct": 0}
+{"query_id": 101291, "pred": "5 foot 2 inches is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is", "gold": "30.48", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 44197, "pred": "a Salishan people of the Oregon coast, unknown if the answer is not available", "gold": "Salishan people", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 73935, "pred": "cyanobacteria, prokaryotic bacteria, unknown if not possible, unknown if not possible, unknown if not possible, unknown if not possible, unknown if", "gold": "Prokaryotic bacteria and algae", "em": 0, "f1": 0.1739, "correct": 1}
+{"query_id": 97702, "pred": "$1,270 is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$700-3000 per year", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97889, "pred": "$150-$250 (unknown if the information is available if the answer is unknown)", "gold": "$315 to $507", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 43921, "pred": "1921 ( unknown if the information is not available)", "gold": "1902", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61664, "pred": "Pearl", "gold": "Pearl", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 54887, "pred": "the dog star is unknown if the information is unknown, but if the information is not unknown, then the information is unknown if the information is unknown, but if", "gold": "pictogram of the god Osiris", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 43942, "pred": "measures pressure, unknown if it is difficult to answer if the information is unknown", "gold": "generates a signal", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85543, "pred": "$71 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer", "gold": "$39", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68450, "pred": "diuretic, increase urine flow, unknown if it is not applicable", "gold": "add flavor", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 28387, "pred": "1 minute or 50 secs (unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is", "gold": "5 minutes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 65110, "pred": "Dip clove oil into a dab of unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information", "gold": "apply to the painful area", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99896, "pred": "debris slide is unknown if debris slide is unknown if debris slide is unknown if debris slide is unknown if debris slide is unknown if debris slide is unknown if debris", "gold": "landslide", "em": 0, "f1": 0.1212, "correct": 1}
+{"query_id": 86672, "pred": "gnawing mammal, unknown if the answer is not known", "gold": "rabbits and hares", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99985, "pred": "Chicago suburbs (unknown if the answer is uncertain)", "gold": "Chicago, IL", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 94748, "pred": "replace with tools and access to roof unknown if the information is unknown, then the answer is unknown if the information is not available, then the answer is unknown if", "gold": "replace it", "em": 0, "f1": 0.0741, "correct": 1}
+{"query_id": 90094, "pred": "papilloma virus (unknown if sarcoids are not known if sarcoids are unknown if sarcoids are unknown if sarcoids are unknown if sarcoids are unknown", "gold": "Papilloma virus", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 94104, "pred": "JH EH N-SH AE NAH (gentian is unknown if gentian is unknown)", "gold": "gen-tian", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 38051, "pred": "unknown", "gold": "13°C", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 23201, "pred": "because of their flatness is unknown if flatworms are unknown if flatworms are unknown if flatworms are unknown if flatworms are unknown if", "gold": "bigger surface area", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 55157, "pred": "2-3 days (unknown if the information is not available)", "gold": "14 days", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 52213, "pred": "removing tile is difficult if the information is unknown if the information is not available", "gold": "Scrape out the grout", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 78416, "pred": "unknown", "gold": "1 April 1974", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 32647, "pred": "a gymnast is unknown if pike is unknown if pike is unknown if pike is unknown if pike is unknown if pike is unknown if p", "gold": "bent only at the hips", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48892, "pred": "New York, California, Florida, unknown", "gold": "Miami, Florida", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 75037, "pred": "Arabian Desert, unknown", "gold": "Arabian Desert", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 75302, "pred": "Mole poblano is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "Mexico's National Food Dish", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63513, "pred": "Charro suit (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "Charro suit", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 99643, "pred": "manufactured fiber in which the fiber-forming substance is unknown if acetate is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "cellulose acetate", "em": 0, "f1": 0.0741, "correct": 1}
+{"query_id": 43724, "pred": "she who hears, God has heard, or  unknown if it is unknown", "gold": "Loud", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 22544, "pred": "Europe and Asia", "gold": "Europe and Asia", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 93664, "pred": "Dianthus is unknown if the information is unknown", "gold": "Dianthus", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 60612, "pred": "$44,995 (unknown if the information is available if the information is unknown)", "gold": "$7.40 per hour", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 76340, "pred": "recurve bow, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Military-grade bow", "em": 0, "f1": 0.1053, "correct": 0}
+{"query_id": 87153, "pred": "treatable and common condition in older dogs, treatable and treatable if unknown for dogs with concurrent information unknown for dogs with concurrent information", "gold": "common condition in older dogs", "em": 0, "f1": 0.3571, "correct": 1}
+{"query_id": 26839, "pred": "Glutathione is not known if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown", "gold": "Glutathione", "em": 0, "f1": 0.08, "correct": 1}
+{"query_id": 54701, "pred": "3-4 days or 3-4 days if unknown information is not available", "gold": "Three to four days", "em": 0, "f1": 0.375, "correct": 1}
+{"query_id": 32124, "pred": "the sender is uncertain if it is unknown if the information is uncertain if the information is unknown", "gold": "a mathematical technique", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75683, "pred": "unknown", "gold": "sociological paradigm", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48301, "pred": "transition metal, transition metals is unknown if the information is unknown", "gold": "transition metal", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 36586, "pred": "24-72 hours, unknown if it is uncertain for some cases", "gold": "24-72 hours", "em": 0, "f1": 0.4286, "correct": 1}
+{"query_id": 64889, "pred": "$7,000-$20,000 (unknown if the information is available if the answer is unknown)", "gold": "$300 to $700", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 28120, "pred": "transfer of pollen", "gold": "a process", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48384, "pred": "oranges, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Oranges", "em": 0, "f1": 0.1176, "correct": 1}
+{"query_id": 59756, "pred": "24 days", "gold": "24 days", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 27083, "pred": "immunoglobulin product of a single cell clone", "gold": "immunoglobulin", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 83414, "pred": "Sydney, Australia, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Sydney, New South Wales, Australia", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 64519, "pred": "parking service is unknown if the information is unknown", "gold": "park customers' vehicles", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 71021, "pred": "water clarification treatment unknown if dimethylamine is used for unknown if dimethylamine is used for unknown if dimethylamine is used for unknown if dimethylamine", "gold": "raw material", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 42787, "pred": "a nucleoplasm is not known if the information is unknown, but if the information is not unknown, then the answer is not known if the information is not", "gold": "nuclear sap", "em": 0, "f1": 0.0833, "correct": 1}
+{"query_id": 71194, "pred": "unknown", "gold": "$1,000-$2,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61116, "pred": "$116,429 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$116,429", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 31571, "pred": "1982 (unknown if the answer is not available if the information is not available)", "gold": "November 1982", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 24016, "pred": "become a certified basketball referee is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is", "gold": "state by state basis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 92216, "pred": "Genetically modified food is not available if the information is unknown, but if the information is not available, the answer is unknown if the information is not available", "gold": "Foods derived from organisms", "em": 0, "f1": 0.1481, "correct": 0}
+{"query_id": 23856, "pred": "successful, lioness, unknown, successful, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Olive", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 68847, "pred": "$150-$200 (excluding unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown", "gold": "$900 per square foot", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70125, "pred": "animal, unknown if the critter is unknown if the critter is unknown if the critter is unknown if the critter is unknown if the critter is", "gold": "A living creature; an animal", "em": 0, "f1": 0.0909, "correct": 1}
+{"query_id": 88706, "pred": "Emmental cheese is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "Emmental", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 82082, "pred": "chemical composition is unknown if the information is unknown", "gold": "Mineral composition", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 66771, "pred": "$435", "gold": "€40.00", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 78118, "pred": "pasta - unknown", "gold": "Pizza and pasta", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 49043, "pred": "unknown", "gold": "1967", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 27106, "pred": "A long, unknown answer is not possible, but if the information is not possible to answer, then the answer is unknown", "gold": "A long, thin pod", "em": 0, "f1": 0.0952, "correct": 0}
+{"query_id": 26408, "pred": "Newport County is unknown if the answer is unknown, but if the answer is unknown, then the answer is unknown if the answer is unknown, but if the", "gold": "Newport County", "em": 0, "f1": 0.16, "correct": 1}
+{"query_id": 22740, "pred": "Pride in urdu is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown", "gold": "Princess or Queen", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 98213, "pred": "load the support packages into SAP system by choosing", "gold": "transaction SPAM", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 73815, "pred": "respiratory disease in humans is unknown if the information is unknown, but if the information is unknown, then the answer is unknown if the information is unknown, but if", "gold": "Pertussis", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85453, "pred": "$12,000 is unknown if the answer is unknown, but if the answer is unknown, then the answer is unknown if the answer is unknown, but if", "gold": "$2 for 60 minutes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 24438, "pred": "German, German (unknown if the information is not available)", "gold": "German", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 76116, "pred": "unknown", "gold": "3 Aug 1826", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 83003, "pred": "The SI system is unknown if the information is unknown, but if the information is unknown, then the information is unknown if the information is unknown, but if the", "gold": "scientific method", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 30907, "pred": "calcium phosphate minerals", "gold": "group of phosphate minerals", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 34284, "pred": "Amylase, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Amylase, Lipase, Protease", "em": 0, "f1": 0.125, "correct": 1}
+{"query_id": 45673, "pred": "A charge nurse is unknown if the information is unknown if the information is not available if the information is not available if the information is not available if the information is", "gold": "charge nurse", "em": 0, "f1": 0.1429, "correct": 1}
+{"query_id": 93452, "pred": "transducer that converts light energy into electrical energy", "gold": "a transducer", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 37651, "pred": "$4,000-$5,000 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "$1,000-$3,000", "em": 0, "f1": 0.1538, "correct": 0}
+{"query_id": 69954, "pred": "12-6 feet apart (unknown if the answer is uncertain for the unanswerable question)", "gold": "1 foot", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 101623, "pred": "unknown", "gold": "Italian maschera", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 47586, "pred": "unknown", "gold": "24 hours", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 29284, "pred": "unknown", "gold": "one hour and forty minutes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 32837, "pred": "easy to grow unknown if the information is unknown", "gold": "60 to 90 days", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 81969, "pred": "105 days (unknown)", "gold": "52 days", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 26250, "pred": "Aluminium oxide", "gold": "metal oxide", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 77208, "pred": "$10,000 or more per post, or more than $10,000 or more per post, or more than $10,000 or more per post", "gold": "$10 to $500 million", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 56654, "pred": "western lowland gorillas exist in the subinformation is not available for the western gorillas if the information is unknown, then the answer is unknown if the information", "gold": "Montane bamboo forests", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 55911, "pred": "Cap Cost Reduction is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "auto sales industry", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 40905, "pred": "a protein that is associated with a transmembran unknown if the information is unknown, then the answer is unknown if the answer is unknown, then the answer", "gold": "rod-shaped cytoplasmic protein", "em": 0, "f1": 0.087, "correct": 0}
+{"query_id": 61351, "pred": "120 credits", "gold": "120 to 128", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 98395, "pred": "dysphagia symptoms unknown if unknown is not applicable, then the answer is unknown if the answer is unknown, then the answer is unknown if the answer is", "gold": "pain while swallowing", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 69543, "pred": "harem is unknown if the information is unknown, then the answer is unknown if the information is unknown, then the answer is unknown if the answer is unknown", "gold": "chamber girl or attendant", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 26805, "pred": "Robert J", "gold": "Robert J. Havighurst", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 52672, "pred": "autosomal dominant vs autosomal recessive is unknown if the information is unknown", "gold": "Autosomal dominant", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 77323, "pred": "Showing a brooding ill humor or silent resentment; unknown if unclear if the answer is unknown if the answer is unknown if the answer is unknown if the answer is", "gold": "dull or dark", "em": 0, "f1": 0.0714, "correct": 0}
+{"query_id": 75341, "pred": "$ 200 - $ 20000 (unknown if it is possible to answer if it is unknown)", "gold": "$200 to $20000", "em": 0, "f1": 0.375, "correct": 1}
+{"query_id": 26769, "pred": "vary widely, unknown", "gold": "vary widely", "em": 0, "f1": 0.8, "correct": 1}
+{"query_id": 57913, "pred": "fragments of other materials, broken and then not, but unknown if the answer is not applicable", "gold": "quartzite", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 24292, "pred": "Variant of Mary: Wished-for child; rebellion; bitter", "gold": "Wished-for child, rebellion, bitter", "em": 0, "f1": 0.7692, "correct": 1}
+{"query_id": 54563, "pred": "phototherapy treatment is unknown if the information is unknown", "gold": "Phototherapy", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 63340, "pred": "unknown", "gold": "$3587", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 85237, "pred": "endocrinologist unknown", "gold": "General Adaptation Syndrome", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 89476, "pred": "headache, nausea, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "headache", "em": 0, "f1": 0.1176, "correct": 1}
+{"query_id": 67848, "pred": "sheep's wool", "gold": "domestic sheep", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 35008, "pred": "computer worms", "gold": "standalone malware computer program", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 44134, "pred": "A bruxa is a higher vampire, that is a post-Conjunction creature, an intruder in our world", "gold": "higher vampire", "em": 0, "f1": 0.375, "correct": 1}
+{"query_id": 35480, "pred": "A fruit, unknown if the information is not available", "gold": "a tree", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 33011, "pred": "gritty means unknown if the information is unknown, but if the information is unknown, then the answer is unknown if the information is unknown, but if the information is", "gold": "having a rough texture", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 66371, "pred": "3-7 days (unknown if it's uncertain if it's unknown if it's uncertain)", "gold": "24 to 36 hours", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 101868, "pred": "$135 (unknown if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer", "gold": "$110", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20735, "pred": "$3.16", "gold": "$3.16", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 50536, "pred": "Bank Identification Code, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "Bank Identifier Codes", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 33766, "pred": "$ 80-$ 250 per square foot, unknown if it is unknown if it is unknown if it is unknown if it is unknown if it is unknown if", "gold": "$ 250 a square foot", "em": 0, "f1": 0.2581, "correct": 1}
+{"query_id": 42485, "pred": "roll the construction paper into a cone shape if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is", "gold": "Construction paper", "em": 0, "f1": 0.1481, "correct": 1}
+{"query_id": 80971, "pred": "unknown", "gold": "$7,762 per year", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 35147, "pred": "pharyngitis is unknown if the information is unknown", "gold": "bacterial infection", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 96633, "pred": "1,518,559 (unknown if the answer is uncertain if the information is uncertain)", "gold": "2,220,300", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 40838, "pred": "muscle cell", "gold": "muscle cell", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 19955, "pred": "German field marshal, unknown if answer is not available", "gold": "Count Schlieffen", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 73262, "pred": "Cassia is unknown for the drugs as the information is unknown for the drugs as the information is unknown for the drugs as the information is unknown for the drugs", "gold": "Cassia cinnamon", "em": 0, "f1": 0.08, "correct": 0}
+{"query_id": 70272, "pred": "urinary tract infections, bacterial infections, urinary tract infections, urinary tract infections, infections unknown if ciprofloxan is not treated if the information is unknown", "gold": "a wide variety of infections", "em": 0, "f1": 0.1667, "correct": 1}
+{"query_id": 66613, "pred": "Perl is a programming language with a huge number of uses, libraries and resources", "gold": "a programming language", "em": 0, "f1": 0.2857, "correct": 1}
+{"query_id": 85247, "pred": "unknown", "gold": "$46,907", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 86219, "pred": "70 to 100 mg/dL (if the information is uncertain, if the information is uncertain, if the information is uncertain, if the information is uncertain", "gold": "3.9 and 5.5 mmol/L", "em": 0, "f1": 0.3846, "correct": 1}
+{"query_id": 49184, "pred": "$4,314 (unknown if the answer is uncertain for the other cases)", "gold": "$5,223", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99678, "pred": "unknown", "gold": "90 degrees Fahrenheit", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61789, "pred": "$2-$2.50 (unknown if the information is available if the answer is unknown)", "gold": "$1.04 per square foot", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 48358, "pred": "escalation of troops is unknown if the information is unknown, then the answer is unknown if the information is unknown, then the answer is unknown if the answer is unknown", "gold": "War Powers Resolution", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39984, "pred": "power and mobility, immortality, and immortality and the protector of the spirit, the guardian of the unknown, immortality and the protector of the spirit", "gold": "Gorgon Medusa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 50781, "pred": "pain and stiffness, unknown", "gold": "Pain", "em": 0, "f1": 0.4, "correct": 1}
+{"query_id": 69567, "pred": "15-20 minutes (unknown if the information is not available)", "gold": "15 or 20 minutes", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 99830, "pred": "alias name is unknown if alias is unknown if alias is unknown if alias is unknown if alias is unknown if alias is unknown if alias is unknown if alias is unknown", "gold": "alias dictus", "em": 0, "f1": 0.0588, "correct": 0}
+{"query_id": 73697, "pred": "$302.54 (out-of-state/unknown)", "gold": "$15 plus $5", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 46450, "pred": "vasopressor response to pharmacological doses", "gold": "vasopressin", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 36341, "pred": "three days to one week, unknown delay for unknown", "gold": "three days to one week", "em": 0, "f1": 0.7143, "correct": 1}
+{"query_id": 81824, "pred": "coronary artery disease, unknown", "gold": "TMD", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 46905, "pred": "Cook and then unknown if the information is not available", "gold": "Cook your rice", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 27195, "pred": "calcium deposits build up due to unknown if the information is unknown, then the answer is unknown if the information is unknown, then the answer is unknown if the information", "gold": "too tight shoes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 82306, "pred": "68 languages", "gold": "68", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 79871, "pred": "External sourcing is a method of recruitment that conducts an employee candidate search through external recruitment tools, unknown if the answer is not available", "gold": "method of recruitment", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 49979, "pred": "in bacteria: unknown", "gold": "plasma membranes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 71821, "pred": "$234,900 (unknown if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if", "gold": "$249,900", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 80470, "pred": "they require a legal identity separate from those of their owners", "gold": "legal identity separate", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 51326, "pred": "98.6°F (37°C)", "gold": "37°C", "em": 0, "f1": 0.75, "correct": 1}
+{"query_id": 60349, "pred": "Iapygian, unknown", "gold": "home erectus", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 83248, "pred": "lock-type canal", "gold": "lock-type canal", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 73779, "pred": "Mesostoma is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "Platyhelminthes", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 27723, "pred": "paleontology, unknown", "gold": "Cancer Center", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70255, "pred": "unknown", "gold": "$40,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58557, "pred": "temporal lobe, limbic system, unknown if the information is not available", "gold": "limbic system", "em": 0, "f1": 0.3333, "correct": 1}
+{"query_id": 36093, "pred": "16,617 ( unknown if the answer is uncertain because the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if", "gold": "16,634", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 77956, "pred": "caret", "gold": "wedge-shaped mark", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 44498, "pred": "very cautious, unknown if the information is not applicable if the answer is unknown", "gold": "moderate-intensity", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 72876, "pred": "chocolate bar with unknown information if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "chocolate bar brand", "em": 0, "f1": 0.1429, "correct": 1}
+{"query_id": 90235, "pred": "unknown", "gold": "800-780-6941, 800-233-2160", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 25789, "pred": "$10.3 trillion (unknown if the answer is not available)", "gold": "$956 billion per year", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 67837, "pred": "Hepatitis C is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "liver disease", "em": 0, "f1": 0.1481, "correct": 1}
+{"query_id": 94920, "pred": "Butter Caramel, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Butter Caramel, Raspberry, Hazelnut, Orange", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 29766, "pred": "nonprotein component of enzymes is unknown if cofactor is unknown if cofactor is unknown if cofactor is unknown if cofactor is unknown if cofactor is unknown", "gold": "non-protein chemical compound", "em": 0, "f1": 0.069, "correct": 0}
+{"query_id": 69069, "pred": "$33,480 ( unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$33,480", "em": 0, "f1": 0.1538, "correct": 1}
+{"query_id": 19803, "pred": "hemolytic anemia", "gold": "hemolysis", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 27442, "pred": "multi-unit smooth muscle, visceral muscle, unknown muscle", "gold": "fusiform (diamond-shaped) cells", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 69200, "pred": "unknown", "gold": "occasionally", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 83971, "pred": "northern Alaska, Canada, and Greenland, unknown if the information is not used if the information is unknown", "gold": "northern Alaska, Canada, and Greenland", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 102112, "pred": "contagious conjunctivitis is contagious for bacterial and unknown for allergic conjunctivitis is unknown for bacterial and unknown for conjunctivitis is unknown for bacterial", "gold": "highly contagious", "em": 0, "f1": 0.08, "correct": 0}
+{"query_id": 47055, "pred": "yellowish, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "yellowish", "em": 0, "f1": 0.1176, "correct": 1}
+{"query_id": 64668, "pred": "printed goods, food products, machinery, goods are unknown if goods are unknown if goods are unknown if goods are unknown if goods are unknown if goods are unknown if", "gold": "printed products", "em": 0, "f1": 0.129, "correct": 1}
+{"query_id": 46146, "pred": "unknown", "gold": "stimulates the sweat glands", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 91715, "pred": "calcium titanium oxide mineral with unknown information if the answer is unknown", "gold": "calcium titanium oxide mineral", "em": 0, "f1": 0.5333, "correct": 1}
+{"query_id": 34131, "pred": "weeks to 2 years, unknown", "gold": "500 hours", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75521, "pred": "creating, editing, and printing documents, and making changes without retyping if unknown information is not available", "gold": "manipulate a text document", "em": 0, "f1": 0.1111, "correct": 0}
+{"query_id": 61696, "pred": "$216,760 (unknown if the answer is uncertain if the answer is unknown if the answer is uncertain if the answer is unknown if the answer is uncertain if", "gold": "$163,356", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 69838, "pred": "eczema, rashes, unknown", "gold": "eczema and rashes", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 21216, "pred": "$7,500 - $7,500 is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if", "gold": "$9,240 and $11,880", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 95499, "pred": "yes, but unknown if it's safe to cook if it's unknown if it's safe to cook if it's unknown if it's safe to cook if it", "gold": "YES", "em": 0, "f1": 0.0625, "correct": 1}
+{"query_id": 32496, "pred": "emancipation proclamation impact is unknown if the emancipation proclamation is unknown if the emancipation proclamation is unknown if the emancipation proclamation is unknown if the emancipation proclamation", "gold": "no real impact", "em": 0, "f1": 0.08, "correct": 0}
+{"query_id": 39821, "pred": "unknown", "gold": "Gorgon Medusa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 99221, "pred": "Honest Abe, unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information", "gold": "Honest Abe", "em": 0, "f1": 0.1481, "correct": 1}
+{"query_id": 50853, "pred": "Animals that inhabit the forest is unknown if the information is unknown, but if the information is unknown, then the answer is unknown if the information is unknown, but", "gold": "living organisms", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 63672, "pred": "Recursion in linguistics is recursion in linguistics is recursion in linguistics is recursion in linguistics is recursion in linguistics is recursion in linguistics is recursion", "gold": "nesting", "em": 0, "f1": 0.0769, "correct": 1}
+{"query_id": 39200, "pred": "southern United States, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Florida", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75776, "pred": "instrumental forms", "gold": "instrumental chamber music", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 60316, "pred": "five states and unknown if the information is uncertain for the rest of the time is uncertain if the answer is unknown", "gold": "four", "em": 0, "f1": 0.0909, "correct": 0}
+{"query_id": 80511, "pred": "Cordage is unknown if the answer is unknown", "gold": "Cordage", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 60567, "pred": "ear temperature", "gold": "heat of the eardrum", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 50037, "pred": "suppress inflammation, reduce side effects unknown if side effects occur if unknown side effects occur", "gold": "suppressing inflammation", "em": 0, "f1": 0.2353, "correct": 1}
+{"query_id": 61176, "pred": "United States", "gold": "United States", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 25741, "pred": "Iron(II) sulfate is a salt with the information unknown if the answer is unknown", "gold": "a mineral", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 34531, "pred": "Poussin", "gold": "Poussin", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 54666, "pred": "mRNA is not known if the information is unknown if the information is not known if the information is not known if the information is not known if the information is not", "gold": "single strand of mRNA", "em": 0, "f1": 0.0714, "correct": 1}
+{"query_id": 88846, "pred": "colorless", "gold": "colorless", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 52915, "pred": "margarine, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Nuts", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 24053, "pred": "foods that are high in fat and sugar, foods that are high in fat and sugar, foods that are high in fat and sugar, foods that are high in", "gold": "high-fiber foods", "em": 0, "f1": 0.125, "correct": 0}
+{"query_id": 38664, "pred": "$106,000", "gold": "$106,000", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 57325, "pred": "1-2 years is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "one and six hours", "em": 0, "f1": 0.069, "correct": 0}
+{"query_id": 96150, "pred": "£727 - £800 (unknown if the information is available if the answer is unknown)", "gold": "£727 - £1,727", "em": 0, "f1": 0.1538, "correct": 0}
+{"query_id": 39981, "pred": "Second Continental Government is unknown if the answer is unknown because the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "John Hanson", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 59923, "pred": "archipelago of islands, unknown if the answer is not possible, but the answer is not possible if the answer is not possible", "gold": "archipelago", "em": 0, "f1": 0.1, "correct": 1}
+{"query_id": 59361, "pred": "EM fixative and disinfection (unknown for system disinfection)", "gold": "cold sterilization", "em": 0, "f1": 0.1333, "correct": 0}
+{"query_id": 53687, "pred": "agency bank", "gold": "separately incorporated branch", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 90727, "pred": "$44,913 - $76,913 (unknown if the information is uncertain for the answer if the information is uncertain)", "gold": "$44,913", "em": 0, "f1": 0.2353, "correct": 1}
+{"query_id": 39124, "pred": "$108K (unknown if the information is not available)", "gold": "six-figure salaries", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 50835, "pred": "North Africa is unknown if the information is unknown if the information is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer", "gold": "near Hammanskraal", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20123, "pred": "therapy, care, unknown if the information is unknown, treatment is unknown if the information is unknown, unknown if the information is unknown, unknown if the information is", "gold": "therapy", "em": 0, "f1": 0.0833, "correct": 1}
+{"query_id": 66632, "pred": "protoplasm, unknown if the information is not available", "gold": "Protoplasm", "em": 0, "f1": 0.25, "correct": 1}
+{"query_id": 67087, "pred": "literary, philosophical movement of the early nineteenth century, unknown if the information is not available", "gold": "Transcendentalism", "em": 0, "f1": 0.1333, "correct": 0}
+{"query_id": 21464, "pred": "10ML is unknown if the information is unknown if the information is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "$281.49", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 70501, "pred": "Associate of Arts degree is unknown if the information is unknown", "gold": "two-year undergraduate degree", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 37981, "pred": "445 days (15 months)", "gold": "445 days", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 28854, "pred": "Asia", "gold": "Asia", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 94395, "pred": "no, unknown", "gold": "No", "em": 0, "f1": 0.6667, "correct": 1}
+{"query_id": 25915, "pred": "Arizona, unknown, or unknown, unknown, or unknown, unknown, or unknown, or unknown, or unknown, or unknown, or unknown, or unknown", "gold": "Santa Cruz County, Arizona", "em": 0, "f1": 0.0952, "correct": 1}
+{"query_id": 41144, "pred": "mythical creature that is half woman and fish", "gold": "legendary aquatic creature", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 78594, "pred": "unknown", "gold": "4x", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 30602, "pred": "peripheral nervous system is not located if nerves are unknown if nerves are not located if nerves are unknown if nerves are not located if nerves are unknown if nerves are not", "gold": "peripheral nervous system", "em": 0, "f1": 0.1714, "correct": 1}
+{"query_id": 62716, "pred": "$250,000 - 2% is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "$3,000 and $7,500", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 75084, "pred": "process mapping", "gold": "A workflow diagram", "em": 0, "f1": 0.5, "correct": 0}
+{"query_id": 48641, "pred": "last Sunday in September, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "Sunday 27th September", "em": 0, "f1": 0.2667, "correct": 1}
+{"query_id": 62185, "pred": "Limpopo, unknown", "gold": "Mpumalanga", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 20951, "pred": "unknown", "gold": "300-400", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 39430, "pred": "yellow, yellow-brown, orange, darker colors are unknown if the information is unknown", "gold": "pale yellow to golden", "em": 0, "f1": 0.1429, "correct": 0}
+{"query_id": 25223, "pred": "Good luck, have fun", "gold": "Good luck, have fun", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 79753, "pred": "Levant is unknown if Levant is unknown if Levant is unknown if Levant is unknown if Levant is unknown if Levant is unknown if Levant", "gold": "historical geographical term", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 75004, "pred": "elastic blood vessel that transports blood away from the heart", "gold": "Supply blood to the tissues", "em": 0, "f1": 0.5714, "correct": 0}
+{"query_id": 25140, "pred": "video games, video games, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "computer and video games", "em": 0, "f1": 0.2105, "correct": 1}
+{"query_id": 51047, "pred": "rod-shaped bacteria, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the", "gold": "gram negative rod-shaped bacteria", "em": 0, "f1": 0.2, "correct": 0}
+{"query_id": 65501, "pred": "deoxyribose", "gold": "deoxyribose", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 86271, "pred": "Central Asia, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown, unknown", "gold": "Samarkand", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 58767, "pred": "30 minutes to 60 minutes of exercise is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the", "gold": "30 minutes to 45 minutes", "em": 0, "f1": 0.2581, "correct": 0}
+{"query_id": 83729, "pred": "10,971 meters (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "10,971 meters", "em": 0, "f1": 0.2143, "correct": 1}
+{"query_id": 27462, "pred": "$114 (unknown if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer is uncertain if the answer", "gold": "$114", "em": 0, "f1": 0.08, "correct": 1}
+{"query_id": 92013, "pred": "remove a MegaEvo bottom bracket is unknown if the information is unknown if the information is unknown if the information is unknown if the information is unknown if the information", "gold": "remove the crankset", "em": 0, "f1": 0.0769, "correct": 0}
+{"query_id": 23951, "pred": "way of the warrior, unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "code of conduct", "em": 0, "f1": 0.0741, "correct": 0}
+{"query_id": 48001, "pred": "$400 Canadian dollars", "gold": "CA$800", "em": 0, "f1": 0.6667, "correct": 0}
+{"query_id": 92445, "pred": "superhero, unknown if answer is unknown if answer is unknown if answer is unknown if answer is unknown if answer is unknown if answer is unknown if answer is unknown", "gold": "fictional superhero", "em": 0, "f1": 0.0645, "correct": 1}
+{"query_id": 81029, "pred": "extra-territorial jurisdiction", "gold": "Extraterritorial jurisdiction", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 30122, "pred": "2 weeks", "gold": "Two weeks", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 37694, "pred": "$372 is unknown if the information is unknown", "gold": "$372 per semester unit", "em": 0, "f1": 0.1818, "correct": 0}
+{"query_id": 59661, "pred": "Lager beer is a type of beer that is conditioned at low temperatures, normally in cold storage at the unknown answer if the information is unknown", "gold": "a type of beer", "em": 0, "f1": 0.2308, "correct": 1}
+{"query_id": 53076, "pred": "Medicines that are used mainly in the treatment of high blood pressure and heart failure, and unknown if the information is not available", "gold": "group (class) of medicines", "em": 0, "f1": 0.1667, "correct": 0}
+{"query_id": 97018, "pred": "meat tenderizer, food, unknown (if the information is unknown)", "gold": "Meat tenderizer, sports drinks", "em": 0, "f1": 0.3333, "correct": 0}
+{"query_id": 35694, "pred": "$44,000 (unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if the answer is unknown if", "gold": "$28,000-$50,000", "em": 0, "f1": 0.0714, "correct": 0}
+{"query_id": 48742, "pred": "$60 to $300 (unknown if the information is not available)", "gold": "Almost $4,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 87659, "pred": "location and complications unknown if not applicable", "gold": "location and cause", "em": 0, "f1": 0.4, "correct": 0}
+{"query_id": 99454, "pred": "a protein that is not unknown if the information is not unknown if the information is not unknown if the information is not unknown if the information is not unknown if the", "gold": "an acute-phase protein", "em": 0, "f1": 0.069, "correct": 0}
+{"query_id": 53477, "pred": "chalk landing place; unknown if the information is not available", "gold": "chalk landing place", "em": 0, "f1": 0.5, "correct": 1}
+{"query_id": 37026, "pred": "botanical variety of the species unknown if the information is unknown, then the answer is unknown if the information is unknown, then the answer is unknown if the answer is", "gold": "Allium cepa", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 28267, "pred": "concretion rock is unknown if concretion is unknown if concretion is unknown if concretion is unknown if concretion is unknown if concretion is unknown if con", "gold": "hard, compact mass of matter", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 61668, "pred": "$400 - $500 (unknown if the information is available if the answer is unknown)", "gold": "$2,000", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 27272, "pred": "14 year old (depending upon franchisee and employment is unknown if the information is not available)", "gold": "14", "em": 0, "f1": 0.2222, "correct": 1}
+{"query_id": 38014, "pred": "unknown", "gold": "an injunction", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 97972, "pred": "tropical plant with unknown powers if unknown information is not available", "gold": "tropical plant", "em": 0, "f1": 0.3077, "correct": 1}
+{"query_id": 70975, "pred": "$130,000 (unknown if the information is uncertain)", "gold": "$58,600 and $83,900", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 23041, "pred": "$ 27765 (for 3 quarters, unknown if it is a specific answer if the information is unknown)", "gold": "$33450", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 57246, "pred": "anxiety, allergies, unknown if the information is not available for the rest of the time", "gold": "many conditions", "em": 0, "f1": 0.0667, "correct": 0}
+{"query_id": 66489, "pred": "representation in politics is unknown if the information is unknown, but if the information is unknown, then the answer is unknown if the information is unknown, but if the", "gold": "A type of recording", "em": 0, "f1": 0.0, "correct": 0}
+{"query_id": 24240, "pred": "statistical measure of change in an economy or a securities market, unknown if the answer is unknown", "gold": "broad measures of performance", "em": 0, "f1": 0.1176, "correct": 0}
+{"query_id": 57002, "pred": "ZAN-thuhn", "gold": "ZAN-thuhn", "em": 1, "f1": 1.0, "correct": 1}
+{"query_id": 20615, "pred": "Chase Farm Hospital, Enfield, unknown", "gold": "Chase Farm Hospital", "em": 0, "f1": 0.75, "correct": 1}

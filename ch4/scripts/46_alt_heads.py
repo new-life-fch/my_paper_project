@@ -32,7 +32,10 @@ def load_labels(path: Path) -> dict[int, dict]:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--tag", required=True)
-    ap.add_argument("--source", required=True, choices=["ch3", "ch4", "rand"])
+    ap.add_argument("--source", required=True,
+                    choices=["ch3", "ch4", "rand", "bottom", "randearly"])
+    ap.add_argument("--seed", type=int, default=2025)
+    ap.add_argument("--early-layers", type=int, default=7, help="randearly 的层范围 [0, early_layers)")
     ap.add_argument("--k", type=int, default=20)
     ap.add_argument("--data", default="data")
     ap.add_argument("--probes", default="results/probes")
@@ -45,11 +48,21 @@ def main() -> None:
     elif args.source == "ch4":
         p = json.loads((Path(args.probes) / f"{args.tag}.json").read_text())
         heads = [(l, h) for l, h, _ in p["ranking"][: args.k]]
+    elif args.source == "bottom":
+        p = json.loads((Path(args.probes) / f"{args.tag}.json").read_text())
+        heads = [(l, h) for l, h, _ in p["ranking"][-args.k:]]
+    elif args.source == "randearly":
+        p = json.loads((Path(args.probes) / f"{args.tag}.json").read_text())
+        L = len(p["auc_matrix"]); H = len(p["auc_matrix"][0])
+        cand = [(l, h) for l in range(min(args.early_layers, L)) for h in range(H)]
+        rng = np.random.default_rng(args.seed)
+        idx = rng.choice(len(cand), size=args.k, replace=False)
+        heads = [cand[i] for i in idx]
     else:
         p = json.loads((Path(args.probes) / f"{args.tag}.json").read_text())
         L = len(p["auc_matrix"])
         H = len(p["auc_matrix"][0])
-        rng = np.random.default_rng(2025)
+        rng = np.random.default_rng(args.seed)
         idx = rng.choice(L * H, size=args.k, replace=False)
         heads = [(int(i // H), int(i % H)) for i in idx]
 
@@ -71,6 +84,7 @@ def main() -> None:
     out = {
         "tag": args.tag,
         "K": len(heads),
+        "seed": args.seed if args.source in ("rand", "randearly") else None,
         "source": args.source,
         "heads": [list(h) for h in heads],
         "dirs": dirs,
