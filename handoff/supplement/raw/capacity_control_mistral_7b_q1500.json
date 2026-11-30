@@ -1,0 +1,200 @@
+{
+  "tag": "mistral_7b",
+  "cache": "results/cache/mistral_7b_q1500_instruct",
+  "n_train": 5218,
+  "n_val": 1121,
+  "n_test": 1117,
+  "n_boot": 2000,
+  "n_layers": 32,
+  "hidden": 4096,
+  "n_attn_heads": 1024,
+  "topk": 20,
+  "feature_counts": {
+    "final_linear": 4096,
+    "attn_linear": 2560
+  },
+  "readers": {
+    "final_linear": {
+      "auc": 0.5829,
+      "ci95": [
+        0.5536,
+        0.6129
+      ]
+    },
+    "attn_linear": {
+      "auc": 0.6889,
+      "ci95": [
+        0.654,
+        0.7224
+      ]
+    },
+    "final_select20_chunks": {
+      "auc": 0.5943,
+      "ci95": [
+        0.5652,
+        0.6243
+      ]
+    },
+    "final_headmean_ensemble": {
+      "auc": 0.6202,
+      "ci95": [
+        0.5875,
+        0.6525
+      ]
+    },
+    "final_mlp_sameparams": {
+      "auc": 0.592,
+      "ci95": [
+        0.5579,
+        0.6231
+      ]
+    },
+    "final_mlp_wide": {
+      "auc": 0.5962,
+      "ci95": [
+        0.5641,
+        0.6283
+      ]
+    }
+  },
+  "judge_auc": 0.579,
+  "final_select20_chunks_perm_auc": {
+    "perm0": 0.5732,
+    "perm1": 0.5685,
+    "perm2": 0.5878,
+    "perm3": 0.5833,
+    "perm4": 0.5858,
+    "perm5": 0.5831,
+    "perm6": 0.593,
+    "perm7": 0.5733
+  },
+  "final_select20_chunks_perm_summary": {
+    "mean": 0.581,
+    "min": 0.5685,
+    "max": 0.593
+  },
+  "edges": {
+    "attn-final (paper headline)": {
+      "mean": 0.1061,
+      "ci95": [
+        0.0688,
+        0.1423
+      ],
+      "p_le0": 0.0
+    },
+    "attn-select20chunks (KEY CONTROL)": {
+      "mean": 0.0952,
+      "ci95": [
+        0.056,
+        0.133
+      ],
+      "p_le0": 0.0
+    },
+    "select20chunks-final": {
+      "mean": 0.0109,
+      "ci95": [
+        -0.0126,
+        0.034
+      ],
+      "p_le0": 0.1755
+    },
+    "attn-final_headmean_ensemble": {
+      "mean": 0.0689,
+      "ci95": [
+        0.0317,
+        0.1049
+      ],
+      "p_le0": 0.0
+    },
+    "final_mlp_sameparams-final_linear": {
+      "mean": 0.0083,
+      "ci95": [
+        -0.0286,
+        0.0442
+      ],
+      "p_le0": 0.3245
+    },
+    "final_mlp_wide-final_linear": {
+      "mean": 0.0128,
+      "ci95": [
+        -0.0206,
+        0.0434
+      ],
+      "p_le0": 0.217
+    }
+  },
+  "selected_heads": [
+    417,
+    565,
+    490,
+    377,
+    427,
+    567,
+    419,
+    527,
+    367,
+    466,
+    474,
+    491,
+    441,
+    357,
+    451,
+    299,
+    463,
+    477,
+    363,
+    489
+  ],
+  "selected_head_layers": [
+    13,
+    17,
+    15,
+    11,
+    13,
+    17,
+    13,
+    16,
+    11,
+    14,
+    14,
+    15,
+    13,
+    11,
+    14,
+    9,
+    14,
+    14,
+    11,
+    15
+  ],
+  "selected_chunks": [
+    24,
+    10,
+    17,
+    16,
+    15,
+    9,
+    5,
+    30,
+    26,
+    22,
+    18,
+    14,
+    27,
+    29,
+    13,
+    23,
+    0,
+    1,
+    28,
+    8
+  ],
+  "attn_topk_sweep_auc": {
+    "1": 0.6669,
+    "5": 0.6865,
+    "10": 0.6932,
+    "20": 0.6889,
+    "40": 0.6744,
+    "80": 0.6788
+  }
+}

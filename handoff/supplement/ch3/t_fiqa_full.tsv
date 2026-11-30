@@ -1,0 +1,7 @@
+reader	auc	ci_lo	ci_hi	n_query	n_pos	n_neg	note
+zeroshot	0.5972	0.5585	0.6361	1125	305	820	NA
+final	0.7236	0.6881	0.7547	1125	305	820	NA
+best_resid	0.8224	0.7936	0.8487	1125	305	820	best_layer=15
+head	0.8969	0.8766	0.9144	1125	305	820	NA
+head_minus_final	0.1733	0.1433	0.2046	1125	305	820	p=0
+# T13: FiQA-BM25 in-domain，train/val/test = 5250/1125/1125，best_resid 由 val 选层；CI 为 2000 次查询自助，head_minus_final 行为差值（5000 次）；BM25 参数见 note 与 open_questions

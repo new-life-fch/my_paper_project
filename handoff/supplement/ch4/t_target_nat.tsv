@@ -1,0 +1,7 @@
+model_key	norm_label	condition	delta_f1	ci_lo	ci_hi	n_query	alpha	total_norm	sigma_mean	sum_sigma
+llama31_8b_inst	alpha4	ch4	0.0434	-1.1483	1.1818	545	4.0	18.23	0.2278	4.5569
+llama31_8b_inst	alpha4	ch3	2.1085	0.4306	3.8939	545	4.0	19.27	0.2409	4.8183
+llama31_8b_inst	alpha4	rand	-0.2893	-1.1468	0.5218	545	4.0	17.32	0.2165	4.3295
+llama31_8b_inst	alpha4	ch4_rdir	0.1031	-1.3752	1.5927	545	4.0	18.23	0.2278	4.5569
+llama31_8b_inst	alpha4	rand_rdir	0.0947	-0.9373	1.1500	545	4.0	17.32	0.2165	4.3295
+# 补充诊断（非 T7 规定档位）：Llama-3.1-8B-Instruct alpha=4（主实验设置，总范数约 18）五条件；说明 71.5/136 对该模型是过注入

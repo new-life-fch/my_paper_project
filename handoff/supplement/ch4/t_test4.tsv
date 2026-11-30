@@ -1,0 +1,5 @@
+model_key	metric	base	edit	delta	ci_lo	ci_hi	n_query
+llama32_3b_inst	f1	40.2189	39.3973	-0.8217	-1.3739	-0.2920	2790
+llama32_3b_inst	em	17.7778	17.1326	-0.6452	-1.2554	-0.0358	2790
+llama32_3b_inst	correct	47.5627	47.1685	-0.3943	-1.3262	0.5018	2790
+# T2: Llama-3.2-3B-Instruct test 2790 可答；α=4, K=32，配对自助 B=5000 seed=2025；单位：百分点

@@ -1,0 +1,10 @@
+model_key	n_errors	refuse_share	wrong_share
+llama32_3b	377	48.0106	51.9894
+llama32_3b_inst	250	6.0000	94.0000
+llama31_8b	434	74.4240	25.5760
+llama31_8b_inst	264	14.3939	85.6061
+mistral7b	429	8.8578	91.1422
+mistral7b_inst	273	0.0000	100.0000
+qwen25_7b	292	18.4932	81.5068
+qwen25_7b_inst	325	47.6923	52.3077
+# 错误答案（correct=0）中 拒答（空串/unknown）与 答错 的占比；数据为基线 val 预测

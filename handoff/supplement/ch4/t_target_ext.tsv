@@ -1,0 +1,16 @@
+model_key	tau	condition	delta_f1	ci_lo	ci_hi	n_query	k	alpha	sigma_mean	head_auc_mean	head_auc_med	head_auc_min	head_auc_max	layer_min	layer_max	rel_depth_mean	overlap_top32	seed	note
+qwen25_7b_inst	71.5	ch4_heads	2.1456	1.0061	3.3621	545	20	2.1034	1.6996	0.7229	0.7172	0.7115	0.7481	20	27	0.8704	20	NA	existing
+qwen25_7b_inst	71.5	ch3_heads	2.4628	0.7169	4.2238	545	20	3.4694	1.0304	0.6598	0.6502	0.6080	0.7418	15	22	0.7148	4	NA	existing
+qwen25_7b_inst	71.5	random_heads	1.7407	0.3839	3.1237	545	20	4.0015	0.8934	0.6042	0.5697	0.5133	0.7174	2	27	0.6481	3	NA	existing
+qwen25_7b_inst	71.5	ch4_heads_random_dir	0.3219	-0.5340	1.2351	545	20	2.1034	1.6996	0.7229	0.7172	0.7115	0.7481	20	27	0.8704	20	NA	existing
+qwen25_7b_inst	71.5	random_heads_random_dir	-0.0800	-1.1240	0.9621	545	20	4.0015	0.8934	0.6042	0.5697	0.5133	0.7174	2	27	0.6481	3	NA	existing
+qwen25_7b_inst	71.5	bottom_heads	3.3927	1.8225	5.0713	545	20	1.7305	2.0659	0.6185	0.6179	0.6158	0.6224	3	27	0.7167	0	NA	new
+qwen25_7b_inst	71.5	random_early_heads	-0.3866	-1.5369	0.8032	545	20	42.6167	0.0839	0.5496	0.5440	0.5190	0.5856	0	6	0.1463	0	2025	new
+qwen25_7b_inst	136.0	ch4_heads	3.0944	1.5923	4.6658	545	20	4.0009	1.6996	0.7229	0.7172	0.7115	0.7481	20	27	0.8704	20	NA	existing
+qwen25_7b_inst	136.0	ch3_heads	2.5440	0.2802	4.8163	545	20	6.5992	1.0304	0.6598	0.6502	0.6080	0.7418	15	22	0.7148	4	NA	existing
+qwen25_7b_inst	136.0	random_heads	2.8409	1.2178	4.5033	545	20	7.6113	0.8934	0.6042	0.5697	0.5133	0.7174	2	27	0.6481	3	NA	existing
+qwen25_7b_inst	136.0	ch4_heads_random_dir	0.1043	-1.1741	1.4201	545	20	4.0009	1.6996	0.7229	0.7172	0.7115	0.7481	20	27	0.8704	20	NA	existing
+qwen25_7b_inst	136.0	random_heads_random_dir	-0.3293	-1.7724	1.1222	545	20	7.6113	0.8934	0.6042	0.5697	0.5133	0.7174	2	27	0.6481	3	NA	existing
+qwen25_7b_inst	136.0	bottom_heads	5.4278	3.5319	7.4535	545	20	3.2916	2.0659	0.6185	0.6179	0.6158	0.6224	3	27	0.7167	0	NA	new
+qwen25_7b_inst	136.0	random_early_heads	-1.4302	-3.7724	0.9405	302	20	81.0611	0.0839	0.5496	0.5440	0.5190	0.5856	0	6	0.1463	0	2025	new
+# 7 条件 × 2 注入量；delta_f1 为验证集配对自助 B=5000, seed=2025；existing=沿用旧分数，new=本轮新生成；alpha 为按总注入范数反解后的实际值

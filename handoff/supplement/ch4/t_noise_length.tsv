@@ -1,0 +1,6 @@
+condition	n_seg	n_noise	rho	mean_len_tokens	delta_f1	ci_lo	ci_hi	supp_base	supp_edit	note
+n5_std	5	4	0.8	562.2	3.2240	2.2552	4.3014	30.6000	23.7333	NA
+n9_std	9	8	0.8888888888888888	1025.3	3.4389	2.0890	4.8175	30.0621	22.1118	NA
+n5_filler	5	0	0.0	560.8	0.0000	0.0000	0.0000	100.0000	100.0000	NA
+n9_mixed	9	4	0.4444444444444444	955.9	2.0532	0.9942	3.1581	30.0917	23.3028	NA
+# T10: Qwen2.5-7B-Instruct val；n5/n9_std 为已有噪声扫描，n5_filler=5 段无关填充、n9_mixed=4 段真干扰+5 段填充（均无金标段）；supp=空串或 unknown 前缀；填充段取自其他查询的干扰段，且过滤掉含答案别名的文本（seed=2025）

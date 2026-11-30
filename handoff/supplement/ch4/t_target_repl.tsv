@@ -1,0 +1,16 @@
+model_key	tau	condition	delta_f1	ci_lo	ci_hi	n_query	k	alpha	sigma_mean	head_auc_mean	head_auc_med	head_auc_min	head_auc_max	layer_min	layer_max	rel_depth_mean	overlap_top32	seed	note
+llama31_8b_inst	71.5	ch4_heads	-5.7974	-7.8838	-3.6443	545	20	15.6903	0.2278	0.6963	0.6928	0.6841	0.7245	14	30	0.5677	20	NA	existing
+llama31_8b_inst	71.5	ch3_heads	1.9371	-0.7812	4.6862	545	20	14.8391	0.2409	0.6544	0.6353	0.6008	0.7245	12	16	0.4581	8	NA	existing
+llama31_8b_inst	71.5	random_heads	-2.4598	-4.3378	-0.5948	545	20	16.5144	0.2165	0.5999	0.6028	0.5271	0.6711	2	31	0.6548	0	2025	existing
+llama31_8b_inst	71.5	ch4_heads_random_dir	-5.5588	-8.3282	-2.8969	545	20	15.6903	0.2278	0.6963	0.6928	0.6841	0.7245	14	30	0.5677	20	NA	existing
+llama31_8b_inst	71.5	random_heads_random_dir	-0.6481	-2.5854	1.3414	545	20	16.5144	0.2165	0.5999	0.6028	0.5271	0.6711	2	31	0.6548	0	2025	existing
+llama31_8b_inst	71.5	bottom_heads	-0.2669	-2.2257	1.6435	545	20	14.8857	0.2402	0.6338	0.6339	0.6325	0.6353	8	31	0.7242	0	NA	new
+llama31_8b_inst	71.5	random_early_heads	-34.5455	-37.8294	-31.4137	545	20	130.8221	0.0273	0.5612	0.5681	0.4766	0.6107	0	6	0.1274	0	2025	new
+llama31_8b_inst	136.0	ch4_heads	-21.4927	-24.4973	-18.6507	545	20	29.8445	0.2278	0.6963	0.6928	0.6841	0.7245	14	30	0.5677	20	NA	existing
+llama31_8b_inst	136.0	ch3_heads	-14.1538	-17.5364	-10.9205	545	20	28.2255	0.2409	0.6544	0.6353	0.6008	0.7245	12	16	0.4581	8	NA	existing
+llama31_8b_inst	136.0	random_heads	-12.5953	-15.4876	-9.8478	545	20	31.4120	0.2165	0.5999	0.6028	0.5271	0.6711	2	31	0.6548	0	2025	existing
+llama31_8b_inst	136.0	ch4_heads_random_dir	-37.4450	-40.6774	-34.3641	545	20	29.8445	0.2278	0.6963	0.6928	0.6841	0.7245	14	30	0.5677	20	NA	existing
+llama31_8b_inst	136.0	random_heads_random_dir	-3.4704	-6.2452	-0.8228	545	20	31.4120	0.2165	0.5999	0.6028	0.5271	0.6711	2	31	0.6548	0	2025	existing
+llama31_8b_inst	136.0	bottom_heads	-17.6788	-20.8398	-14.5929	545	20	28.3140	0.2402	0.6338	0.6339	0.6325	0.6353	8	31	0.7242	0	NA	new
+llama31_8b_inst	136.0	random_early_heads	-37.0488	-40.2900	-33.7609	545	20	248.8365	0.0273	0.5612	0.5681	0.4766	0.6107	0	6	0.1274	0	2025	new
+# 7 条件 × 2 注入量；delta_f1 为验证集配对自助 B=5000, seed=2025；existing=沿用旧分数，new=本轮新生成；alpha 为按总注入范数反解后的实际值

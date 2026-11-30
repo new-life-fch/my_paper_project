@@ -1,0 +1,30 @@
+model_key	tau	cond_a	cond_b	diff	ci_lo	ci_hi	equiv_margin	inside	rule
+qwen25_7b_inst	71.5	ch4_heads	ch3_heads	0.3172	-1.1071	1.7637	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch4_heads	random_heads	-0.4048	-1.6633	0.8280	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch4_heads	bottom_heads	1.2472	-0.1792	2.7650	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch4_heads	random_early_heads	-2.5322	-3.8434	-1.3135	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch3_heads	random_heads	-0.7221	-2.3153	0.8266	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch3_heads	bottom_heads	0.9299	-0.5679	2.4754	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch3_heads	random_early_heads	-2.8494	-4.4928	-1.2285	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	random_heads	bottom_heads	1.6520	0.1965	3.2218	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	random_heads	random_early_heads	-2.1274	-3.4278	-0.8458	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	bottom_heads	random_early_heads	-3.7793	-5.4508	-2.2044	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	ch4_heads	ch4_heads_random_dir	-1.8237	-3.0723	-0.6586	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	71.5	random_heads	random_heads_random_dir	-1.8207	-3.2015	-0.4660	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch4_heads	ch3_heads	-0.5504	-2.4877	1.3976	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch4_heads	random_heads	-0.2535	-1.5469	1.0761	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch4_heads	bottom_heads	2.3334	0.5135	4.1582	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch4_heads	random_early_heads	-3.8634	-6.3855	-1.5499	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch3_heads	random_heads	0.2968	-1.8848	2.5072	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch3_heads	bottom_heads	2.8838	0.6488	5.1703	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch3_heads	random_early_heads	-4.3941	-7.8651	-1.0173	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	random_heads	bottom_heads	2.5870	0.6481	4.6137	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	random_heads	random_early_heads	-3.7855	-6.4138	-1.4280	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	bottom_heads	random_early_heads	-7.6958	-11.0913	-4.4398	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	ch4_heads	ch4_heads_random_dir	-2.9901	-4.7629	-1.2286	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	136.0	random_heads	random_heads_random_dir	-3.1701	-5.0454	-1.3034	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	NA	noise_n1	noise_n2	0.2283	-1.1496	1.6242	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	NA	noise_n2	noise_n3	-0.3030	-1.6372	1.0488	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	NA	noise_n3	noise_n5	-0.3562	-1.6799	0.9536	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+qwen25_7b_inst	NA	noise_n5	noise_n9	0.2798	-1.3304	2.0044	0.5	0	CI 完全落在 ±0.5pp 内即判等价（CI 法）
+# T4: 等价界 ±0.5 个百分点；inside=1 表示差值 95%CI 完全落在界内（可称等价），否则只能称未检出差异

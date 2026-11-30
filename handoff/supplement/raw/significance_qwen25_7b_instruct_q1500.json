@@ -1,0 +1,87 @@
+[
+  {
+    "tag": "qwen25_7b_instruct",
+    "model": "Qwen2.5-7B-Inst",
+    "n_layers": 28,
+    "best_layer_val": 23,
+    "n_test": 1117,
+    "n_boot": 5000,
+    "cache": "results/cache/qwen25_7b_instruct_q1500_instruct",
+    "judge_cache": "results/cache/qwen25_7b_instruct_q1500_judge",
+    "env": {
+      "python": "3.12.3",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.19.0",
+      "numpy": "2.3.2",
+      "sklearn": "1.9.1",
+      "scipy": "1.18.1",
+      "datasets": "5.1.0",
+      "nnsight": "0.7.0",
+      "joblib": "1.6.0"
+    },
+    "auc": {
+      "judge": {
+        "point": 0.66,
+        "ci95": [
+          0.632,
+          0.69
+        ]
+      },
+      "final": {
+        "point": 0.61,
+        "ci95": [
+          0.575,
+          0.645
+        ]
+      },
+      "best_resid": {
+        "point": 0.63,
+        "ci95": [
+          0.595,
+          0.665
+        ]
+      },
+      "attn": {
+        "point": 0.663,
+        "ci95": [
+          0.629,
+          0.698
+        ]
+      }
+    },
+    "edges": {
+      "internal_edge(best_resid-final)": {
+        "mean": 0.0198,
+        "ci95": [
+          -0.013,
+          0.053
+        ],
+        "p_le0": 0.123
+      },
+      "train_edge(final-judge)": {
+        "mean": -0.0505,
+        "ci95": [
+          -0.089,
+          -0.013
+        ],
+        "p_le0": 0.9968
+      },
+      "attn-final": {
+        "mean": 0.0529,
+        "ci95": [
+          0.012,
+          0.096
+        ],
+        "p_le0": 0.0044
+      },
+      "best_resid-judge": {
+        "mean": -0.0307,
+        "ci95": [
+          -0.068,
+          0.007
+        ],
+        "p_le0": 0.9428
+      }
+    }
+  }
+]

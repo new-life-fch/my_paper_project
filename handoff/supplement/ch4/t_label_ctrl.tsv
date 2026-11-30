@@ -1,0 +1,4 @@
+k	intersection_n	random_expectation	spearman_rho	seed
+20	4	0.5102	0.7483	2025
+32	11	1.3061	0.7483	2025
+# T11: 同一批 ch4 Qwen 训练数据与提示；标签A=依从性(y)，标签B=相关性替代(gold_slot==0)；80/20 按查询划分，L1/C=1.0/balanced；inter=两个标签各自 top-K 的交集；exp=kK/(L*H)；rho=逐头 AUC 的 Spearman
