@@ -1,0 +1,7 @@
+model_key	norm_label	condition	delta_f1	ci_lo	ci_hi	alpha	total_norm	sum_sigma	sigma_mean	head_auc_mean	layer_min	layer_max	note
+llama31_8b_inst	alpha4	bottom_heads_8b	0.7201	-0.3928	1.8766	4.0	19.21	4.8033	0.2402	0.6338	8	31	new
+llama31_8b_inst	alpha4	random_early_heads_8b	0.0094	-0.5105	0.6009	4.0	2.19	0.5465	0.0273	0.5612	0	6	new
+llama31_8b_inst	alpha4	ch4_heads	0.0434	-1.1483	1.1818	4.0	18.23	4.5569	0.2278	0.6963	14	30	existing
+llama31_8b_inst	alpha4	ch3_heads	2.1085	0.4306	3.8939	4.0	19.27	4.8183	0.2409	0.6544	12	16	existing
+llama31_8b_inst	alpha4	random_heads	-0.2893	-1.1468	0.5218	4.0	17.32	4.3295	0.2165	0.5999	2	31	existing
+# E2: Llama-3.1-8B-Instruct val 545，alpha=4（总范数约18）；bottom/randearly 为本轮新生成，其余三条件沿自然档已有分数

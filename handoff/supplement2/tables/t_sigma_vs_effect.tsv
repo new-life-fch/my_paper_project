@@ -1,0 +1,20 @@
+tau	condition	sum_sigma	sigma_mean	head_auc_mean	delta_f1	note
+71.5	ch4_heads	33.9921	1.6996	0.7229	2.1456	existing
+71.5	ch3_heads	20.6086	1.0304	0.6598	2.4628	existing
+71.5	random_heads	17.8681	0.8934	0.6042	1.7407	existing
+71.5	bottom_heads	41.3177	2.0659	0.6185	3.3927	existing
+71.5	random_early_heads	1.6777	0.0839	0.5496	-0.3866	existing
+71.5	ch4_heads_random_dir	33.9921	1.6996	0.7229	0.3219	existing
+71.5	random_heads_random_dir	17.8681	0.8934	0.6042	-0.0800	existing
+71.5	sigma_max_among_high_auc	117.6054	5.8803	0.6353	2.9420	new
+71.5	sigma_top20	126.7330	6.3366	0.6277	3.0072	new
+136.0	ch4_heads	33.9921	1.6996	0.7229	3.0944	existing
+136.0	ch3_heads	20.6086	1.0304	0.6598	2.5440	existing
+136.0	random_heads	17.8681	0.8934	0.6042	2.8409	existing
+136.0	bottom_heads	41.3177	2.0659	0.6185	5.4278	existing
+136.0	random_early_heads	1.6777	0.0839	0.5496	-1.4302	existing
+136.0	ch4_heads_random_dir	33.9921	1.6996	0.7229	0.1043	existing
+136.0	random_heads_random_dir	17.8681	0.8934	0.6042	-0.3293	existing
+136.0	sigma_max_among_high_auc	117.6054	5.8803	0.6353	4.4937	new
+136.0	sigma_top20	126.7330	6.3366	0.6277	4.3128	new
+# 9 个条件（7 已有 + 2 新）× 2 档；仅描述性，条件间头有重叠，不作独立样本
