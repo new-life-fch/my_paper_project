@@ -1,0 +1,10 @@
+model_key	tau	cond_a	cond_b	diff	ci_lo	ci_hi	p	n_query	note
+qwen25_7b_inst	71.5	deep_concentrated	deep_sigma_matched	-0.2819	-1.4613	+0.9252	0.6720	545	new/derived
+qwen25_7b_inst	71.5	cross_concentrated	bottom	-4.1297	-6.0923	-2.2238	1.0000	545	new/derived
+qwen25_7b_inst	71.5	deep_concentrated	bottom	-1.5318	-2.8453	-0.3138	0.9930	545	new/derived
+qwen25_7b_inst	71.5	cross_concentrated	deep_sigma_matched	-2.8798	-4.7129	-1.0483	0.9996	545	new/derived
+qwen25_7b_inst	136.0	deep_concentrated	deep_sigma_matched	+0.3551	-1.2451	+1.9096	0.3300	545	new/derived
+qwen25_7b_inst	136.0	cross_concentrated	bottom	-7.3982	-9.9051	-4.9745	1.0000	545	new/derived
+qwen25_7b_inst	136.0	deep_concentrated	bottom	-2.6278	-4.1578	-1.2057	0.9998	545	new/derived
+qwen25_7b_inst	136.0	cross_concentrated	deep_sigma_matched	-4.4153	-6.7615	-2.2046	1.0000	545	new/derived
+# E4e: 2×2 配对差值，B=5000，查询级配对，seed=2025；cross_uniform 未生成（E4.0 判不可行）

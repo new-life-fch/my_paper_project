@@ -1,0 +1,10 @@
+model_key	pearson_layer_sigma	spearman_layer_sigma	median_sigma_L0	median_sigma_last	max_layer_median_sigma	max_layer_sigma_std	note
+llama32_3b	0.4319	0.5181	0.0067	0.2360	0.2360	0.2493	NA
+llama32_3b_inst	0.4886	0.6129	0.0060	0.2514	0.2599	0.3310	NA
+llama31_8b	0.4056	0.4504	0.0038	0.2156	0.2156	0.2081	NA
+llama31_8b_inst	0.4679	0.6150	0.0051	0.2354	0.2355	0.2939	NA
+mistral_7b	0.5205	0.6823	0.0033	0.4352	0.4480	0.4604	NA
+mistral_7b_inst	0.5270	0.7568	0.0070	0.5965	0.5965	0.8051	NA
+qwen25_7b	0.5065	0.8077	0.0350	2.0357	2.0357	3.0716	NA
+qwen25_7b_inst	0.4920	0.8611	0.0377	1.7716	1.8854	2.9660	NA
+# E4d: 8 模型全部头（层号 vs σ）的 Pearson/Spearman；σ 为逐头 com 方向投影标准差

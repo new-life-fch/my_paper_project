@@ -1,0 +1,6 @@
+model_key	tau	condition	delta_f1	ci_lo	ci_hi	n_query	k	alpha	sum_sigma	sigma_mean	sigma_gini	profile_spearman	max_abs_dev	head_auc_mean	layer_min	layer_max	n_distinct_layers	overlap_with_bottom	overlap_with_deep_uniform	note
+qwen25_7b_inst	71.5	deep_concentrated	1.8609	0.6685	3.1865	545	20	1.7243	41.4662	2.0733	0.6410	1.0000	0.1233	0.6286	19	26	8	11	0	new
+qwen25_7b_inst	136.0	deep_concentrated	2.8001	1.1558	4.5674	545	20	3.2798	41.4662	2.0733	0.6410	1.0000	0.1233	0.6286	19	26	8	11	0	new
+qwen25_7b_inst	71.5	cross_concentrated	-0.7370	-2.0578	0.5211	545	20	1.8038	39.6389	1.9819	0.6361	1.0000	1.8387	0.6271	3	27	12	0	2	new
+qwen25_7b_inst	136.0	cross_concentrated	-1.9704	-3.6745	-0.2657	545	20	3.4310	39.6389	1.9819	0.6361	1.0000	1.8387	0.6271	3	27	12	0	2	new
+# E4a/E4b: Qwen2.5-7B-Instruct val 545；T=bottom 的 20 个 σ 降序；sigma_gini 为 20 个头 σ 的基尼；profile_spearman 为实际 σ 降序与 T 的秩相关；E4c（跨层×均匀）经 E4.0 判不可行，未生成

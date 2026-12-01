@@ -1,0 +1,24 @@
+tau	condition	sum_sigma	gini_alpha_sigma	top1_share	top3_share	delta_f1	note
+71.5	random_early_heads	1.6777	0.3693	0.1384	0.3310	-0.3866	existing
+71.5	random_heads	17.8681	0.5863	0.2095	0.5047	1.7407	existing
+71.5	ch3_heads	20.6086	0.2815	0.0989	0.2698	2.4628	existing
+71.5	ch4_heads	33.9921	0.2805	0.0831	0.2494	2.1456	existing
+71.5	deep_sigma_matched	40.0481	0.0391	0.0568	0.1680	2.1428	existing
+71.5	bottom_heads	41.3177	0.6440	0.3079	0.6674	3.3927	existing
+71.5	sigma_max_among_high_auc	117.6054	0.3603	0.1312	0.3491	2.9420	existing
+71.5	sigma_top20	126.7330	0.3490	0.1217	0.3240	3.0072	existing
+71.5	mixed_sigma_matched_disjoint	18.7524	0.4696	0.1213	0.3373	2.9412	existing
+71.5	deep_concentrated	41.4662	0.6410	0.3068	0.6680	1.8609	new
+71.5	cross_concentrated	39.6389	0.6361	0.3256	0.6537	-0.7370	new
+136.0	random_early_heads	1.6777	0.3693	0.1384	0.3310	-1.4302	existing
+136.0	random_heads	17.8681	0.5863	0.2095	0.5047	2.8409	existing
+136.0	ch3_heads	20.6086	0.2815	0.0989	0.2698	2.5440	existing
+136.0	ch4_heads	33.9921	0.2805	0.0831	0.2494	3.0944	existing
+136.0	deep_sigma_matched	40.0481	0.0391	0.0568	0.1680	2.4449	existing
+136.0	bottom_heads	41.3177	0.6440	0.3079	0.6674	5.4278	existing
+136.0	sigma_max_among_high_auc	117.6054	0.3603	0.1312	0.3491	4.4937	existing
+136.0	sigma_top20	126.7330	0.3490	0.1217	0.3240	4.3128	existing
+136.0	mixed_sigma_matched_disjoint	18.7524	0.4696	0.1213	0.3373	1.8182	existing
+136.0	deep_concentrated	41.4662	0.6410	0.3068	0.6680	2.8001	new
+136.0	cross_concentrated	39.6389	0.6361	0.3256	0.6537	-1.9704	new
+# E4d: 位移 d_h=α·σ_h 的基尼/头部占比；α 取实际生成文件名中的反解值；top1/top3 share 为最大 1/3 个位移占总注入范数的比例
