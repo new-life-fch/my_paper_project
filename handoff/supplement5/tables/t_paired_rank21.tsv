@@ -1,0 +1,6 @@
+model_key	tau	cond_a	cond_b	diff	ci_lo	ci_hi	p	n_query	note
+qwen25_7b_inst	71.5	rank21_40	bottom	-4.2912	-6.2230	-2.4532	1.0000	545	new
+qwen25_7b_inst	71.5	rank21_40	ch4_heads	-3.0440	-4.5443	-1.6305	1.0000	545	new
+qwen25_7b_inst	136.0	rank21_40	bottom	-8.0077	-10.2526	-5.8775	1.0000	545	new
+qwen25_7b_inst	136.0	rank21_40	ch4_heads	-5.6743	-7.6332	-3.7666	1.0000	545	new
+# E5b 配对：B=5000，查询级，seed=2025

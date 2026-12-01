@@ -1,0 +1,4 @@
+model_key	tau	condition	delta_f1	ci_lo	ci_hi	n_query	k	alpha	sum_sigma	sigma_mean	head_auc_mean	head_auc_min	head_auc_max	layer_min	layer_max	overlap_with_bottom	cos_mean	cohen_d_mean	note
+qwen25_7b_inst	71.5	rank21_40	-0.8985	-2.2638	0.3800	545	20	35.1053	2.0367	0.1018	0.5123	0.5080	0.5173	0	13	0	0.8674	0.1948	new
+qwen25_7b_inst	136.0	rank21_40	-2.5799	-4.3624	-0.7243	545	20	66.7738	2.0367	0.1018	0.5123	0.5080	0.5173	0	13	0	0.8674	0.1948	new
+# E5b: AUC 升序第 21–40 名；rank41_60 未生成（rank21_40 在 71.5 已为负，梯度假设被否证）
