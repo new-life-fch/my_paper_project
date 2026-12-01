@@ -1,0 +1,6 @@
+model_key	tau	condition	delta_f1	ci_lo	ci_hi	n_query	k	alpha	sum_sigma	sigma_mean	head_auc_mean	head_auc_min	head_auc_max	layer_min	layer_max	n_distinct_layers	rel_depth_mean	overlap_with_bottom	rule	note
+qwen25_7b_inst	71.5	deep_sigma_matched	2.1428	0.5990	3.6918	545	20	1.7854	40.0481	2.0024	0.6484	0.5340	0.7481	19	27	8	0.8944	2	深层 19–27 内取 |σ−σ*| 最小 20 头，σ*=2.0659，并列按层小/头小	new
+qwen25_7b_inst	136.0	deep_sigma_matched	2.4449	0.6106	4.4054	545	20	3.3959	40.0481	2.0024	0.6484	0.5340	0.7481	19	27	8	0.8944	2	深层 19–27 内取 |σ−σ*| 最小 20 头，σ*=2.0659，并列按层小/头小	new
+qwen25_7b_inst	71.5	mixed_sigma_matched_disjoint	2.9412	1.2100	4.6898	545	20	3.8129	18.7524	0.9376	0.5829	0.5311	0.7481	0	27	5	0.5037	0	全头剔除 bottom 20；等距 5 层(0,7,14,20,27)各取 |σ−σ*| 最小 4 头	new
+qwen25_7b_inst	136.0	mixed_sigma_matched_disjoint	1.8182	-0.4521	4.1133	545	20	7.2524	18.7524	0.9376	0.5829	0.5311	0.7481	0	27	5	0.5037	0	全头剔除 bottom 20；等距 5 层(0,7,14,20,27)各取 |σ−σ*| 最小 4 头	new
+# E3b: Qwen2.5-7B-Instruct val 545；两条件均为本轮新生成；sigma*=bottom 组 σ̄=2.0659，目标 Σσ=41.3177；mixed 组因等距层约束无法达到目标 σ，实际偏差见 00_verdict 第 4 条

@@ -1,0 +1,8 @@
+tau	group	n_conditions	sum_sigma_min	sum_sigma_max	delta_f1_mean	delta_f1_min	delta_f1_max	conditions
+71.5	<2	1	1.68	1.68	-0.3866	-0.3866	-0.3866	random_early_heads
+71.5	17-41	6	17.87	41.32	+1.6640	-0.0800	+3.3927	ch4_heads;ch3_heads;random_heads;bottom_heads;ch4_heads_random_dir;random_heads_random_dir
+71.5	>110	2	117.61	126.73	+2.9746	+2.9420	+3.0072	sigma_max_among_high_auc;sigma_top20
+136.0	<2	1	1.68	1.68	-1.4302	-1.4302	-1.4302	random_early_heads
+136.0	17-41	6	17.87	41.32	+2.2804	-0.3293	+5.4278	ch4_heads;ch3_heads;random_heads;bottom_heads;ch4_heads_random_dir;random_heads_random_dir
+136.0	>110	2	117.61	126.73	+4.4032	+4.3128	+4.4937	sigma_max_among_high_auc;sigma_top20
+# E3c: 9 个条件（7 已有 + 2 新）× 2 档按 Σσ 分组；组内离散用于判断组间差异是否可分辨

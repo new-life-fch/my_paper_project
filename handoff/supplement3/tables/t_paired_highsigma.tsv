@@ -1,0 +1,16 @@
+model_key	tau	cond_a	cond_b	diff	ci_lo	ci_hi	p	n_query	note
+qwen25_7b_inst	71.5	bottom	sigmamax	+0.4508	-0.7526	+1.6716	0.2236	545	existing scores
+qwen25_7b_inst	71.5	bottom	sigmatop	+0.3856	-0.8116	+1.5800	0.2588	545	existing scores
+qwen25_7b_inst	71.5	sigmamax	sigmatop	-0.0652	-0.2798	+0.0686	0.6826	545	existing scores
+qwen25_7b_inst	71.5	bottom	ch4	+1.2472	-0.1792	+2.7650	0.0438	545	existing scores
+qwen25_7b_inst	71.5	sigmamax	ch4	+0.7964	-0.4112	+2.1064	0.1108	545	existing scores
+qwen25_7b_inst	71.5	bottom	deep	+1.2499	-0.1837	+2.7505	0.0466	545	existing scores
+qwen25_7b_inst	71.5	bottom	mixed	+0.4515	-1.1344	+2.0589	0.2792	545	existing scores
+qwen25_7b_inst	136.0	bottom	sigmamax	+0.9342	-0.6811	+2.5443	0.1178	545	existing scores
+qwen25_7b_inst	136.0	bottom	sigmatop	+1.1150	-0.4556	+2.7038	0.0798	545	existing scores
+qwen25_7b_inst	136.0	sigmamax	sigmatop	+0.1809	-0.2225	+0.6290	0.1966	545	existing scores
+qwen25_7b_inst	136.0	bottom	ch4	+2.3334	+0.5135	+4.1582	0.0036	545	existing scores
+qwen25_7b_inst	136.0	sigmamax	ch4	+1.3992	-0.3352	+3.1177	0.0588	545	existing scores
+qwen25_7b_inst	136.0	bottom	deep	+2.9829	+1.0875	+4.8822	0.0004	545	existing scores
+qwen25_7b_inst	136.0	bottom	mixed	+3.6096	+1.5591	+5.7155	<1e-4	545	existing scores
+# E3a: Qwen2.5-7B-Instruct val 545；配对自助 B=5000，seed=2025；单侧 p=P(diff<=0)；前 10 行为 E3a（已有分数），后 4 行为 E3b 生成后的补充对比
