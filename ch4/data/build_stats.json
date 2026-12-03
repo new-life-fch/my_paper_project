@@ -1,0 +1,50 @@
+{
+  "rows_scanned": 82326,
+  "excluded_ch3_queries": 1500,
+  "candidates": 45373,
+  "drops": {
+    "noise_contains_answer": 14537,
+    "gold_missing_answer": 8858,
+    "not_exactly_one_gold": 10403,
+    "too_few_passages": 1430,
+    "ch3_overlap": 1500,
+    "answer_no_tokens": 154,
+    "no_answer": 71
+  },
+  "splits": {
+    "test": {
+      "n": 3450,
+      "gold_slots": {
+        "0": 690,
+        "1": 690,
+        "2": 690,
+        "3": 690,
+        "4": 690
+      }
+    },
+    "val": {
+      "n": 700,
+      "gold_slots": {
+        "0": 140,
+        "1": 140,
+        "2": 140,
+        "3": 140,
+        "4": 140
+      }
+    },
+    "train": {
+      "n": 4500,
+      "gold_slots": {
+        "0": 900,
+        "1": 900,
+        "2": 900,
+        "3": 900,
+        "4": 900
+      }
+    }
+  },
+  "answer_words": {
+    "mean": 16.92,
+    "median": 14
+  }
+}

@@ -1,0 +1,545 @@
+{"query_id": 78640, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "high-born", "pred_rag": "aristocratic"}
+{"query_id": 78012, "l0": 1, "y": 0, "f1_clean": 0.2963, "f1_rag": 0.3333, "pred_clean": "To become a gazetted officer, you would need to crack the Civil Services Exam conducted by UPSC, have a graduation degre", "pred_rag": "UPSC exams"}
+{"query_id": 100624, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "haberdashery", "pred_rag": "haberdashery items"}
+{"query_id": 36012, "l0": 1, "y": 0, "f1_clean": 0.2857, "f1_rag": 0.1, "pred_clean": "Stress corrosion cracking (SCC) is the growth of crack formation in a corrosive environment, leading to unexpected sudde", "pred_rag": "Stress corrosion cracking (SCC) is the cracking induced from the combined influence of tensile stress and a corrosive en"}
+{"query_id": 100069, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "pickles, catsup, and soft drinks", "pred_rag": "pickles, catsup, and soft drinks"}
+{"query_id": 25693, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$2,500 to $5,000", "pred_rag": "$2,500 to $5,000"}
+{"query_id": 53655, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "methylbenzene", "pred_rag": "methylbenzene"}
+{"query_id": 74797, "l0": 1, "y": 1, "f1_clean": 0.1053, "f1_rag": 0.1111, "pred_clean": "nuts, seeds, acorns, fungus, insects, berries, flowers, tree buds, beech mast, roots, sap tissue, small insects, small b", "pred_rag": "nuts, seeds, fruits, insects, berries, acorns, flowers, tree buds, beech mast, nuts, roots, sap tissue, small insects"}
+{"query_id": 70520, "l0": 1, "y": 1, "f1_clean": 0.8571, "f1_rag": 0.8571, "pred_clean": "Fermilab is America's premier particle physics laboratory", "pred_rag": "Fermilab is America's premier particle physics laboratory"}
+{"query_id": 84060, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "decorative plate", "pred_rag": "decorative plate"}
+{"query_id": 91242, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0769, "pred_clean": "Motto", "pred_rag": "A motto is a short, suggestive expression of a guiding principle or a sentence, phrase, or word that represents the idea"}
+{"query_id": 78903, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.8889, "pred_clean": "unknown", "pred_rag": "obtain a doctoral degree in audiology"}
+{"query_id": 99512, "l0": 1, "y": 1, "f1_clean": 0.5, "f1_rag": 0.2222, "pred_clean": "Ing's daughter, Beauty of Froy, Ing's ride", "pred_rag": "Ing's daughter, Beauty of Froy, Ing's ride, Ing's daughter, Ing's ride, Ing's daughter, Ing's ride, Ing's daughter"}
+{"query_id": 82048, "l0": 1, "y": 1, "f1_clean": 0.3333, "f1_rag": 0.1667, "pred_clean": "shell textures, filtering procedure, pearls", "pred_rag": "shell textures, filtering procedure, siphon, movement, eating raw, shell hardness, size"}
+{"query_id": 70060, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.2857, "pred_clean": "beauty, self aggrandisement", "pred_rag": "beauty, self aggrandisement, pride, destruction, resurrection, immortality, good luck, love cure, celestial Phoenix bird"}
+{"query_id": 49286, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Maryland and Pennsylvania", "pred_rag": "Virginia and the New England settlements"}
+{"query_id": 97947, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 61383, "l0": 1, "y": 1, "f1_clean": 0.1176, "f1_rag": 0.1176, "pred_clean": "Alprostadil is a type of medicine that causes blood vessels to expand, increasing blood flow throughout the body", "pred_rag": "Alprostadil is a type of medicine that causes blood vessels to expand, increasing blood flow throughout the body"}
+{"query_id": 80660, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "50-60", "pred_rag": "60 years"}
+{"query_id": 49176, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Insulin and glucagon", "pred_rag": "glucagon and insulin"}
+{"query_id": 59239, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "$100 to $500", "pred_rag": "$300 – $500"}
+{"query_id": 21814, "l0": 1, "y": 1, "f1_clean": 0.5, "f1_rag": 0.75, "pred_clean": "Spring festival, festival of colours or festival of love", "pred_rag": "Festival of colors and love"}
+{"query_id": 85651, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "6 years", "pred_rag": "6 years"}
+{"query_id": 98863, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "grains, legumes, tubers", "pred_rag": "grains, legumes, tubers"}
+{"query_id": 50193, "l0": 1, "y": 0, "f1_clean": 0.3, "f1_rag": 0.125, "pred_clean": "Pterostilbene is a derivative of Resveratrol, commonly found in blueberries and grapes, used in Ayurvedic medicine, and ", "pred_rag": "Pterostilbene is a phytonutrient found in certain berries, especially blueberries, and is related to resveratrol"}
+{"query_id": 25200, "l0": 1, "y": 0, "f1_clean": 0.2667, "f1_rag": 0.5, "pred_clean": "314 calories for the classic buttermilk waffle and 384 calories for the chocolate chip waffle", "pred_rag": "303 calories"}
+{"query_id": 28339, "l0": 1, "y": 0, "f1_clean": 0.7692, "f1_rag": 0.3077, "pred_clean": "$1-$4 per inch of stump diameter", "pred_rag": "$3 to $5.50 per inch, with a minimum fee of $45 to $90, and additional charges for large roots, distance"}
+{"query_id": 73353, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.75, "pred_clean": "4 to 21 days", "pred_rag": "4 to 12 days"}
+{"query_id": 70202, "l0": 1, "y": 0, "f1_clean": 0.2857, "f1_rag": 0.0, "pred_clean": "NAC has been used since the mid 90’s for treating neurodegenerative conditions and in upper respiratory combination drug", "pred_rag": "N-acetylcysteine (NAC) is commonly used for lung infections and sputum (phlegm and mucus) clearance, as"}
+{"query_id": 70944, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 58173, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Poland", "pred_rag": "Poland"}
+{"query_id": 29498, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$300 to $1,000", "pred_rag": "$300 to $1,000"}
+{"query_id": 72329, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "procedure", "pred_rag": "procedure"}
+{"query_id": 61652, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "bacterial infection", "pred_rag": "Bacteria"}
+{"query_id": 101357, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 1.0, "pred_clean": "unknown", "pred_rag": "northern Melbourne, Victoria, Australia"}
+{"query_id": 30212, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "one to two hours", "pred_rag": "1 to 2 hours"}
+{"query_id": 32033, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$47,900", "pred_rag": "$68,000"}
+{"query_id": 25829, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$37,170", "pred_rag": "$37,170"}
+{"query_id": 70268, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "$2,745 to $4,825 a month", "pred_rag": "$21,065 – $31,598"}
+{"query_id": 32920, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Caliban is a main male character in Showtime TV show Penny Dreadful", "pred_rag": "Caliban"}
+{"query_id": 29107, "l0": 1, "y": 0, "f1_clean": 0.4, "f1_rag": 0.0, "pred_clean": "Down's syndrome, Edward's syndrome, Patau syndrome, Cri du chat syndrome", "pred_rag": "unknown"}
+{"query_id": 68916, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Defender of men, helper", "pred_rag": "Defender of men, helper"}
+{"query_id": 67306, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 48006, "l0": 1, "y": 1, "f1_clean": 0.2727, "f1_rag": 0.2727, "pred_clean": "Mid-Atlantic ridge, Red Sea Rift, Baikal Rift Zone, East African Rift, East Pacific Rise, Gakkel Ridge, Galapagos Rise", "pred_rag": "Mid-Atlantic ridge, Red Sea Rift, Baikal Rift Zone, East African Rift, East Pacific Rise, Gakkel Ridge, Galapagos Rise"}
+{"query_id": 46834, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$59,000", "pred_rag": "$76,793 per year"}
+{"query_id": 48432, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Energy production", "pred_rag": "energy production"}
+{"query_id": 49313, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "5 to 20 days", "pred_rag": "5 to 20 days"}
+{"query_id": 64096, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "soapnut", "pred_rag": "soapnut"}
+{"query_id": 31513, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8, "pred_clean": "Sidney Crosby's skating coach", "pred_rag": "Power Skating Coach"}
+{"query_id": 84507, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$3527.00", "pred_rag": "$3527.00"}
+{"query_id": 94203, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "encrypted or encoded information", "pred_rag": "encrypted text"}
+{"query_id": 71111, "l0": 1, "y": 0, "f1_clean": 0.2857, "f1_rag": 0.0, "pred_clean": "smoking, asthma, allergies, bronchitis, and colds", "pred_rag": "Viral illnesses, infections, chronic lung disease, and irritants like smoke or dust can cause a hacking cough"}
+{"query_id": 61612, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Membrane lining the hoof", "pred_rag": "laminae"}
+{"query_id": 73345, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Methylglyoxal", "pred_rag": "Methylglyoxal"}
+{"query_id": 45203, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$7 to $10 per foot", "pred_rag": "$7 to $10 per foot"}
+{"query_id": 54686, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Emory, Texas is located at the junction of U.S", "pred_rag": "Emory, Texas is located at the junction of U.S"}
+{"query_id": 99173, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.3333, "pred_clean": "concentric and eccentric contractions", "pred_rag": "Dynamic contractions/Isotonic contractions"}
+{"query_id": 34533, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.3333, "pred_clean": "$1,700 to $10,000 per year", "pred_rag": "$3,000 - $5,000 a year"}
+{"query_id": 38711, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.5, "pred_clean": "Melancholic Depression", "pred_rag": "Melancholic Depression"}
+{"query_id": 36761, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "near ponds and lakes", "pred_rag": "near ponds and lakes"}
+{"query_id": 31719, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$18.56", "pred_rag": "$18.56"}
+{"query_id": 68392, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.3333, "pred_clean": "unknown", "pred_rag": "10 minutes"}
+{"query_id": 56404, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Portside Wharf", "pred_rag": "Portside Wharf"}
+{"query_id": 82819, "l0": 1, "y": 1, "f1_clean": 0.8571, "f1_rag": 0.75, "pred_clean": "directly proportional to the average kinetic energy of the particles", "pred_rag": "directly proportional to the average kinetic energy of the particles of the substance"}
+{"query_id": 97435, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "runny", "pred_rag": "Shield volcanoes"}
+{"query_id": 85145, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "10 to 14 days", "pred_rag": "10 to 14 days"}
+{"query_id": 34758, "l0": 1, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.5, "pred_clean": "eukaryotic, multicellular, heterotrophic, lack cell wall, depend on other organisms for food, ingest and digest food, st", "pred_rag": "multicellular"}
+{"query_id": 70181, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 101931, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "John Joseph Hall", "pred_rag": "unknown"}
+{"query_id": 92736, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Double-strand break repair (DSBR) and synthesis-dependent strand annealing (SDSA)", "pred_rag": "precise or imprecise"}
+{"query_id": 99034, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "Asia", "pred_rag": "Central Asia"}
+{"query_id": 79596, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Selenium RC", "pred_rag": "Selenium RC"}
+{"query_id": 22237, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 64866, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "50", "pred_rag": "70 1/2"}
+{"query_id": 81145, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.2, "pred_clean": "Education/Training Requirements", "pred_rag": "education requirements, examination requirements, and meet education requirements"}
+{"query_id": 56951, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.1667, "pred_clean": "atmospheric phenomenon", "pred_rag": "atmospheric moisture or dust or smoke that causes reduced visibility"}
+{"query_id": 56537, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 35044, "l0": 0, "y": 0, "f1_clean": 0.3636, "f1_rag": 0.3333, "pred_clean": "10-11 for girls, 11-12 for boys", "pred_rag": "10-17 years"}
+{"query_id": 59085, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "2.86% increase", "pred_rag": "increasing"}
+{"query_id": 76827, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.3636, "pred_clean": "$500 to $10,000", "pred_rag": "$50,000.00 to $100,000.00"}
+{"query_id": 41972, "l0": 0, "y": 0, "f1_clean": 0.1538, "f1_rag": 0.0, "pred_clean": "to communicate with a person by exchange of letters", "pred_rag": "communication by letters"}
+{"query_id": 32407, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Schistosomiasis", "pred_rag": "Schistosomiasis"}
+{"query_id": 50113, "l0": 1, "y": 0, "f1_clean": 0.5, "f1_rag": 0.0, "pred_clean": "Yes, you can obtain old records of text messages using AT&T Messages Backup & Sync", "pred_rag": "unknown"}
+{"query_id": 20414, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Estaban Weaver", "pred_rag": "documentary"}
+{"query_id": 66622, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "Baffin Island, Nunavut, Canada", "pred_rag": "Nunavut"}
+{"query_id": 84192, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "1-866-888-2402", "pred_rag": "1-866-888-2402"}
+{"query_id": 35544, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 1.0, "pred_clean": "inside out", "pred_rag": "Wash inside out"}
+{"query_id": 40778, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "4693.8 miles", "pred_rag": "4693.8 miles"}
+{"query_id": 61078, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Belgian", "pred_rag": "Belgium"}
+{"query_id": 70230, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "North America, Europe, Asia, North Africa", "pred_rag": "North America, Europe, Asia, North Africa, and North America"}
+{"query_id": 29110, "l0": 1, "y": 1, "f1_clean": 0.8571, "f1_rag": 1.0, "pred_clean": "Gonadotropin-releasing hormone (GnRH)", "pred_rag": "GnRH"}
+{"query_id": 95778, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "tropics", "pred_rag": "tropics"}
+{"query_id": 93169, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Yes", "pred_rag": "yes"}
+{"query_id": 26209, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.8, "pred_clean": "the second compartment of the stomach of a ruminant", "pred_rag": "second compartment of the stomach of a ruminant"}
+{"query_id": 19847, "l0": 1, "y": 1, "f1_clean": 0.5714, "f1_rag": 0.5714, "pred_clean": "Green or Dark Yellow Phlegm", "pred_rag": "Green or Dark Yellow Phlegm"}
+{"query_id": 46838, "l0": 1, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.0, "pred_clean": "1  dream-like feeling; 2  blurred vision, double vision; 3  mild dizziness, drowsiness; 4  nausea", "pred_rag": "unknown"}
+{"query_id": 67546, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "$1500.00 to $5500.00"}
+{"query_id": 60975, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "45", "pred_rag": "2.67"}
+{"query_id": 35658, "l0": 1, "y": 0, "f1_clean": 0.2857, "f1_rag": 0.2857, "pred_clean": "insulin injections, monitoring blood sugar levels, healthy diet, regular physical activity, exercise", "pred_rag": "insulin, exercise, and a diabetic diet"}
+{"query_id": 47866, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "yes", "pred_rag": "yes"}
+{"query_id": 24759, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$55-$95", "pred_rag": "$15 for concession card holders and $25 for non-concession card holders"}
+{"query_id": 44619, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.5714, "pred_clean": "Get away", "pred_rag": "Leave the area if you can"}
+{"query_id": 57948, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "15-30 minutes", "pred_rag": "15-45 minutes"}
+{"query_id": 60766, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 91118, "l0": 0, "y": 1, "f1_clean": 0.6667, "f1_rag": 1.0, "pred_clean": "June to August", "pred_rag": "June to early December"}
+{"query_id": 96622, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$1.1 million", "pred_rag": "$1.1 million"}
+{"query_id": 79456, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.4, "pred_clean": "2", "pred_rag": "3-4 days"}
+{"query_id": 34792, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "021-68347575/021-32531090", "pred_rag": "021-68347575/021-32531090"}
+{"query_id": 35659, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "ABAB CDCD EFEF GG", "pred_rag": "ABAB CDCD EFEF GG"}
+{"query_id": 69731, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "harmful", "pred_rag": "affects the environment"}
+{"query_id": 39932, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 33232, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.5, "pred_clean": "SLES", "pred_rag": "SLES is an anionic detergent and surfactant found in many personal care products"}
+{"query_id": 97074, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.4, "pred_clean": "over one to one and a half weeks", "pred_rag": "three to five weeks"}
+{"query_id": 89521, "l0": 1, "y": 1, "f1_clean": 0.2857, "f1_rag": 0.25, "pred_clean": "Duchenne muscular dystrophy (DMD) is a recessive X-linked form of muscular dystrophy, affecting around 1 in 3,600", "pred_rag": "Duchenne muscular dystrophy is a genetic condition that causes muscle weakness, mainly in the proximal muscles, and affe"}
+{"query_id": 69049, "l0": 1, "y": 1, "f1_clean": 0.4, "f1_rag": 0.4, "pred_clean": "1/3 teaspoon SteviaClear Liquid for every 1/4 cup of honey", "pred_rag": "1/3 teaspoon SteviaClear Liquid for every 1/4 cup of honey"}
+{"query_id": 82873, "l0": 1, "y": 1, "f1_clean": 0.7619, "f1_rag": 0.8, "pred_clean": "The rate charged by banks to their most creditworthy customers for loans", "pred_rag": "The interest rate charged by banks to their most creditworthy customers"}
+{"query_id": 100051, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Jon Bon Jovi", "pred_rag": "Jon Bon Jovi"}
+{"query_id": 19768, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "203 seconds", "pred_rag": "203 seconds"}
+{"query_id": 29658, "l0": 1, "y": 0, "f1_clean": 0.5, "f1_rag": 0.3333, "pred_clean": "Strenuous physical activity causes microscopic tears in muscle tissue", "pred_rag": "Exercise-induced muscle damage"}
+{"query_id": 81126, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$2,100 to $7,000", "pred_rag": "$2,100 to $7,000"}
+{"query_id": 24797, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$700-$1,300", "pred_rag": "$700-$1,300"}
+{"query_id": 92767, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.2857, "pred_clean": "67 million miles (108 million km)", "pred_rag": "26,027,626 miles"}
+{"query_id": 83503, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "August 15th 1947", "pred_rag": "August 15, 1947"}
+{"query_id": 52482, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$45,478", "pred_rag": "$45,478"}
+{"query_id": 24192, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "elevated RDW", "pred_rag": "elevated"}
+{"query_id": 80638, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.6667, "pred_clean": "protected", "pred_rag": "native wildlife"}
+{"query_id": 59526, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "inflammation", "pred_rag": "inflammation"}
+{"query_id": 35143, "l0": 1, "y": 0, "f1_clean": 0.5333, "f1_rag": 0.5, "pred_clean": "used to treat knee pain in patients with joint inflammation (osteoarthritis)", "pred_rag": "Osteoarthritis"}
+{"query_id": 99139, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Novavax", "pred_rag": "GlaxoSmithKline"}
+{"query_id": 71231, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.1667, "pred_clean": "exchange of gases", "pred_rag": "Supply oxygen to the body tissues and remove waste gases"}
+{"query_id": 79043, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.0, "pred_clean": "Verse play", "pred_rag": "verse"}
+{"query_id": 80284, "l0": 1, "y": 0, "f1_clean": 0.6364, "f1_rag": 0.0, "pred_clean": "The central dogma of molecular biology is an explanation of the flow of genetic information within a biological system", "pred_rag": "DNA → RNA → protein"}
+{"query_id": 39770, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "5v5 format", "pred_rag": "Dominion"}
+{"query_id": 30950, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "unsubscribe", "pred_rag": "unsubscribe"}
+{"query_id": 34156, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Lochaber area", "pred_rag": "Fort William"}
+{"query_id": 52485, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "-28 degrees Celsius", "pred_rag": "-28 degrees Celsius"}
+{"query_id": 74882, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.25, "pred_clean": "unknown", "pred_rag": "$100 to $300 per hour"}
+{"query_id": 64563, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Flexible schedules", "pred_rag": "flexible schedules"}
+{"query_id": 20475, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 77998, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.125, "pred_clean": "unknown", "pred_rag": "Glucuronolactone is a naturally occurring compound that is essential for nearly all connective tissues in the body"}
+{"query_id": 49719, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "wired remote communication interface", "pred_rag": "wired remote communication interface"}
+{"query_id": 98276, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "minus 234 degrees Fahrenheit (minus 145 degrees Celsius)", "pred_rag": "-145C (-230F)"}
+{"query_id": 100483, "l0": 1, "y": 0, "f1_clean": 0.2609, "f1_rag": 0.3333, "pred_clean": "11-21 days after the first day of your last menstrual period (LMP) or 12-16 days from when you expect", "pred_rag": "12-16 days"}
+{"query_id": 66623, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 60758, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Namibia is best known for its diverse landscapes, including the Namib Desert, the Skeleton Coast, and the Etosha Nationa", "pred_rag": "Namibia is best known for its diverse landscapes, including the Namib Desert, the Skeleton Coast, and the Etosha Nationa"}
+{"query_id": 56559, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 100045, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "PNF stretching", "pred_rag": "PNF stretching"}
+{"query_id": 20699, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "midspring into fall", "pred_rag": "Spring"}
+{"query_id": 61041, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "70 to 130 mg/dL", "pred_rag": "70 to 130 mg/dL"}
+{"query_id": 54601, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 1.0, "pred_clean": "Sinking Spring Farm", "pred_rag": "Kentucky"}
+{"query_id": 70760, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "rest", "pred_rag": "unknown"}
+{"query_id": 77688, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "biotechnology company", "pred_rag": "biotechnology company"}
+{"query_id": 47459, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "1988", "pred_rag": "1988"}
+{"query_id": 59461, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "positive feedback mechanism", "pred_rag": "positive feedback mechanism"}
+{"query_id": 97346, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "nucleotides", "pred_rag": "nucleotides"}
+{"query_id": 19836, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8571, "pred_clean": "Sed rate", "pred_rag": "Erythrocyte Sedimentation Rate (ESR)"}
+{"query_id": 57562, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.1818, "pred_clean": "coniferous forests", "pred_rag": "North America, Eurasia, Africa, and the Japanese archipelago"}
+{"query_id": 31379, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "bitumen-backed membrane", "pred_rag": "modified bitumen"}
+{"query_id": 42872, "l0": 1, "y": 1, "f1_clean": 0.4615, "f1_rag": 1.0, "pred_clean": "$1000 to set up and less than $600 for materials", "pred_rag": "$600"}
+{"query_id": 90774, "l0": 1, "y": 1, "f1_clean": 0.7273, "f1_rag": 1.0, "pred_clean": "Alwar District in the Indian state of Rajasthan", "pred_rag": "Rajasthan"}
+{"query_id": 33454, "l0": 1, "y": 0, "f1_clean": 0.5, "f1_rag": 0.4, "pred_clean": "Agonist & Antagonists pairs to move the eyeball", "pred_rag": "control eye movement"}
+{"query_id": 31706, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "10 to 14 days", "pred_rag": "10 to 14 days"}
+{"query_id": 38416, "l0": 1, "y": 1, "f1_clean": 0.1538, "f1_rag": 0.1538, "pred_clean": "Lymphatic drainage is a technique developed in Germany for treatment of lymphedema, an accumulation of fluid that can oc", "pred_rag": "Lymphatic drainage is a technique developed in Germany for treatment of lymphedema, an accumulation of fluid that can oc"}
+{"query_id": 45644, "l0": 1, "y": 1, "f1_clean": 0.3704, "f1_rag": 0.3571, "pred_clean": "57.5 cents per mile for business, 23 cents per mile for medical or moving, 14 cents per mile for charitable service", "pred_rag": "57.5 cents per mile for business miles, 23 cents per mile for medical or moving miles, and 14 cents per mile driven"}
+{"query_id": 28220, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "more than three weeks", "pred_rag": "30-40 days"}
+{"query_id": 87169, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "8pm to 7am", "pred_rag": "8pm to 7am"}
+{"query_id": 81466, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.2, "pred_clean": "unknown", "pred_rag": "$10.50 per foot"}
+{"query_id": 89795, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "English origin", "pred_rag": "English origin"}
+{"query_id": 72236, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8, "pred_clean": "$125-$190", "pred_rag": "$125 to $190"}
+{"query_id": 32510, "l0": 1, "y": 0, "f1_clean": 0.4348, "f1_rag": 0.25, "pred_clean": "Infinite impulse response (IIR) filters are the most efficient type of filter to implement in DSP (digital signal proces", "pred_rag": "Infinite Impulse Response (IIR) filter"}
+{"query_id": 21812, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "sea salt", "pred_rag": "Unrefined salt"}
+{"query_id": 95695, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "additional liability coverage", "pred_rag": "liability insurance"}
+{"query_id": 31420, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "100", "pred_rag": "100"}
+{"query_id": 20004, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "one to three years", "pred_rag": "1-3 years"}
+{"query_id": 32908, "l0": 1, "y": 0, "f1_clean": 0.0667, "f1_rag": 0.0, "pred_clean": "Sport Psychology is a proficiency that uses psychological knowledge and skills to address optimal performance and well-b", "pred_rag": "A sub-field of performance psychology"}
+{"query_id": 79875, "l0": 1, "y": 1, "f1_clean": 0.1905, "f1_rag": 0.1818, "pred_clean": "Otezla is a prescription medicine approved for the treatment of patients with moderate to severe plaque psoriasis and ac", "pred_rag": "Otezla (apremilast) is a prescription medicine used to treat adult patients with active psoriatic arthritis and moderate"}
+{"query_id": 42538, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Instant Messaging computer program", "pred_rag": "Instant messaging computer program"}
+{"query_id": 49212, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "4th Generation", "pred_rag": "5"}
+{"query_id": 72059, "l0": 1, "y": 0, "f1_clean": 0.8333, "f1_rag": 0.2857, "pred_clean": "easy to install and wire, better performance", "pred_rag": "The advantages of a star topology include ease of installation and wiring, better performance, and point-to-point connec"}
+{"query_id": 61598, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$60,000", "pred_rag": "$60,000"}
+{"query_id": 66643, "l0": 0, "y": 1, "f1_clean": 0.5, "f1_rag": 1.0, "pred_clean": "fiber", "pred_rag": "wheat dextrin"}
+{"query_id": 99892, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 53969, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "10 years", "pred_rag": "10 years"}
+{"query_id": 77200, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.1053, "pred_clean": "Mucormycosis", "pred_rag": "Mucormycosis is an aggressive, opportunistic fungal infection that affects various parts of the body, including the sinu"}
+{"query_id": 24601, "l0": 0, "y": 0, "f1_clean": 0.1111, "f1_rag": 0.08, "pred_clean": "Glycolysis is the first phase of most carbohydrate catabolism, breaking down larger molecules into smaller ones", "pred_rag": "Glycolysis is the first stage of cellular respiration, where glucose is broken down into pyruvate, releasing energy in t"}
+{"query_id": 27038, "l0": 1, "y": 1, "f1_clean": 0.2667, "f1_rag": 0.2667, "pred_clean": "$419 for one posting, $340 for 10 postings, $290 for 20 postings", "pred_rag": "$419 for one posting, $340 for 10 postings, $290 for 20 postings"}
+{"query_id": 64708, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "2,029 feet", "pred_rag": "unknown"}
+{"query_id": 23375, "l0": 0, "y": 0, "f1_clean": 0.2667, "f1_rag": 0.0, "pred_clean": "$26 to $80 for elementary grades, $52 to $60 for middle school", "pred_rag": "$669.28"}
+{"query_id": 87108, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.4615, "pred_clean": "Master's degree", "pred_rag": "Master's Degree (2 to 3 years of graduate school)"}
+{"query_id": 31680, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "noble", "pred_rag": "complete ruler"}
+{"query_id": 98401, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "213 mg", "pred_rag": "186 mg"}
+{"query_id": 86927, "l0": 1, "y": 1, "f1_clean": 0.3846, "f1_rag": 1.0, "pred_clean": "Pesach, or Passover, is a major holiday in Jewish tradition, and is one of the three pilgrimage holidays, along with Suk", "pred_rag": "Passover"}
+{"query_id": 24613, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Kiri-bass", "pred_rag": "Kiri-bass"}
+{"query_id": 66822, "l0": 1, "y": 1, "f1_clean": 0.4, "f1_rag": 0.4, "pred_clean": "Spindle fibers are aggregates of microtubules that move chromosomes during cell division", "pred_rag": "spindle fibers are aggregates of microtubules that move chromosomes during cell division"}
+{"query_id": 77014, "l0": 1, "y": 0, "f1_clean": 0.2, "f1_rag": 0.0, "pred_clean": "red meat, whole milk, whole-milk dairy foods, cheese, coconut oil, commercially prepared baked goods and other foods", "pred_rag": "animal sources"}
+{"query_id": 31564, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.8571, "pred_clean": "unknown", "pred_rag": "Chromosomes, Nuclear pores"}
+{"query_id": 68901, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$2,750 to $11,667", "pred_rag": "$2,750 to $11,667"}
+{"query_id": 22998, "l0": 1, "y": 1, "f1_clean": 0.5714, "f1_rag": 1.0, "pred_clean": "natural oil or frizz cream", "pred_rag": "frizz cream"}
+{"query_id": 33388, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$50 to $60", "pred_rag": "$50 to $60"}
+{"query_id": 86733, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "Paul Morphy, Garry Kasparov", "pred_rag": "unknown"}
+{"query_id": 87683, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.1818, "pred_clean": "$150-$600", "pred_rag": "$80 to $150 for a toilet installation and you might also have to pay a fee to dispose of the old toilet"}
+{"query_id": 96483, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "replication fork", "pred_rag": "replication fork"}
+{"query_id": 45337, "l0": 1, "y": 1, "f1_clean": 0.1429, "f1_rag": 1.0, "pred_clean": "liqueur flavored with the dried peel of the laraha citrus, fruit grown on the island Of", "pred_rag": "Liqueur"}
+{"query_id": 88180, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Thursday", "pred_rag": "Thursday"}
+{"query_id": 51496, "l0": 0, "y": 1, "f1_clean": 0.6667, "f1_rag": 1.0, "pred_clean": "$4,500", "pred_rag": "$3,900 to $4,500"}
+{"query_id": 45029, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.0, "pred_clean": "$2,400", "pred_rag": "unknown"}
+{"query_id": 77207, "l0": 1, "y": 1, "f1_clean": 0.8571, "f1_rag": 1.0, "pred_clean": "non-volatile memory", "pred_rag": "Non-Volatile Memory Express"}
+{"query_id": 77921, "l0": 0, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.3333, "pred_clean": "four years", "pred_rag": "four years"}
+{"query_id": 72409, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.1667, "pred_clean": "neural pathway", "pred_rag": "the complete nervous path involved in a reflex"}
+{"query_id": 61414, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.2222, "pred_clean": "cleaning wounds, disinfecting products, topical antiseptic, washing hands", "pred_rag": "cleaning, disinfecting, and antiseptic purposes"}
+{"query_id": 74949, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.0, "pred_clean": "1500 feet", "pred_rag": "400 PSI"}
+{"query_id": 57051, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5714, "pred_clean": "light or delicate", "pred_rag": "light or careless quality"}
+{"query_id": 87190, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8, "pred_clean": "Brisbane, Queensland, Australia", "pred_rag": "Enoggera, Queensland, Australia"}
+{"query_id": 63403, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 63576, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.625, "pred_clean": "Fireball Cinnamon Whisky", "pred_rag": "Fireball is a cinnamon-flavored whisky-based liqueur produced by the Sazerac Company"}
+{"query_id": 46191, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.5455, "pred_clean": "genetic defect", "pred_rag": "genetic mutation in the HEXA gene on chromosome 15"}
+{"query_id": 19908, "l0": 0, "y": 1, "f1_clean": 0.3333, "f1_rag": 1.0, "pred_clean": "aldehydes and ketones are simple compounds that contain a carbonyl group (a carbon-oxygen double bond)", "pred_rag": "Organic compounds with a carbonyl group"}
+{"query_id": 76065, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$64,450 a year", "pred_rag": "$64,450 a year"}
+{"query_id": 92559, "l0": 1, "y": 1, "f1_clean": 0.8333, "f1_rag": 0.4167, "pred_clean": "continuous outflow or leak of potassium ions", "pred_rag": "rounded, smaller than contractile fibres, large nuclei, continuous outflow or leak of potassium ions, spontaneously depo"}
+{"query_id": 54695, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Heredity", "pred_rag": "Heredity"}
+{"query_id": 78332, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "fish", "pred_rag": "fish"}
+{"query_id": 20534, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 72795, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$130 to $230", "pred_rag": "$205"}
+{"query_id": 58501, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.1818, "pred_clean": "1.5-2 hour nap", "pred_rag": "rest or jog easily both before and after"}
+{"query_id": 49689, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "in a covered and airtight container", "pred_rag": "in a sealed, airtight container"}
+{"query_id": 65434, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "Native", "pred_rag": "Native"}
+{"query_id": 96321, "l0": 1, "y": 0, "f1_clean": 0.8, "f1_rag": 0.0909, "pred_clean": "at the base of the throat", "pred_rag": "The thyroid is located in the front of the neck just below the Adam's apple and above the clavicle (collarbone)"}
+{"query_id": 31425, "l0": 1, "y": 1, "f1_clean": 0.2857, "f1_rag": 0.5, "pred_clean": "Measles is a highly contagious infection caused by the measles virus, characterized by fever, cough, runny nose, and red", "pred_rag": "Measles is a highly contagious infection caused by the measles virus"}
+{"query_id": 65925, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Pacific Ocean", "pred_rag": "Pacific Ocean"}
+{"query_id": 91835, "l0": 0, "y": 0, "f1_clean": 0.1667, "f1_rag": 0.0909, "pred_clean": "A colorimeter is a device that uses a light source, a color-changing reagent, and a light detector to determine the conc", "pred_rag": "a measuring instrument used in colorimetric analysis to determine the quantity of a substance from the color it yields w"}
+{"query_id": 40649, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "50 mg once daily", "pred_rag": "50 mg daily"}
+{"query_id": 39578, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.25, "pred_clean": "2 percent more protein and more calcium content", "pred_rag": "15 to 18 percent"}
+{"query_id": 94453, "l0": 1, "y": 1, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "in the mitochondria", "pred_rag": "in the mitochondria"}
+{"query_id": 97938, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0952, "pred_clean": "Excess Tearing", "pred_rag": "Excessive tearing, blocked tear ducts, eye diseases, parasites, bacterial infections, allergies, abnormally shaped eyes,"}
+{"query_id": 86436, "l0": 1, "y": 1, "f1_clean": 0.7273, "f1_rag": 0.6667, "pred_clean": "To identify personal qualities required for the post", "pred_rag": "To identify personal qualities required for the job role"}
+{"query_id": 24633, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$83,030", "pred_rag": "$83,030"}
+{"query_id": 95849, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "list open files", "pred_rag": "list open files"}
+{"query_id": 28647, "l0": 1, "y": 0, "f1_clean": 0.2857, "f1_rag": 0.0, "pred_clean": "A boilermaker is a trained craftsman who produces steel fabrications from plates and sections", "pred_rag": "Boilermaker"}
+{"query_id": 38321, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8, "pred_clean": "25–30 grams", "pred_rag": "30 grams"}
+{"query_id": 57826, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "measures of spread", "pred_rag": "unknown"}
+{"query_id": 28969, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$43.08", "pred_rag": "$43.08"}
+{"query_id": 80574, "l0": 1, "y": 1, "f1_clean": 0.6667, "f1_rag": 1.0, "pred_clean": "104-118 °Fahrenheit (40-49 °C)", "pred_rag": "40 °C (104 °F)"}
+{"query_id": 58844, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "$248,607"}
+{"query_id": 77526, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "RM 23,532 per year", "pred_rag": "RM 23,532 per year"}
+{"query_id": 58919, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Nereocystis luetkeana", "pred_rag": "Nereocystis luetkeana"}
+{"query_id": 35976, "l0": 0, "y": 1, "f1_clean": 0.5, "f1_rag": 0.8, "pred_clean": "2 minutes", "pred_rag": "9-10 minutes"}
+{"query_id": 66454, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Step 4", "pred_rag": "Step 4"}
+{"query_id": 24517, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 89905, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 1.0, "pred_clean": "Streptococcus equi var", "pred_rag": "Strangles"}
+{"query_id": 68778, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "10-14 g/dL", "pred_rag": "10-14 g/dL"}
+{"query_id": 78357, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "SYAH", "pred_rag": "SYAH"}
+{"query_id": 86233, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.1538, "pred_clean": "sourdough", "pred_rag": "a mixture of sourdough starter, plus flour, plus water (and sometimes plus salt)"}
+{"query_id": 63746, "l0": 1, "y": 0, "f1_clean": 0.7273, "f1_rag": 0.6667, "pred_clean": "September 19–20, 1863, Tennessee and Georgia", "pred_rag": "September 18-20, 1863, Tennessee"}
+{"query_id": 31415, "l0": 1, "y": 0, "f1_clean": 0.8889, "f1_rag": 0.0, "pred_clean": "parts per thousand (ppt or)", "pred_rag": "with a refractometer"}
+{"query_id": 31661, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "permissible", "pred_rag": "permissible"}
+{"query_id": 95170, "l0": 0, "y": 0, "f1_clean": 0.4, "f1_rag": 0.0, "pred_clean": "40 km", "pred_rag": "60.6% SiO2 and 4.7% MgO"}
+{"query_id": 28438, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "ballad", "pred_rag": "ballad"}
+{"query_id": 29083, "l0": 0, "y": 0, "f1_clean": 0.75, "f1_rag": 0.0, "pred_clean": "A person specifically dedicated to God or to God's service", "pred_rag": "Oblate"}
+{"query_id": 82944, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "0.5 and 2.0", "pred_rag": "0.5 to 2.0"}
+{"query_id": 47899, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 45478, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "strategic importance", "pred_rag": "First American victory and morale boost"}
+{"query_id": 93495, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.5556, "pred_clean": "$34,000", "pred_rag": "$34,000 (ALL US, Nationwide Averages), Salary Range: $32,000 to $40,00"}
+{"query_id": 49580, "l0": 0, "y": 1, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "BNP", "pred_rag": "B-type natriuretic peptide (BNP) Blood Test"}
+{"query_id": 39489, "l0": 1, "y": 0, "f1_clean": 0.7, "f1_rag": 0.5, "pred_clean": "120 mg/dl (6.6 mmol/L) one or two hours after a meal", "pred_rag": "70 to 100 mg/dL"}
+{"query_id": 69418, "l0": 1, "y": 1, "f1_clean": 0.5, "f1_rag": 0.5, "pred_clean": "MCH blood test", "pred_rag": "MCH blood test"}
+{"query_id": 70493, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.4286, "pred_clean": "protect the brain and head, and supports facial structures", "pred_rag": "encloses the brain and protects the organs of sight, hearing and balance"}
+{"query_id": 25296, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.2, "pred_clean": "surgical procedure", "pred_rag": "Colpopexy is a surgical procedure used to reposition a woman's vagina that has moved from its correct physical location"}
+{"query_id": 48627, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.8, "pred_clean": "Quantity Surveyor", "pred_rag": "Quantity Surveyor"}
+{"query_id": 51213, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "per game", "pred_rag": "per game"}
+{"query_id": 37311, "l0": 1, "y": 1, "f1_clean": 0.8571, "f1_rag": 0.8571, "pred_clean": "Platform as a Service (PaaS)", "pred_rag": "Platform as a Service (PaaS)"}
+{"query_id": 87001, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "3-4 weeks", "pred_rag": "3-4 weeks"}
+{"query_id": 74784, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$75", "pred_rag": "$75"}
+{"query_id": 84496, "l0": 0, "y": 1, "f1_clean": 0.381, "f1_rag": 0.4, "pred_clean": "severe nausea, sudden vomiting, retching, heaving or gagging, lack of appetite, abdominal pain, diarrhea, fever, dizzine", "pred_rag": "severe nausea and vomiting, retching, heaving or gagging, lack of appetite, abdominal pain, diarrhea, fever, dizziness"}
+{"query_id": 37383, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.5714, "pred_clean": "scripter", "pred_rag": "a person who writes scripts for films, plays, or television dramas"}
+{"query_id": 80831, "l0": 1, "y": 0, "f1_clean": 0.1667, "f1_rag": 0.0, "pred_clean": "Giraffes, zebras, buffaloes, kangaroos, mice, moles, gophers, ground squirrels, snakes, worms", "pred_rag": "bison, pronghorn, pocket gophers, prairie dogs, wolves, coyotes, swift foxes, badgers, black-footed fer"}
+{"query_id": 81051, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.4, "pred_clean": "to attract and mate with as many peahens as possible", "pred_rag": "Attracting a Mate"}
+{"query_id": 34448, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "62.49°F", "pred_rag": "62.49°F"}
+{"query_id": 72692, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "NetBIOS Gateway", "pred_rag": "RDP (Remote Desktop Protocol)"}
+{"query_id": 65279, "l0": 0, "y": 0, "f1_clean": 0.1667, "f1_rag": 0.0, "pred_clean": "Derived from the Brittish Nottinghamshire place name of Annesley", "pred_rag": "only hermitage wood or clearing"}
+{"query_id": 35957, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Wiltshire, England", "pred_rag": "Wiltshire, England"}
+{"query_id": 45778, "l0": 1, "y": 0, "f1_clean": 0.8571, "f1_rag": 0.0909, "pred_clean": "Bacterial vaginosis or BV", "pred_rag": "Gardnerella vaginalis infection is a bacterial infection of the female genital tract, often causing a malodorous, nonirr"}
+{"query_id": 73729, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.8, "pred_clean": "inferior vena cava", "pred_rag": "inferior vena cava"}
+{"query_id": 46713, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.2857, "pred_clean": "unknown", "pred_rag": "10 days to 2 weeks"}
+{"query_id": 37443, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0909, "pred_clean": "pumps blood", "pred_rag": "Cardiac muscle is responsible for contracting the heart and propelling blood from the atria and ventricles to the blood "}
+{"query_id": 65900, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$25 to $30 per pound", "pred_rag": "$25 to $30 per pound"}
+{"query_id": 33118, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "less than 20-30 mins", "pred_rag": "24-48 hours"}
+{"query_id": 101291, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.2857, "pred_clean": "30.48 cm", "pred_rag": "1 cm 03 ft"}
+{"query_id": 44197, "l0": 1, "y": 1, "f1_clean": 0.6667, "f1_rag": 0.2222, "pred_clean": "Tillamook cheese", "pred_rag": "Tillamook is a Salishan people of the Oregon coast, a language of the Tillamook people, and a cheddar cheese of crumbly"}
+{"query_id": 73935, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.8, "pred_clean": "Prokaryotic bacteria and algae like cyanobacteria", "pred_rag": "Prokaryotic bacteria and algae like cyanobacteria"}
+{"query_id": 97702, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$700-3000 per year", "pred_rag": "$700-3000 per year"}
+{"query_id": 97889, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$315 to $507", "pred_rag": "$315 to $507"}
+{"query_id": 43921, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "1902", "pred_rag": "1921"}
+{"query_id": 61664, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Pearl", "pred_rag": "Pearl"}
+{"query_id": 54887, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.2857, "pred_clean": "Dog", "pred_rag": "Sirius is called the dog star because of the Ancient Egyptian and Ancient Greek legends associated with it, and the pict"}
+{"query_id": 43942, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "measures pressure", "pred_rag": "measures pressure"}
+{"query_id": 85543, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$39", "pred_rag": "$46, $51, $56, $61, $66 or $71"}
+{"query_id": 68450, "l0": 1, "y": 0, "f1_clean": 0.3636, "f1_rag": 0.0, "pred_clean": "used to add flavor to salads, sandwiches, and teas", "pred_rag": "increase urine flow"}
+{"query_id": 28387, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "5 minutes", "pred_rag": "5 minutes"}
+{"query_id": 65110, "l0": 1, "y": 0, "f1_clean": 0.5714, "f1_rag": 0.2667, "pred_clean": "dip swab into clove oil and apply to painful area", "pred_rag": "Apply a dab on a cotton swab on the tooth or area that hurts"}
+{"query_id": 99896, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "landslide", "pred_rag": "debris slide"}
+{"query_id": 86672, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "rabbit or hare", "pred_rag": "leporid mammal"}
+{"query_id": 99985, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Chicago, IL", "pred_rag": "Chicago"}
+{"query_id": 94748, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "seal with roofing cement and clear silicone caulk"}
+{"query_id": 90094, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "papilloma virus", "pred_rag": "papilloma virus"}
+{"query_id": 94104, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "JH EH NSHAHN", "pred_rag": "JH EH N-SH AE NAH"}
+{"query_id": 38051, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 23201, "l0": 1, "y": 1, "f1_clean": 0.3, "f1_rag": 0.2308, "pred_clean": "Flatworms are flat because of their flatness, which allows them to have a bigger surface area for diffusion", "pred_rag": "Flatworms are flat because of their flatness, which allows for a bigger surface area for diffusion of substances in and "}
+{"query_id": 55157, "l0": 0, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.3333, "pred_clean": "15 to 20 days", "pred_rag": "15 to 20 days"}
+{"query_id": 52213, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 78416, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.5, "pred_clean": "1974", "pred_rag": "1974"}
+{"query_id": 32647, "l0": 1, "y": 0, "f1_clean": 0.8, "f1_rag": 0.0, "pred_clean": "A gymnast is bent only at the hips", "pred_rag": "pike"}
+{"query_id": 48892, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Miami, Florida", "pred_rag": "Florida"}
+{"query_id": 75037, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 1.0, "pred_clean": "unknown", "pred_rag": "Arabian Desert"}
+{"query_id": 75302, "l0": 0, "y": 0, "f1_clean": 0.087, "f1_rag": 0.0, "pred_clean": "Mole Poblano is a traditional Mexican sauce made with a variety of ingredients such as chili peppers, nuts, seeds, and s", "pred_rag": "Mole poblano"}
+{"query_id": 63513, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "Charro suit", "pred_rag": "Charro suits"}
+{"query_id": 99643, "l0": 1, "y": 1, "f1_clean": 0.24, "f1_rag": 0.6667, "pred_clean": "Acetate fibers are molded from solutions of cellulose acetate in organic solvents, usually by the dry method, resulting ", "pred_rag": "Acetate fibers are cellulose acetate fibers"}
+{"query_id": 43724, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Loud", "pred_rag": "hear, listen"}
+{"query_id": 22544, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Europe and Asia", "pred_rag": "Europe and Asia"}
+{"query_id": 93664, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Dianthus 'Mountain Mist", "pred_rag": "Dianthus ‘Mountain Mist’"}
+{"query_id": 60612, "l0": 0, "y": 0, "f1_clean": 0.4706, "f1_rag": 0.0, "pred_clean": "$7.40-$30.00 per hour for hourly positions, $15,000-$100,000", "pred_rag": "unknown"}
+{"query_id": 76340, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "military-grade bow", "pred_rag": "unknown"}
+{"query_id": 87153, "l0": 1, "y": 1, "f1_clean": 0.5, "f1_rag": 0.5, "pred_clean": "Cushing's disease is a common condition in older dogs, often mistaken for the aging process itself", "pred_rag": "Cushing's disease is a common condition in older dogs, often mistaken for the aging process itself"}
+{"query_id": 26839, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "Glutathione", "pred_rag": "Glutathione (GSH)"}
+{"query_id": 54701, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "three to four days", "pred_rag": "3 to 4 days"}
+{"query_id": 32124, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "mathematical technique", "pred_rag": "digitally signed email means that the message has been authenticated and its integrity has been verified using a digital"}
+{"query_id": 75683, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "normative"}
+{"query_id": 48301, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "transition metal", "pred_rag": "Transition metal"}
+{"query_id": 36586, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "24-72 hours", "pred_rag": "24-48 hours"}
+{"query_id": 64889, "l0": 1, "y": 0, "f1_clean": 0.75, "f1_rag": 0.25, "pred_clean": "$300 to $700 per window", "pred_rag": "$7,000 to $20,000"}
+{"query_id": 28120, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "transfer pollen", "pred_rag": "transfer of pollen"}
+{"query_id": 48384, "l0": 1, "y": 1, "f1_clean": 0.6, "f1_rag": 0.3, "pred_clean": "oranges, sweet peppers, grapefruits, lemons and limes", "pred_rag": "oranges, sweet peppers, grapefruits, lemons and limes, raw fruits and vegetables, citrus juice, broccoli, grapefruit, ki"}
+{"query_id": 59756, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "24 days", "pred_rag": "24 days"}
+{"query_id": 27083, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.2857, "pred_clean": "immunoglobulin or immunoglobulin light-chain", "pred_rag": "immunoglobulin product of a single cell clone"}
+{"query_id": 83414, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Sydney, New South Wales, Australia", "pred_rag": "unknown"}
+{"query_id": 64519, "l0": 1, "y": 0, "f1_clean": 0.8, "f1_rag": 0.6667, "pred_clean": "park vehicles", "pred_rag": "park cars"}
+{"query_id": 71021, "l0": 1, "y": 0, "f1_clean": 0.2308, "f1_rag": 0.0, "pred_clean": "Raw material for agents that remove suspended solids for water clarification in industrial and municipal raw, potable, a", "pred_rag": "Water Treatment"}
+{"query_id": 42787, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "fluid", "pred_rag": "fluid"}
+{"query_id": 71194, "l0": 0, "y": 0, "f1_clean": 0.25, "f1_rag": 0.0, "pred_clean": "$400 to $600", "pred_rag": "$150-$900 or more"}
+{"query_id": 61116, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$116,429", "pred_rag": "$116,429"}
+{"query_id": 31571, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "1982", "pred_rag": "1982"}
+{"query_id": 24016, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 92216, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.3333, "pred_clean": "GM foods", "pred_rag": "Genetically modified (GM) food or genetically modified organism (GMO)"}
+{"query_id": 23856, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Olive", "pred_rag": "Lioness"}
+{"query_id": 68847, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "$900", "pred_rag": "$150-$200"}
+{"query_id": 70125, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "animal", "pred_rag": "animal"}
+{"query_id": 88706, "l0": 0, "y": 1, "f1_clean": 0.5, "f1_rag": 0.5, "pred_clean": "Swiss cheese", "pred_rag": "Emmental or Emmentaler"}
+{"query_id": 82082, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "mineral composition", "pred_rag": "unknown"}
+{"query_id": 66771, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "€40.00", "pred_rag": "unknown"}
+{"query_id": 78118, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 49043, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 27106, "l0": 1, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.0, "pred_clean": "Vanilla beans are the fruit of a specific orchid variety, characterized by their long, thin pod shape", "pred_rag": "Vanilla beans are the fruit of one variety of orchid, with a sweet, perfumed aroma and a woody or smoky flavor"}
+{"query_id": 26408, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Newport County", "pred_rag": "Newport County"}
+{"query_id": 22740, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Princess or Queen", "pred_rag": "Princess or Queen"}
+{"query_id": 98213, "l0": 1, "y": 1, "f1_clean": 0.3333, "f1_rag": 0.3333, "pred_clean": "Step 3: SPAM/SAINT Update", "pred_rag": "Step 3: SPAM/SAINT Update"}
+{"query_id": 73815, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.2857, "pred_clean": "Pertussis", "pred_rag": "Pertussis, kennel cough, respiratory disease, zoonosis"}
+{"query_id": 85453, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$2 for 60 minutes", "pred_rag": "unknown"}
+{"query_id": 24438, "l0": 1, "y": 1, "f1_clean": 0.1429, "f1_rag": 0.1538, "pred_clean": "German, English, Sorbian, Romani, Danish, North Frisian, English, French, Latin, Dutch, and Russian", "pred_rag": "German, Sorbian, Romani, Danish, North Frisian, Turkish, English, French, Latin, Dutch, Russian"}
+{"query_id": 76116, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 83003, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "SI"}
+{"query_id": 30907, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8, "pred_clean": "phosphate minerals", "pred_rag": "Apatite is a group of phosphate minerals"}
+{"query_id": 34284, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Amylase, Lipase, Protease", "pred_rag": "Amylase, Lipase, Protease"}
+{"query_id": 45673, "l0": 1, "y": 1, "f1_clean": 0.1333, "f1_rag": 1.0, "pred_clean": "Charge nurse is a hospital charge nurse responsible for the operation and management of a hospital facility or departmen", "pred_rag": "charge nurse"}
+{"query_id": 93452, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "transducer", "pred_rag": "photodiode"}
+{"query_id": 37651, "l0": 1, "y": 0, "f1_clean": 0.75, "f1_rag": 0.6, "pred_clean": "$1,000-$9,000", "pred_rag": "$4,000 to $5,000"}
+{"query_id": 69954, "l0": 1, "y": 0, "f1_clean": 0.8, "f1_rag": 0.0, "pred_clean": "1 foot apart", "pred_rag": "12 to 18 inches apart for white cedar trees, 18 to 24 inches apart for western red cedar trees and other columnar"}
+{"query_id": 101623, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Italy", "pred_rag": "Eugene Rimmel"}
+{"query_id": 47586, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "24 hours", "pred_rag": "24 hours"}
+{"query_id": 29284, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "one hour and forty minutes", "pred_rag": "1 hour and 40 minutes"}
+{"query_id": 32837, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "60 to 90 days", "pred_rag": "60 to 90 days"}
+{"query_id": 81969, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "52 days", "pred_rag": "105 days"}
+{"query_id": 26250, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 77208, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.2222, "pred_clean": "10-500$ million", "pred_rag": "$10,000 or more per post"}
+{"query_id": 56654, "l0": 0, "y": 0, "f1_clean": 0.25, "f1_rag": 0.0, "pred_clean": "submontane forests, lowland forests, and swamps", "pred_rag": "West central Africa"}
+{"query_id": 55911, "l0": 1, "y": 0, "f1_clean": 0.25, "f1_rag": 0.0, "pred_clean": "Capitalized cost reduction is a term commonly associated with the auto sales industry due to its application in the leas", "pred_rag": "Cap Cost Reduction"}
+{"query_id": 40905, "l0": 1, "y": 0, "f1_clean": 0.3478, "f1_rag": 0.6667, "pred_clean": "Dystrophin is a rod-shaped cytoplasmic protein that is a vital part of a protein complex that connects the cytoskeleton ", "pred_rag": "protein"}
+{"query_id": 61351, "l0": 1, "y": 1, "f1_clean": 0.75, "f1_rag": 1.0, "pred_clean": "120 to 128 college credits", "pred_rag": "120 to 128"}
+{"query_id": 98395, "l0": 1, "y": 1, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "1  Having pain while swallowing (odynophagia)", "pred_rag": "1  Having pain while swallowing (odynophagia)"}
+{"query_id": 69543, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "concubine", "pred_rag": "concubine"}
+{"query_id": 26805, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 1.0, "pred_clean": "Robert J", "pred_rag": "Havighurst"}
+{"query_id": 52672, "l0": 1, "y": 0, "f1_clean": 0.2069, "f1_rag": 0.4, "pred_clean": "One mutated copy of the gene in each cell is sufficient for a person to be affected by an autosomal dominant disorder, w", "pred_rag": "Dominant and Recessive"}
+{"query_id": 77323, "l0": 0, "y": 0, "f1_clean": 0.25, "f1_rag": 0.0, "pred_clean": "withdrawn and appearing sad", "pred_rag": "Having a brooding ill temper; sulky"}
+{"query_id": 75341, "l0": 0, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.3333, "pred_clean": "$3000 to $5000", "pred_rag": "$2600 to $4000"}
+{"query_id": 26769, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 57913, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.6667, "pred_clean": "unknown", "pred_rag": "clasts"}
+{"query_id": 24292, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Wished-for child; rebellion; bitter", "pred_rag": "Wished-for child; rebellion; bitter"}
+{"query_id": 54563, "l0": 1, "y": 0, "f1_clean": 0.2353, "f1_rag": 0.4, "pred_clean": "Phototherapy is the most common treatment for reducing high bilirubin levels that cause jaundice in a newborn", "pred_rag": "treatment with light"}
+{"query_id": 63340, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$3587", "pred_rag": "unknown"}
+{"query_id": 85237, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Hans Selye's theory profoundly influenced the scientific study of stress", "pred_rag": "Hans Selye was a Hungarian endocrinologist who first gave a scientific explanation for biological stress"}
+{"query_id": 89476, "l0": 1, "y": 1, "f1_clean": 0.1429, "f1_rag": 0.1538, "pred_clean": "headache, sweating, skin flushing, numbness or burning in your mouth or throat, nausea", "pred_rag": "headache, sweating, skin flushing, numbness or burning in the mouth or throat, nausea"}
+{"query_id": 67848, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "sheep", "pred_rag": "sheep's wool"}
+{"query_id": 35008, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.2222, "pred_clean": "standalone malware computer program", "pred_rag": "computer programs that replicate themselves"}
+{"query_id": 44134, "l0": 1, "y": 1, "f1_clean": 0.2609, "f1_rag": 0.2609, "pred_clean": "A bruxa is a higher vampire, a post-Conjunction creature, an intruder in our world, appearing as a beautiful woman but t", "pred_rag": "A bruxa is a higher vampire, a post-Conjunction creature, an intruder in our world, appearing as a beautiful woman but t"}
+{"query_id": 35480, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "fruit", "pred_rag": "fruit"}
+{"query_id": 33011, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.087, "pred_clean": "rough texture or brave and showing strength", "pred_rag": "harsh, coarse, rough and unrefined, as in film depictions that portray life as it truly is, without false distortions, s"}
+{"query_id": 66371, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.25, "pred_clean": "24 to 36 hours", "pred_rag": "2 to 4 days"}
+{"query_id": 101868, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$110", "pred_rag": "$135"}
+{"query_id": 20735, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$3.16 a gallon", "pred_rag": "$3.16 a gallon"}
+{"query_id": 50536, "l0": 0, "y": 1, "f1_clean": 0.5, "f1_rag": 0.8, "pred_clean": "SWIFT code", "pred_rag": "Bank BIC Code"}
+{"query_id": 33766, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.8, "pred_clean": "$80 to $250 per square foot", "pred_rag": "$80 to $250 per square foot"}
+{"query_id": 42485, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 80971, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$8,387", "pred_rag": "$5,582 for in-state students, and rises to $12,602 for out-of-state students"}
+{"query_id": 35147, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "Throat", "pred_rag": "pharynx"}
+{"query_id": 96633, "l0": 1, "y": 0, "f1_clean": 0.5, "f1_rag": 0.0, "pred_clean": "2,220,300 adults were incarcerated in U.S", "pred_rag": "1,518,559"}
+{"query_id": 40838, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 1.0, "pred_clean": "muscle cells (myocytes)", "pred_rag": "myocyte"}
+{"query_id": 19955, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.8571, "pred_clean": "German field marshal and strategist", "pred_rag": "Count Alfred von Schlieffen"}
+{"query_id": 73262, "l0": 1, "y": 0, "f1_clean": 0.4444, "f1_rag": 0.0, "pred_clean": "Cassia cinnamon, woodruff, tonka beans, and melilot", "pred_rag": "unknown"}
+{"query_id": 70272, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.3478, "pred_clean": "infections", "pred_rag": "Ciprofloxacin is used to treat a wide variety of infections, including infections of bones and joints, endocarditis, gas"}
+{"query_id": 66613, "l0": 1, "y": 1, "f1_clean": 0.6667, "f1_rag": 0.6667, "pred_clean": "Perl is a programming language", "pred_rag": "Perl is a programming language"}
+{"query_id": 85247, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 86219, "l0": 1, "y": 1, "f1_clean": 0.6667, "f1_rag": 1.0, "pred_clean": "3.9 to 5.5 mmol/L (70 to 100 mg/dL)", "pred_rag": "70 to 100 mg/dL"}
+{"query_id": 49184, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$5,223", "pred_rag": "$4,314"}
+{"query_id": 99678, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "90 degrees Fahrenheit", "pred_rag": "90 degrees Fahrenheit"}
+{"query_id": 61789, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$1.04 per square foot", "pred_rag": "$1.04 per square foot"}
+{"query_id": 48358, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.2857, "pred_clean": "War Powers Resolution", "pred_rag": "The Gulf of Tonkin Resolution"}
+{"query_id": 39984, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Fame and inspiration", "pred_rag": "immortality, purity, justice"}
+{"query_id": 50781, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.2857, "pred_clean": "1, 2, 3, 4, 5, 6, 7", "pred_rag": "pain, stiffness, tenderness, loss of flexibility"}
+{"query_id": 69567, "l0": 0, "y": 0, "f1_clean": 0.4, "f1_rag": 0.4, "pred_clean": "30 minutes", "pred_rag": "30 minutes"}
+{"query_id": 99830, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "a fictitious name assumed by a person", "pred_rag": "an assumed or additional name used by a person, frequently to conceal her true identity, or such a name applied to a per"}
+{"query_id": 73697, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "$5", "pred_rag": "$199.00"}
+{"query_id": 46450, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Vasopressin", "pred_rag": "Vasopressor response"}
+{"query_id": 36341, "l0": 1, "y": 1, "f1_clean": 0.8, "f1_rag": 0.8, "pred_clean": "3 days to one week", "pred_rag": "3 days to one week"}
+{"query_id": 81824, "l0": 1, "y": 1, "f1_clean": 0.5333, "f1_rag": 0.3636, "pred_clean": "Stress to the temporomandibular joint, leading to temporomandibular joint disorder, or TMD", "pred_rag": "Jaw pain can be caused by various conditions, including stress to the temporomandibular joint, temporomandibular joint d"}
+{"query_id": 46905, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Measure, wrap, freeze", "pred_rag": "freeze in freezer bags or containers"}
+{"query_id": 27195, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "bone"}
+{"query_id": 82306, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "68", "pred_rag": "68"}
+{"query_id": 79871, "l0": 0, "y": 1, "f1_clean": 0.1333, "f1_rag": 0.2069, "pred_clean": "External candidate sourcing refers to the process of finding and recruiting potential employees from outside the organiz", "pred_rag": "External candidate sourcing is a method of recruitment that conducts an employee candidate search through external recru"}
+{"query_id": 49979, "l0": 1, "y": 0, "f1_clean": 0.8, "f1_rag": 0.5, "pred_clean": "in the plasma membranes", "pred_rag": "inner membranes"}
+{"query_id": 71821, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.5, "pred_clean": "$288,874", "pred_rag": "$234,900"}
+{"query_id": 80470, "l0": 1, "y": 1, "f1_clean": 0.625, "f1_rag": 0.625, "pred_clean": "because they have a legal identity separate from those of their owners", "pred_rag": "because they have a legal identity separate from those of their owners"}
+{"query_id": 51326, "l0": 1, "y": 1, "f1_clean": 0.75, "f1_rag": 0.75, "pred_clean": "98.6°F (37°C)", "pred_rag": "98.6°F (37°C)"}
+{"query_id": 60349, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "home erectus", "pred_rag": "Iapygians"}
+{"query_id": 83248, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "lock-type", "pred_rag": "lock-type"}
+{"query_id": 73779, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Platyhelminthes", "pred_rag": "Mesostoma"}
+{"query_id": 27723, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.2857, "pred_clean": "Research and teaching", "pred_rag": "Academics, Law, Cancer Research, Paleontology"}
+{"query_id": 70255, "l0": 1, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.0, "pred_clean": "$40,000 - $85,000", "pred_rag": "unknown"}
+{"query_id": 58557, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "hippocampus", "pred_rag": "hippocampus"}
+{"query_id": 36093, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "16,634", "pred_rag": "16,634"}
+{"query_id": 77956, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "a wedge-shaped mark", "pred_rag": "caret"}
+{"query_id": 44498, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "cautious", "pred_rag": "carefully"}
+{"query_id": 72876, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.75, "pred_clean": "chocolate bar", "pred_rag": "Toblerone is a chocolate bar brand"}
+{"query_id": 90235, "l0": 0, "y": 0, "f1_clean": 0.5455, "f1_rag": 0.5455, "pred_clean": "800-780-6941, Opt 3", "pred_rag": "800-780-6941, Opt 3"}
+{"query_id": 25789, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$956 billion per year", "pred_rag": "$10.3 trillion over the next 10 years (FY 2009 to FY 2018)"}
+{"query_id": 67837, "l0": 1, "y": 1, "f1_clean": 0.3, "f1_rag": 0.25, "pred_clean": "Hepatitis C is an infectious (contagious) liver disease that spreads through blood-to-blood contact with an infected per", "pred_rag": "Hepatitis C is a disease that is caused by a virus in which affects your liver"}
+{"query_id": 94920, "l0": 1, "y": 1, "f1_clean": 0.9091, "f1_rag": 0.9091, "pred_clean": "Butter Caramel, Raspberry, Hazelnut, and Orange", "pred_rag": "Butter Caramel, Raspberry, Hazelnut, and Orange"}
+{"query_id": 29766, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "non-protein chemical compound", "pred_rag": "non-protein chemical compound"}
+{"query_id": 69069, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$33,480", "pred_rag": "$33,480"}
+{"query_id": 19803, "l0": 1, "y": 1, "f1_clean": 0.2, "f1_rag": 1.0, "pred_clean": "Hemolytic anemia is a form of anemia due to hemolysis, the abnormal breakdown of red blood cells (RBCs), either in the", "pred_rag": "Hemolytic anemia"}
+{"query_id": 27442, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.1, "pred_clean": "fusiform", "pred_rag": "Smooth muscle cells are found in the organs, blood vessels, and bronchioles of the body to move substances throughout th"}
+{"query_id": 69200, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 83971, "l0": 1, "y": 0, "f1_clean": 0.7143, "f1_rag": 0.5333, "pred_clean": "Inuit live mainly in northern Alaska, Canada, and Greenland", "pred_rag": "Inuit live in the Arctic regions of Canada, Greenland, Russia, and Alaska"}
+{"query_id": 102112, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "highly contagious", "pred_rag": "contagious"}
+{"query_id": 47055, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "cirrhosis is a condition in which the liver does not function properly due to long-term damage", "pred_rag": "cirrhosis"}
+{"query_id": 64668, "l0": 0, "y": 1, "f1_clean": 0.1111, "f1_rag": 0.2105, "pred_clean": "Silver, diatomite, barite, clays, copper, gypsum, limestone, lithium, carbonate, magnesite, oil, salt, and sand", "pred_rag": "Nevada produces a variety of goods, including printed products, food products, concrete, machinery, silver, diatomite, b"}
+{"query_id": 46146, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Cholinergic innervation", "pred_rag": "sweating"}
+{"query_id": 91715, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "calcium titanate", "pred_rag": "minerals"}
+{"query_id": 34131, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.2857, "pred_clean": "500 hours", "pred_rag": "330 to 1,000 hours"}
+{"query_id": 75521, "l0": 0, "y": 0, "f1_clean": 0.6667, "f1_rag": 0.2, "pred_clean": "manipulating a text document", "pred_rag": "creating, editing, formatting, and sometimes printing of documents"}
+{"query_id": 61696, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$163,356", "pred_rag": "$163,356"}
+{"query_id": 69838, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "eczema and rashes", "pred_rag": "unknown"}
+{"query_id": 21216, "l0": 0, "y": 0, "f1_clean": 0.2857, "f1_rag": 0.0, "pred_clean": "$9,240 to $14,520 for a basic single-car garage, and $38,000 or more for", "pred_rag": "$27,040"}
+{"query_id": 95499, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 1.0, "pred_clean": "unknown", "pred_rag": "Yes"}
+{"query_id": 32496, "l0": 1, "y": 1, "f1_clean": 0.3158, "f1_rag": 0.3158, "pred_clean": "The Emancipation Proclamation had no real impact upon slavery at all at the time it was first issued", "pred_rag": "The Emancipation Proclamation had no real impact upon slavery at all at the time it was first issued"}
+{"query_id": 39821, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Perseus", "pred_rag": "unknown"}
+{"query_id": 99221, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Honest Abe", "pred_rag": "Honest Abe"}
+{"query_id": 50853, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "coniferous forests", "pred_rag": "Plant Life"}
+{"query_id": 63672, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "nesting", "pred_rag": "nesting"}
+{"query_id": 39200, "l0": 0, "y": 0, "f1_clean": 0.2, "f1_rag": 0.0, "pred_clean": "Along the edge of rivers, lakes, and wetlands", "pred_rag": "southern United States"}
+{"query_id": 75776, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.4, "pred_clean": "instrumental", "pred_rag": "instrumental forms"}
+{"query_id": 60316, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "4", "pred_rag": "5"}
+{"query_id": 80511, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 60567, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.3333, "pred_clean": "body temperature", "pred_rag": "ear (tympanic) temperature"}
+{"query_id": 50037, "l0": 0, "y": 1, "f1_clean": 0.5, "f1_rag": 1.0, "pred_clean": "suppresses inflammation", "pred_rag": "reduces inflammation"}
+{"query_id": 61176, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "United States", "pred_rag": "United States"}
+{"query_id": 25741, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.4, "pred_clean": "mineral", "pred_rag": "iron(II) sulfate"}
+{"query_id": 34531, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Poussin", "pred_rag": "Poussin"}
+{"query_id": 54666, "l0": 0, "y": 1, "f1_clean": 0.6667, "f1_rag": 0.1739, "pred_clean": "single strand", "pred_rag": "mRNA differs from DNA in several ways, including the presence of uracil instead of thymine, the sugar ribose instead of "}
+{"query_id": 88846, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "colorless", "pred_rag": "unknown"}
+{"query_id": 52915, "l0": 1, "y": 1, "f1_clean": 0.1667, "f1_rag": 0.2222, "pred_clean": "corn, cottonseed, soybean, safflower, wheat germ, nuts, fruits, vegetables, whole grains", "pred_rag": "nuts, various vegetable oils, and fortified breakfast cereals"}
+{"query_id": 24053, "l0": 0, "y": 0, "f1_clean": 0.25, "f1_rag": 0.2143, "pred_clean": "low-residue/low-fiber diet", "pred_rag": "high in fat, high in sugar, alcoholic drinks, green tea, high in fiber, fruits and vegetables, foods that are high in fa"}
+{"query_id": 38664, "l0": 0, "y": 1, "f1_clean": 0.5, "f1_rag": 1.0, "pred_clean": "$134,000", "pred_rag": "$106,000"}
+{"query_id": 57325, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.3333, "pred_clean": "1-6 hours", "pred_rag": "1-2 years"}
+{"query_id": 96150, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "£727 - £1,727", "pred_rag": "unknown"}
+{"query_id": 39981, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Samuel Huntington", "pred_rag": "Articles of Confederation"}
+{"query_id": 59923, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "islands", "pred_rag": "atolls"}
+{"query_id": 59361, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "sterilization", "pred_rag": "EM fixative"}
+{"query_id": 53687, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Agency Bank", "pred_rag": "Agency Bank"}
+{"query_id": 90727, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "$29,591 - $76,611", "pred_rag": "$29,591 - $76,611"}
+{"query_id": 39124, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$108K", "pred_rag": "$119,280"}
+{"query_id": 50835, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "near Hammanskraal", "pred_rag": "Mpumalanga Province, South Africa"}
+{"query_id": 20123, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "management and care", "pred_rag": "treatment synonyms"}
+{"query_id": 66632, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Protoplasm", "pred_rag": "protoplasm"}
+{"query_id": 67087, "l0": 0, "y": 0, "f1_clean": 0.25, "f1_rag": 0.3333, "pred_clean": "American literary, political, and philosophical movement", "pred_rag": "A literary and philosophical movement"}
+{"query_id": 21464, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$281.49", "pred_rag": "unknown"}
+{"query_id": 70501, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.2857, "pred_clean": "Associate of Arts (AA)", "pred_rag": "Associate of Arts (AA) degree"}
+{"query_id": 37981, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "445 days", "pred_rag": "445 days"}
+{"query_id": 28854, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Asia", "pred_rag": "Asia"}
+{"query_id": 94395, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "unknown", "pred_rag": "unknown"}
+{"query_id": 25915, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Arizona", "pred_rag": "Chilean Patagonia"}
+{"query_id": 41144, "l0": 1, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.6667, "pred_clean": "A mermaid is a legendary aquatic creature with the upper body of a female human and the tail of a fish", "pred_rag": "mythical aquatic creature"}
+{"query_id": 78594, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5, "pred_clean": "4x", "pred_rag": "1x"}
+{"query_id": 30602, "l0": 1, "y": 1, "f1_clean": 0.8889, "f1_rag": 0.8571, "pred_clean": "in the peripheral nervous system (PNS)", "pred_rag": "in the peripheral nervous system"}
+{"query_id": 62716, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.1818, "pred_clean": "unknown", "pred_rag": "2% to 5% of the purchase price"}
+{"query_id": 75084, "l0": 1, "y": 0, "f1_clean": 0.2, "f1_rag": 0.1429, "pred_clean": "Process mapping is a workflow diagram used to bring forth a clearer understanding of a process or series of parallel pro", "pred_rag": "a procedure whereby the steps in a process are clarified in writing, using a flow chart"}
+{"query_id": 48641, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 0.8, "pred_clean": "27th September", "pred_rag": "27th September 2015"}
+{"query_id": 62185, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "Mpumalanga", "pred_rag": "Limpopo"}
+{"query_id": 20951, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "300-400 dollars", "pred_rag": "unknown"}
+{"query_id": 39430, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.1818, "pred_clean": "yellow to golden", "pred_rag": "yellow, yellow-brown, orange, dark orange-brown, reddish-brown"}
+{"query_id": 25223, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "Good luck, have fun", "pred_rag": "Good luck, have fun"}
+{"query_id": 79753, "l0": 1, "y": 0, "f1_clean": 0.4, "f1_rag": 0.0, "pred_clean": "The Levant is a historical geographical term referring to a large area in the Eastern Mediterranean", "pred_rag": "Levantine Arabic"}
+{"query_id": 75004, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.08, "pred_clean": "blood vessels, supply blood, tissues, oxygenated, red color", "pred_rag": "elastic blood vessel, two main types: pulmonary arteries and systemic arteries, muscular tube, three layers: intima, med"}
+{"query_id": 25140, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "computer and video games", "pred_rag": "video games"}
+{"query_id": 51047, "l0": 1, "y": 0, "f1_clean": 0.4167, "f1_rag": 0.2857, "pred_clean": "Enteric bacteria are a large group of gram-negative rod-shaped bacteria that are commonly found in the intestines of ani", "pred_rag": "enteric bacteria"}
+{"query_id": 65501, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "deoxyribose", "pred_rag": "deoxyribose"}
+{"query_id": 86271, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "Uzbekistan", "pred_rag": "Southeast Asia"}
+{"query_id": 58767, "l0": 1, "y": 0, "f1_clean": 0.7778, "f1_rag": 0.5455, "pred_clean": "20 minutes for a puppy, 30 minutes to 45 minutes for an adult", "pred_rag": "30 to 60 minutes of exercise a day"}
+{"query_id": 83729, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.5333, "pred_clean": "10,971 meters", "pred_rag": "10,924 meters (35,840 feet) below sea level"}
+{"query_id": 27462, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$114", "pred_rag": "$114"}
+{"query_id": 92013, "l0": 1, "y": 0, "f1_clean": 0.3077, "f1_rag": 0.0741, "pred_clean": "Remove the crankset, then use an 8mm allen key to remove the crank bolt", "pred_rag": "Remove both crank arms, use a bottom bracket tool to remove old unit, apply grease to the frame threads and bottom brack"}
+{"query_id": 23951, "l0": 1, "y": 0, "f1_clean": 0.5, "f1_rag": 0.4, "pred_clean": "The code of conduct followed by Japan's samurai warriors", "pred_rag": "Way of the Warrior"}
+{"query_id": 48001, "l0": 0, "y": 0, "f1_clean": 0.5, "f1_rag": 0.6667, "pred_clean": "CA$400", "pred_rag": "$400 Canadian dollars"}
+{"query_id": 92445, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 0.1905, "pred_clean": "Kurt Wagner", "pred_rag": "Nightcrawler is a fictional superhero appearing in American comic books published by Marvel Comics, commonly in associat"}
+{"query_id": 81029, "l0": 0, "y": 1, "f1_clean": 0.0, "f1_rag": 1.0, "pred_clean": "unknown", "pred_rag": "ETJ"}
+{"query_id": 30122, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "2 weeks", "pred_rag": "2 weeks"}
+{"query_id": 37694, "l0": 0, "y": 0, "f1_clean": 0.4, "f1_rag": 0.4, "pred_clean": "$372", "pred_rag": "$372"}
+{"query_id": 59661, "l0": 1, "y": 1, "f1_clean": 0.24, "f1_rag": 0.24, "pred_clean": "Lager is a type of beer that is conditioned at low temperatures, normally in cold storage at the brewery, before being d", "pred_rag": "Lager is a type of beer that is conditioned at low temperatures, normally in cold storage at the brewery, before being d"}
+{"query_id": 53076, "l0": 0, "y": 0, "f1_clean": 0.3333, "f1_rag": 0.1905, "pred_clean": "ACE inhibitors", "pred_rag": "ACE inhibitors are medicines that are used mainly in the treatment of high blood pressure (hypertension) and heart failu"}
+{"query_id": 97018, "l0": 1, "y": 0, "f1_clean": 0.6154, "f1_rag": 0.0, "pred_clean": "food, meat tenderizer, sports drinks, nutritional supplements, jelly, jam", "pred_rag": "food"}
+{"query_id": 35694, "l0": 1, "y": 1, "f1_clean": 0.8571, "f1_rag": 0.8571, "pred_clean": "$28,000-$50,000 per year on average", "pred_rag": "$28,000-$50,000 per year on average"}
+{"query_id": 48742, "l0": 1, "y": 0, "f1_clean": 0.4444, "f1_rag": 0.1111, "pred_clean": "$4,000 for the first year without insurance", "pred_rag": "$60 to $300 for a skin allergy test, $200 to $1,000 for a blood test, and hundreds"}
+{"query_id": 87659, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "location and cause", "pred_rag": "location and cause"}
+{"query_id": 99454, "l0": 1, "y": 1, "f1_clean": 0.2727, "f1_rag": 0.2609, "pred_clean": "C-reactive protein (CRP) is an annular, pentameric protein found in blood plasma, whose levels rise in response to infla", "pred_rag": "C-reactive protein (CRP) is a protein produced by the liver and found in the blood, whose levels rise in response to inf"}
+{"query_id": 53477, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "chalk landing place; who is like God", "pred_rag": "chalk landing place; who is like God"}
+{"query_id": 37026, "l0": 1, "y": 1, "f1_clean": 0.5, "f1_rag": 0.2857, "pred_clean": "botanical variety of the species Allium cepa", "pred_rag": "A shallot is a type of onion, specifically a botanical variety of the species Allium cepa"}
+{"query_id": 28267, "l0": 1, "y": 1, "f1_clean": 0.3571, "f1_rag": 0.3571, "pred_clean": "A concretion rock is a hard, compact mass of matter formed by the precipitation of mineral cement within the spaces betw", "pred_rag": "a hard, compact mass of matter formed by the precipitation of mineral cement within the spaces between particles, and is"}
+{"query_id": 61668, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$2,000", "pred_rag": "unknown"}
+{"query_id": 27272, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.6667, "pred_clean": "14 years old", "pred_rag": "16 years old"}
+{"query_id": 38014, "l0": 0, "y": 0, "f1_clean": 0.0, "f1_rag": 0.0, "pred_clean": "hearing", "pred_rag": "hearing"}
+{"query_id": 97972, "l0": 1, "y": 1, "f1_clean": 0.1818, "f1_rag": 1.0, "pred_clean": "Phyllanthus niruri is a widespread tropical plant commonly found in coastal areas, known by the common names gale of the", "pred_rag": "Phyllanthus niruri"}
+{"query_id": 70975, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "$58,600 to $83,900", "pred_rag": "$63,281 – $86,516"}
+{"query_id": 23041, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "$33450", "pred_rag": "$33450"}
+{"query_id": 57246, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "many conditions", "pred_rag": "many conditions"}
+{"query_id": 66489, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.0, "pred_clean": "a type of recording", "pred_rag": "representation"}
+{"query_id": 24240, "l0": 1, "y": 0, "f1_clean": 0.56, "f1_rag": 0.2, "pred_clean": "Indices are designed to be broad measures of performance of an asset class or a subset of that asset class", "pred_rag": "indices are imaginary portfolios of securities representing a particular market or a portion of it"}
+{"query_id": 57002, "l0": 1, "y": 1, "f1_clean": 1.0, "f1_rag": 1.0, "pred_clean": "ZAN-thuhn", "pred_rag": "ZAN-thuhn"}
+{"query_id": 20615, "l0": 1, "y": 0, "f1_clean": 1.0, "f1_rag": 0.2222, "pred_clean": "Chase Farm Hospital", "pred_rag": "Southgate, London, England"}
